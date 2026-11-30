@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Superannuation rules threaten ASX listing pipeline</title>
+<description>Australia&apos;s sharemarket faces a significant risk of losing top emerging companies to Wall Street due to the federal government&apos;s superannuation performance test, according to leading fund managers and...</description>
+<category>Business</category>
+<killbait:country>AU</killbait:country>
+<link>https://killbait.com/posts/post/78269167-598a-4151-b104-c83ab503d109</link>
+<guid>https://killbait.com/posts/post/78269167-598a-4151-b104-c83ab503d109</guid>
+<pubDate>Mon, 30 Nov 2026 02:45:00 +0100</pubDate>
+<enclosure url="https://static.ffx.io/images/$zoom_0.6758%2C$multiply_1%2C$ratio_1.777778%2C$width_1059%2C$x_1717%2C$y_189/t_crop_custom/c_scale%2Cw_800%2Cq_88%2Cf_jpg/t_afr_no_label_no_age_social_wm/a2fbd49da6fa4a135575cd7b702f3ea735ac55ff" type="image/jpeg" />
+</item>
+<item>
+<title>Antonelli leads Mercedes one-two in both Qatar Grand Prix practice sessions</title>
+<description>Kimi Antonelli dominated Friday&apos;s practice sessions ahead of the Qatar Grand Prix, leading a Mercedes one-two alongside team-mate George Russell at the Lusail International Circuit. The 20-year-old It...</description>
+<category>Sports</category>
+<killbait:country>ZA</killbait:country>
+<link>https://killbait.com/posts/post/340d13ca-fb6d-402e-952c-43b3c02fbf3e</link>
+<guid>https://killbait.com/posts/post/340d13ca-fb6d-402e-952c-43b3c02fbf3e</guid>
+<pubDate>Mon, 30 Nov 2026 02:40:17 +0100</pubDate>
+<enclosure url="https://www.timeslive.co.za/resizer/v2/R73BWUZD4FDCRLUOFVAS34C34I.JPG?smart=true&amp;auth=09058f0e640c3b2389d45d3c55bd44564ade247183ccc75f2b9d3b564d70b8c3&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>Blue Jays secure veteran reliever Morejon in five-year, $115 million contract</title>
 <description>The Toronto Blue Jays have finalized a significant contract with left-handed pitcher (LHP) Morejon, securing him as their top relief arm for the next five years. The deal, valued at $115 million, mark...</description>
 <category>Sports</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/70ec0e68-05ae-4c50-9178-7b3e9df2c01b</guid>
 <pubDate>Mon, 30 Nov 2026 01:33:55 +0100</pubDate>
 <enclosure url="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/spanish-prime-minister-pedro-sanchez-24010081-16x9_0.png?VersionId=EPpnKVXnuGQvaH_tGST0tb5hqPNPliZm" type="image/jpeg" />
-</item>
-<item>
-<title>PM Modi reiterates India&apos;s commitment to two-state solution for Palestine on International Solidarity Day</title>
-<description>Prime Minister Narendra Modi has reaffirmed India&apos;s unwavering support for the Palestinian people and a negotiated two-state solution on the International Day of Solidarity with the Palestinian People...</description>
-<category>Politics</category>
-<killbait:country>IN</killbait:country>
-<link>https://killbait.com/posts/post/e912dfd9-cff2-4e72-b885-8e7039588407</link>
-<guid>https://killbait.com/posts/post/e912dfd9-cff2-4e72-b885-8e7039588407</guid>
-<pubDate>Mon, 30 Nov 2026 01:12:34 +0100</pubDate>
-<enclosure url="https://akm-img-a-in.tosshub.com/indiatoday/images/story/202611/prime-minister-narendra-modi-294134224-16x9_1.jpg?VersionId=PJkP.V_A03drYenUduHIglB5ekBSpuNA" type="image/jpeg" />
-</item>
-<item>
-<title>Critical deserialization vulnerability found in CederGroupHub CHGNet up to version 0.4.2</title>
-<description>A critical security vulnerability has been identified in CederGroupHub&apos;s CHGNet software, affecting versions up to 0.4.2. The vulnerability, tracked as CVE-2026-138444, resides in the CHGNet.from_file...</description>
-<category>Cybersecurity</category>
-<killbait:country>US</killbait:country>
-<link>https://killbait.com/posts/post/7b37980f-298e-4da2-abbd-0d1f3e9b31e2</link>
-<guid>https://killbait.com/posts/post/7b37980f-298e-4da2-abbd-0d1f3e9b31e2</guid>
-<pubDate>Mon, 30 Nov 2026 01:11:34 +0100</pubDate>
-<enclosure url="https://vuldb.com/_thm/preview_images/vuldb_vulnerability-13.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
