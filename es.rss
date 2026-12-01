@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Alemania juzga a una ciudadana ucraniano-alemana acusada de espiar para los servicios secretos rusos</title>
+<description>Un tribunal de Berlín ha iniciado el juicio contra Ilona W., una empresaria de 57 años con nacionalidad ucraniana y alemana, acusada de colaborar durante varios años con los servicios de inteligencia ...</description>
+<category>Justicia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/dbc23e41-7816-4c1d-8d15-6d8299d2ff99</link>
+<guid>https://killbait.com/posts/post/dbc23e41-7816-4c1d-8d15-6d8299d2ff99</guid>
+<pubDate>Tue, 1 Dec 2026 06:17:44 +0100</pubDate>
+<enclosure url="https://mpr21.info/wp-content/uploads/2026/11/ilona.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Waves presenta Rogue Modules: seis plugins analógicos y un rack para encadenar efectos</title>
 <description>Waves ha completado su familia Rogue Modules con cinco nuevos plugins que modelan circuitos analógicos poco comunes, complementados por Rogue Rack, un contenedor para encadenarlos. El viernes pasado, ...</description>
 <category>Informática</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/150a22a4-f31b-453f-b3c4-a5f00f9d5328</guid>
 <pubDate>Tue, 1 Dec 2026 02:33:45 +0100</pubDate>
 <enclosure url="https://mpr21.info/wp-content/uploads/2021/11/gasoil.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Guardiola aboga por una reconciliación entre Cristiano Ronaldo y Portugal tras su retiro internacional</title>
-<description>El entrenador Pep Guardiola ha expresado su apoyo a Cristiano Ronaldo y ha pedido que el futbolista y la selección de Portugal resuelvan sus diferencias. La situación surgió después de que Ronaldo anu...</description>
-<category>Deportes</category>
-<killbait:country>EC</killbait:country>
-<link>https://killbait.com/posts/post/6532ae13-c34d-4f90-a3ba-0366ddff4187</link>
-<guid>https://killbait.com/posts/post/6532ae13-c34d-4f90-a3ba-0366ddff4187</guid>
-<pubDate>Tue, 1 Dec 2026 02:12:16 +0100</pubDate>
-<enclosure url="https://media.elcomercio.com/wp-content/uploads/2026/11/Cristiano-Guardiola.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
