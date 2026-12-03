@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Restricción de circulación en Pereira: vehículos con placas terminadas en 6, 7, y motocicletas con primer dígito 6 o 7 no podrán transitar este jueves</title>
+<description>La Alcaldía de Pereira ha establecido una jornada de pico y placa para el jueves 3 de diciembre de 2026, que restringirá la circulación de vehículos particulares, motocicletas y automotores similares ...</description>
+<category>Transporte</category>
+<killbait:country>CO</killbait:country>
+<link>https://killbait.com/posts/post/fed73be5-27ef-413f-874a-dc437d7b44f0</link>
+<guid>https://killbait.com/posts/post/fed73be5-27ef-413f-874a-dc437d7b44f0</guid>
+<pubDate>Thu, 3 Dec 2026 11:51:53 +0100</pubDate>
+<enclosure url="https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2025/02/13/67ae9f4e6cbec.png" type="image/jpeg" />
+</item>
+<item>
 <title>NASA captura imágenes de dunas marcianas que evocan bosques sin sombras y patrones rocosos en forma de huella dactilar</title>
 <description>El Mars Reconnaissance Orbiter (MRO) de la NASA ha obtenido imágenes sorprendentes de la superficie marciana, revelando fenómenos geológicos que generan efectos visuales inusuales. En abril de 2008, e...</description>
 <category>Astronáutica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ef932068-cc04-4790-96ec-c8d0ffe07848</guid>
 <pubDate>Thu, 3 Dec 2026 10:45:10 +0100</pubDate>
 <enclosure url="https://media.perfil.com/prod/images/hero/dc4c587a5256-anthropic-2326017.webp" type="image/jpeg" />
-</item>
-<item>
-<title>El Intermedio estrena canción satírica sobre el gobierno de derechas tras las elecciones</title>
-<description>La cadena de televisión La Sexta ha presentado una canción satírica en su programa &apos;El Intermedio&apos; que aborda las consecuencias políticas del resultado electoral del 29 de noviembre, en el que las fue...</description>
-<category>Televisión</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/31b7a7a4-2cd5-43ff-b80f-7b1d25a4a9d8</link>
-<guid>https://killbait.com/posts/post/31b7a7a4-2cd5-43ff-b80f-7b1d25a4a9d8</guid>
-<pubDate>Thu, 3 Dec 2026 10:44:20 +0100</pubDate>
-<enclosure url="https://www.publico.es/files/og_thumbnail/uploads/2026/12/02/6b101d05357e5.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
