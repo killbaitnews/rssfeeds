@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Inflación en México se mantiene en 3.88% en noviembre, con aumento significativo en precios de tomate y chile</title>
+<description>La inflación anual de México registró un aumento del 3.88% en noviembre en comparación con el año anterior, según el Instituto Nacional de Estadística. Esta cifra es ligeramente inferior a la estimaci...</description>
+<category>Economía</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/7c3b995a-2025-434b-87fb-24f6d559ff6f</link>
+<guid>https://killbait.com/posts/post/7c3b995a-2025-434b-87fb-24f6d559ff6f</guid>
+<pubDate>Wed, 9 Dec 2026 21:46:38 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/SOBS4N7CJNHHNLNB2HZLFP5U7A.jpg?smart=true&amp;auth=aff52e4f65045a59dd7f2016786820f10d9c274607f30e70abe40a77e941c4c0&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>Abogado solicita expulsión de jurisprudencia que redujo al TSE a entidad administrativa</title>
 <description>El abogado constitucionalista Mario Fuentes Destarac presentó una solicitud ante la Corte de Constitucionalidad (CC) el 8 de diciembre de 2026 para expulsar de la jurisprudencia constitucional las sen...</description>
 <category>Derecho</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/17550c69-c3d5-47ac-9976-4527d06be23c</guid>
 <pubDate>Wed, 9 Dec 2026 19:41:59 +0100</pubDate>
 <enclosure url="https://media.elcomercio.com/wp-content/uploads/2026/12/lluvias-2.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Analista señala cambio en estrategias comunicacionales del Gobierno tras reorganización ministerial</title>
-<description>El analista político Carlos Correa, exdirector subrogante de la Secretaría de Comunicaciones de Gobierno durante el segundo mandato de Michelle Bachelet, analizó el reciente cambio de gabinete realiza...</description>
-<category>Política</category>
-<killbait:country>CL</killbait:country>
-<link>https://killbait.com/posts/post/89c684b5-ae6c-431d-8460-dad5c5f5443a</link>
-<guid>https://killbait.com/posts/post/89c684b5-ae6c-431d-8460-dad5c5f5443a</guid>
-<pubDate>Wed, 9 Dec 2026 19:41:49 +0100</pubDate>
-<enclosure url="https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000001220261209133001.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
