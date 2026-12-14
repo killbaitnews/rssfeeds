@@ -6,6 +6,36 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Campfire Harmony Desktop Companion Introduces Focus Timer and Task Management in New Update</title>
+<description>Campfire Harmony, an idle desktop companion game developed by Anton Weissberg, has released a significant update adding a focus timer and task management system. The game, which features a fox or othe...</description>
+<category>Games</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/6c99cbe0-801a-42f6-a9a3-5a074d5d245c</link>
+<guid>https://killbait.com/posts/post/6c99cbe0-801a-42f6-a9a3-5a074d5d245c</guid>
+<pubDate>Mon, 14 Dec 2026 01:50:01 +0100</pubDate>
+<enclosure url="https://www.gamegrin.com/assets/games/campfire-harmony/_resampled/croppedimage1201631-campfire-harmony-background.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>ValtCommand 1.0.0 Released: A Lightweight Scripting Language for C++20 Applications</title>
+<description>ValtCommand 1.0.0 has been released as an interpreted scripting language written in C++20, designed to be embedded within host applications. The language features command-style syntax including CALL, ...</description>
+<category>Computing</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/554cb98a-d544-4a0f-a4f5-045a637fac07</link>
+<guid>https://killbait.com/posts/post/554cb98a-d544-4a0f-a4f5-045a637fac07</guid>
+<pubDate>Mon, 14 Dec 2026 01:45:14 +0100</pubDate>
+<enclosure url="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fl1jaazixhasrfkdlohks.png" type="image/jpeg" />
+</item>
+<item>
+<title>How a PHP Endpoint Normalizes Data from Multiple Media Providers</title>
+<description>The article explains how ramrom.io uses a PHP endpoint called resolve.php to handle media downloads from various platforms. Instead of directly connecting to providers, the endpoint processes their re...</description>
+<category>Technology</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/a08b7284-dda8-4466-8c37-068ebe672fbd</link>
+<guid>https://killbait.com/posts/post/a08b7284-dda8-4466-8c37-068ebe672fbd</guid>
+<pubDate>Mon, 14 Dec 2026 01:44:06 +0100</pubDate>
+<enclosure url="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Ff6pqyi95wu00t7obyi7p.png" type="image/jpeg" />
+</item>
+<item>
 <title>Building Secure Static Websites: A Case Study in Strict Content Security Policies</title>
 <description>gitforage is a static website that recommends GitHub repositories, built using GitHub Actions to pull and score repository data, then generate plain HTML for GitHub Pages. The site implements a strict...</description>
 <category>Cybersecurity</category>
@@ -174,36 +204,6 @@
 <guid>https://killbait.com/posts/post/3f7a8331-dbcc-45f2-b7f2-d361cdba5b15</guid>
 <pubDate>Mon, 14 Dec 2026 00:45:01 +0100</pubDate>
 <enclosure url="https://e3.365dm.com/19/08/1600x900/skynews-hargreaves-lansdown_4739294.jpg?20190808090357" type="image/jpeg" />
-</item>
-<item>
-<title>Recreating the Authentic Feel of a Rotary Phone Dial Through Precise UI Engineering</title>
-<description>The article details the development process of a digital rotary dial component for web interfaces, highlighting the challenges in replicating the physical experience of a traditional rotary phone. The...</description>
-<category>Technology</category>
-<killbait:country>US</killbait:country>
-<link>https://killbait.com/posts/post/42b45662-78cf-42b5-8672-282ba07443d8</link>
-<guid>https://killbait.com/posts/post/42b45662-78cf-42b5-8672-282ba07443d8</guid>
-<pubDate>Mon, 14 Dec 2026 00:43:35 +0100</pubDate>
-<enclosure url="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fnh1lphwmrzjkrbehq1uw.png" type="image/jpeg" />
-</item>
-<item>
-<title>IPL Franchises Demand Compensation for Last-Minute Player Withdrawals</title>
-<description>Mitchell Marsh&apos;s decision to retire from the Indian Premier League (IPL) ahead of the 2027 season has sparked significant backlash, with critics arguing his late withdrawal disrupts franchise planning...</description>
-<category>Sports</category>
-<killbait:country>AU</killbait:country>
-<link>https://killbait.com/posts/post/dfe19043-2bdf-402a-bbb3-cfba23b763ff</link>
-<guid>https://killbait.com/posts/post/dfe19043-2bdf-402a-bbb3-cfba23b763ff</guid>
-<pubDate>Mon, 14 Dec 2026 00:37:10 +0100</pubDate>
-<enclosure url="https://static.ffx.io/images/$zoom_0.7651%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_388%2C$y_182/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/2f150116dccb093813cb61b2ab7f42d001188bac" type="image/jpeg" />
-</item>
-<item>
-<title>Scandi Crime Drama &apos;The Last to Disappear&apos; Revives Classic Nordic Noir Appeal</title>
-<description>The review discusses the return of the classic Scandinavian crime drama genre with the new series &apos;The Last to Disappear&apos;, an Irish-Finnish co-production. Set in a remote Finnish town, the show follow...</description>
-<category>Tv crime drama</category>
-<killbait:country>GB</killbait:country>
-<link>https://killbait.com/posts/post/633f7d09-dcfd-491b-9a34-23e2ae77e2dd</link>
-<guid>https://killbait.com/posts/post/633f7d09-dcfd-491b-9a34-23e2ae77e2dd</guid>
-<pubDate>Mon, 14 Dec 2026 00:35:42 +0100</pubDate>
-<enclosure url="https://i.guim.co.uk/img/media/221484e365578a6a9c9d6148b6cb8c7bc3e57331/0_0_3516_2813/master/3516.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctcmV2aWV3LTQucG5n&amp;enable=upscale&amp;s=919452b114c337831b69a215ce1c4a97" type="image/jpeg" />
 </item>
 </channel>
 </rss>
