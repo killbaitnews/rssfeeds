@@ -6,6 +6,36 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Luxury Tea Brand Relocates Operations from NYC Following Fatal Subway Attack</title>
+<description>Royal Cathay, a luxury tea brand, announced it will move its core operations from New York City to Irvine, California, effective February 1, 2027, following the fatal subway attack on Jie Cai &apos;Jacky&apos; ...</description>
+<category>Business</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/c2a9e1ae-5108-49ac-b812-24131cd6303b</link>
+<guid>https://killbait.com/posts/post/c2a9e1ae-5108-49ac-b812-24131cd6303b</guid>
+<pubDate>Tue, 15 Dec 2026 06:45:51 +0100</pubDate>
+<enclosure url="https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/jacky-liang-memorial.jpg?ve=1&amp;tl=1" type="image/jpeg" />
+</item>
+<item>
+<title>Fed Chair Warsh Faces Critical Decision on Governor Cook&apos;s Case</title>
+<description>The White House has scheduled a hearing to examine mortgage fraud allegations against Federal Reserve Governor Lisa Cook, which could lead to President Donald Trump attempting to fire her for a second...</description>
+<category>Government &amp; policy</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/a6b49e4e-804c-448a-adba-3ef880c58708</link>
+<guid>https://killbait.com/posts/post/a6b49e4e-804c-448a-adba-3ef880c58708</guid>
+<pubDate>Tue, 15 Dec 2026 06:40:01 +0100</pubDate>
+<enclosure url="https://image.cnbcfm.com/api/v1/image/108568527-1796931026973-Federal_Reserve_Board_Open_Meeting-2308599682-Getty.jpg?v=1797253144&amp;w=1920&amp;h=1080" type="image/jpeg" />
+</item>
+<item>
+<title>ICE Agents Used Heart Emoji to Authorize Detentions Before Official Orders, Court Told</title>
+<description>U.S. Immigration and Customs Enforcement (ICE) officers testified in federal court that they conducted immigration arrests in the San Francisco Bay Area without prior official arrest orders. Instead, ...</description>
+<category>Justice</category>
+<killbait:country>GB</killbait:country>
+<link>https://killbait.com/posts/post/68bbf644-27ba-469d-a625-4ecd3593aa70</link>
+<guid>https://killbait.com/posts/post/68bbf644-27ba-469d-a625-4ecd3593aa70</guid>
+<pubDate>Tue, 15 Dec 2026 06:35:01 +0100</pubDate>
+<enclosure url="https://static.independent.co.uk/2026/12/15/01/Immigration_Agents_Testimony_88538.jpg?width=1200&amp;height=800&amp;crop=1200:800" type="image/jpeg" />
+</item>
+<item>
 <title>Porter Airlines Pilot Union Issues 72-Hour Strike Notice Amid Winter Travel Peak</title>
 <description>Porter Airlines pilots, represented by the Air Line Pilots Association, have issued a 72-hour strike notice, with potential strike action beginning as early as Thursday evening. The union, representin...</description>
 <category>Business</category>
@@ -174,36 +204,6 @@
 <guid>https://killbait.com/posts/post/4b341a38-6017-43c2-81a7-aaab70b1269c</guid>
 <pubDate>Tue, 15 Dec 2026 05:20:01 +0100</pubDate>
 <enclosure url="https://image.cnbcfm.com/api/v1/image/100802479-107788047.jpg?v=1532564676&amp;w=1920&amp;h=1080" type="image/jpeg" />
-</item>
-<item>
-<title>St. Thomas Police Investigate Body Found in Garage on Wilson Avenue</title>
-<description>St. Thomas Police are investigating a scene at a residence on Wilson Avenue following the removal of a body from a garage. The incident was reported on December 12, 2026, with updates provided on Dece...</description>
-<category>Crime</category>
-<killbait:country>CA</killbait:country>
-<link>https://killbait.com/posts/post/980ddef1-073b-4aba-99c2-4fa69dac88cc</link>
-<guid>https://killbait.com/posts/post/980ddef1-073b-4aba-99c2-4fa69dac88cc</guid>
-<pubDate>Tue, 15 Dec 2026 05:15:10 +0100</pubDate>
-<enclosure url="https://www.ctvnews.ca/resizer/v2/72LCR3YJXJHJPA2CJGA4GBZYDM.jpg?smart=true&amp;auth=1dd6001598f0ef244d88d704645cea9a743e7ca94222fe9a9a055ec534b29bec&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Delaware State Police Probe Road Rage Shooting in Georgetown After Vehicle Incident</title>
-<description>On December 9, 2026, at approximately 9:50 p.m., a road rage incident occurred on Dupont Boulevard in Georgetown, Delaware, involving a white Honda Pilot and a dark-colored Ford Fusion. The altercatio...</description>
-<category>Crime</category>
-<killbait:country>US</killbait:country>
-<link>https://killbait.com/posts/post/fcad7b89-4120-46c9-9b72-ec9080cec390</link>
-<guid>https://killbait.com/posts/post/fcad7b89-4120-46c9-9b72-ec9080cec390</guid>
-<pubDate>Tue, 15 Dec 2026 05:10:01 +0100</pubDate>
-<enclosure url="https://www.wgmd.com/wp-content/uploads/2025/04/2025-Road-Rage-Incident.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Automating Website Audits for Agencies: A Step-by-Step Guide Using n8n, Apify, and LangChain</title>
-<description>This article details a tutorial for agencies to automate website audits using n8n, Apify, and LangChain AI agents. The pipeline processes URLs, performs multi-signal audits including SSL, SEO, mobile,...</description>
-<category>Business</category>
-<killbait:country>US</killbait:country>
-<link>https://killbait.com/posts/post/bac00117-37f6-4a8d-b23e-523fb34b997d</link>
-<guid>https://killbait.com/posts/post/bac00117-37f6-4a8d-b23e-523fb34b997d</guid>
-<pubDate>Tue, 15 Dec 2026 05:07:37 +0100</pubDate>
-<enclosure url="https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Flipk2egrfyrf525ap7ta.png" type="image/jpeg" />
 </item>
 </channel>
 </rss>
