@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Queso, carne y verduras al horno: una receta versátil para compartir durante la Super Bowl</title>
+<description>&lt;article&gt;&lt;p&gt;Una receta para compartir durante la Super Bowl, un plato caliente que puede convertirse en aperitivo o comida principal y una duda sobre el punto de cocción de la carne. Estos son los ing...</description>
+<category>Gastronomía</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/6956f188-cefe-4f4a-a6f3-731758694ba9</link>
+<guid>https://killbait.com/posts/post/6956f188-cefe-4f4a-a6f3-731758694ba9</guid>
+<pubDate>Tue, 15 Dec 2026 23:35:07 +0100</pubDate>
+<enclosure url="https://pbs.twimg.com/ext_tw_video_thumb/2058568031328964608/pu/img/uFaLRT5SCihuY5iL.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>¿El ácido fluorhídrico disuelve cadáveres como en Breaking Bad? Un análisis científico</title>
 <description>El artículo analiza la escena de la serie Breaking Bad en la que el protagonista disuelve un cadáver con ácido fluorhídrico (HF), cuestionando su veracidad científica. Según el texto, el programa Myth...</description>
 <category>Cine</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/46e0e190-9cbc-438a-b3b7-856bd0bcf338</guid>
 <pubDate>Tue, 15 Dec 2026 21:10:00 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/15/consulta-previa-real-zaragoza-vs.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Garamendi defiende la inmigración regularizada y destaca el 80% de autónomos extranjeros en España</title>
-<description>Antonio Garamendi, presidente de CEOE, ha reiterado su defensa de la inmigración regularizada y ha criticado la confusión entre trabajadores inmigrantes y delincuentes. En una intervención previa a un...</description>
-<category>Economía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/c7eb2a55-3b73-4d48-bd16-418be74f0983</link>
-<guid>https://killbait.com/posts/post/c7eb2a55-3b73-4d48-bd16-418be74f0983</guid>
-<pubDate>Tue, 15 Dec 2026 21:05:00 +0100</pubDate>
-<enclosure url="https://imagenes.elpais.com/resizer/v2/FVH6DIWCSZL67JRVDZCW66GHGI.jpg?auth=3b2882069d7da1def1df898f019d48407679b06f94c82da55d2a5ebb395e36b5&amp;width=1200" type="image/jpeg" />
 </item>
 </channel>
 </rss>
