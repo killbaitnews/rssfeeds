@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>¿El ácido fluorhídrico disuelve cadáveres como en Breaking Bad? Un análisis científico</title>
+<description>El artículo analiza la escena de la serie Breaking Bad en la que el protagonista disuelve un cadáver con ácido fluorhídrico (HF), cuestionando su veracidad científica. Según el texto, el programa Myth...</description>
+<category>Cine</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/d20c984b-8de9-4b79-95a2-023e61a53a76</link>
+<guid>https://killbait.com/posts/post/d20c984b-8de9-4b79-95a2-023e61a53a76</guid>
+<pubDate>Tue, 15 Dec 2026 23:30:00 +0100</pubDate>
+<enclosure url="https://triplenlace.com/wp-content/uploads/2013/08/quimica-breaking-bad-2-triplenlace-com_.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Feijóo defiende la independencia judicial tras condena a Fernández Díaz y critica al PSOE por su silencio</title>
 <description>El líder del Partido Popular, Alberto Núñez Feijóo, ha reaccionado a la condena de 12 años de cárcel impuesta al exministro Fernando Fernández Díaz por la operación Kitchen, recordando que la sentenci...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/c7eb2a55-3b73-4d48-bd16-418be74f0983</guid>
 <pubDate>Tue, 15 Dec 2026 21:05:00 +0100</pubDate>
 <enclosure url="https://imagenes.elpais.com/resizer/v2/FVH6DIWCSZL67JRVDZCW66GHGI.jpg?auth=3b2882069d7da1def1df898f019d48407679b06f94c82da55d2a5ebb395e36b5&amp;width=1200" type="image/jpeg" />
-</item>
-<item>
-<title>Penélope Cruz revela sus inicios en Hollywood y su regreso a trabajar con Javier Bardem en &apos;El búnker&apos;</title>
-<description>La actriz Penélope Cruz ha compartido en una entrevista con Pedro Pascal, en el marco de las charlas &apos;Actors on Actors&apos; de Variety y CNN, detalles sobre sus inicios en Hollywood y su relación con su m...</description>
-<category>Cine</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/b2c71916-dce6-4a1b-8112-4c50d3402055</link>
-<guid>https://killbait.com/posts/post/b2c71916-dce6-4a1b-8112-4c50d3402055</guid>
-<pubDate>Tue, 15 Dec 2026 21:04:02 +0100</pubDate>
-<enclosure url="https://media.revistavanityfair.es/photos/6b21301d7cc323caa3c7da8b/16:9/w_1280,c_limit/GettyImages-2299599067.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
