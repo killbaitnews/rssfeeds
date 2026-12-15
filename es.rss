@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Bitwig Studio 6.2 incorpora modulación por eventos, separación de stems y compatibilidad con ARA 2</title>
+<description>Bitwig ha anunciado la beta pública de Bitwig Studio 6.2, una actualización que incorpora importantes novedades para la producción y edición musical. Entre sus principales características destacan los...</description>
+<category>Música</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/88370ea7-c660-4025-a26e-b124e89e26ce</link>
+<guid>https://killbait.com/posts/post/88370ea7-c660-4025-a26e-b124e89e26ce</guid>
+<pubDate>Tue, 15 Dec 2026 09:15:30 +0100</pubDate>
+<enclosure url="https://files.soniccdn.com/images/articles/amp/49506.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Cómo la prohibición de llevar espadas en Japón impulsó la fabricación de cuchillos de cocina</title>
+<description>La historia de los cuchillos japoneses de cocina está estrechamente relacionada con la tradición de los antiguos maestros espaderos y con los profundos cambios sociales que experimentó Japón durante l...</description>
+<category>Historia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/a15553c5-45bf-4a07-8645-6abceb9e2af9</link>
+<guid>https://killbait.com/posts/post/a15553c5-45bf-4a07-8645-6abceb9e2af9</guid>
+<pubDate>Tue, 15 Dec 2026 09:12:25 +0100</pubDate>
+<enclosure url="https://magazine.hamonoclub.com/img/hero-haitorei-espaderos.webp" type="image/jpeg" />
+</item>
+<item>
 <title>Audiencia Provincial de Cáceres absuelve a guardia civil que disparó contra ganadero en operativo antidroga</title>
 <description>La Audiencia Provincial de Cáceres ha absuelto a un guardia civil que disparó contra un ganadero de Alcuéscar en julio de 2024, al considerar que actuó en cumplimiento de su deber durante un operativo...</description>
 <category>Criminalidad</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/ab0a35fd-3e21-4e60-8651-3e57c24a4c70</guid>
 <pubDate>Tue, 15 Dec 2026 07:55:00 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/05/imagen-2026-05-16t041802.756-041821.png" type="image/jpeg" />
-</item>
-<item>
-<title>Venezuela libera a 1,200 presos políticos en gesto de reconciliación</title>
-<description>La presidenta interina de Venezuela, Delcy Rodríguez, anunció el indulto de 1,200 condenados o procesados por motivos políticos o violencia, incluyendo más de 300 presos liberados en un acto público e...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/99217e62-3568-454c-8595-c58dba08a757</link>
-<guid>https://killbait.com/posts/post/99217e62-3568-454c-8595-c58dba08a757</guid>
-<pubDate>Tue, 15 Dec 2026 07:50:00 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/venezuela-indulta-a-mil-200-presos-en-su-mayoria-por-motivos-politicos-223915.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Alejandra Guzmán niega demanda por cancelación de concierto en Veracruz: &apos;No hay contratos ni pruebas&apos;</title>
-<description>La cantante mexicana Alejandra Guzmán se pronunció sobre las supuestas acciones legales anunciadas por el empresario Bernardo Barrios, quien alega que la cancelación de su concierto en Veracruz generó...</description>
-<category>Música</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/d81e2e90-4d8c-4c5b-9fc5-ddaf7576325c</link>
-<guid>https://killbait.com/posts/post/d81e2e90-4d8c-4c5b-9fc5-ddaf7576325c</guid>
-<pubDate>Tue, 15 Dec 2026 07:46:29 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/TVKJBPKVCVEYJFKUNCEGDKRAR4.jpg?smart=true&amp;auth=452b5843c29fed93e4379c383c3d930e423edd2267426b2eb43fa21e7a2ef363&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
