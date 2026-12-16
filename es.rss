@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Luis Escobar: del teatro a la pantalla, un aristócrata que desafió la censura franquista</title>
+<description>Luis Escobar, nacido en Madrid en 1908, fue un aristócrata que, en lugar de dedicarse a la ociosidad propia de su clase, se dedicó a las artes escénicas. Durante la Guerra Civil, se alistó en el bando...</description>
+<category>Cine</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/871d5cae-ade6-492d-a9b0-ea97d4381d8b</link>
+<guid>https://killbait.com/posts/post/871d5cae-ade6-492d-a9b0-ea97d4381d8b</guid>
+<pubDate>Wed, 16 Dec 2026 10:49:46 +0100</pubDate>
+<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/1876af4f-96f2-47aa-af85-33e8e139029d_16-9-discover-aspect-ratio_default_0_x565y258.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>El Debate despierta críticas por encuesta sobre el orden de despidos en TVE</title>
 <description>La web &apos;El Debate&apos; ha publicado una encuesta entre sus lectores preguntando qué presentador de TVE debe salir primero, lo que ha generado una oleada de indignación. La encuesta, titulada &apos;¿Qué present...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/e16f489d-ab52-480b-ba17-98cb6030d7f0</guid>
 <pubDate>Wed, 16 Dec 2026 08:30:47 +0100</pubDate>
 <enclosure url="https://s2.ppllstatics.com/larioja/www/multimedia/local/2026/12/10/pastillas-tranquilizantes-Rjunl0mtRE4WMBGyTRFXlEM-1200x840@La%20Rioja.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Avengers: Doomsday obtiene calificación baja en Rotten Tomatoes, se convierte en la peor evaluada de la saga</title>
-<description>La película &apos;Avengers: Doomsday&apos;, dirigida por los hermanos Russo y protagonizada por Robert Downey Jr. como Dr. Doom, debutó en Rotten Tomatoes con un 49% de aprobación que posteriormente se ubicó en...</description>
-<category>Cine</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/83efe8b1-d79b-4fa9-a830-487e55ae6008</link>
-<guid>https://killbait.com/posts/post/83efe8b1-d79b-4fa9-a830-487e55ae6008</guid>
-<pubDate>Wed, 16 Dec 2026 08:15:00 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/I2TX24S4QBA2FH2FLC752LCSKE.png?auth=e3814c28deb6c21cc1e59dec4c02837594d2880f7fe5dddcb3d40a1db9a0c0c9" type="image/jpeg" />
 </item>
 </channel>
 </rss>
