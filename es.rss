@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Brechas.es: Plataforma que registra filtraciones de datos personales en empresas españolas</title>
+<description>Brechas.es, creado por Midudev, es una base de datos que recopila brechas de seguridad y filtraciones de datos personales en empresas españolas. El proyecto, actualizado manualmente con información co...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/e2501ccb-e39c-4fb3-8cb8-e401ba71e69a</link>
+<guid>https://killbait.com/posts/post/e2501ccb-e39c-4fb3-8cb8-e401ba71e69a</guid>
+<pubDate>Wed, 16 Dec 2026 23:10:32 +0100</pubDate>
+<enclosure url="https://img.microsiervos.com/images2026/registro-brechas-seguridad-espana.webp" type="image/jpeg" />
+</item>
+<item>
+<title>La Policía desmantela red de corrupción laboral en el puerto de Valencia vinculada al narcotráfico</title>
+<description>La Policía Nacional ha desmantelado una trama en el puerto de Valencia en la que dirigentes del sindicato Coordinadora Estatal de Trabajadores del Mar y directivos de empresas portuarias supuestamente...</description>
+<category>Criminalidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/629143c6-0965-45c4-a047-34401b0c4a86</link>
+<guid>https://killbait.com/posts/post/629143c6-0965-45c4-a047-34401b0c4a86</guid>
+<pubDate>Wed, 16 Dec 2026 23:05:19 +0100</pubDate>
+<enclosure url="https://imagenes.elpais.com/resizer/v2/KWEUPDUWIZA4ROPU3GCCMZ3YDM.jpg?auth=92843b276a377fc0dbea45927e4fe52a6d014a1ac34fbdb6b08bbbf226371335&amp;width=1200" type="image/jpeg" />
+</item>
+<item>
 <title>EE.UU. aprueba primer test sanguíneo para detectar múltiples tipos de cáncer sin síntomas</title>
 <description>La Agencia de Alimentos y Medicamentos de Estados Unidos (FDA) ha aprobado por primera vez un test sanguíneo llamado Galleri, destinado a adultos mayores de 50 años sin sospecha de tumores. Este test,...</description>
 <category>Salud</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/8edcaa85-5a39-4260-aa3f-53190c109d56</guid>
 <pubDate>Wed, 16 Dec 2026 21:00:05 +0100</pubDate>
 <enclosure url="https://www.euribor.com.es/wp-content/uploads/2026/12/cacaina.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Sudamérica obtendrá hasta ocho plazas directas para el Mundial 2030, según decisión de la FIFA</title>
-<description>El Consejo de la FIFA aprobó tres plazas directas adicionales para Sudamérica y otras dos que podrían definirse mediante repescas intercontinentales para el Mundial 2030. Argentina, Paraguay y Uruguay...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/3c318d0f-ca05-4f28-90a3-cd2c65135464</link>
-<guid>https://killbait.com/posts/post/3c318d0f-ca05-4f28-90a3-cd2c65135464</guid>
-<pubDate>Wed, 16 Dec 2026 20:56:10 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/16/presidente-conmebol-anuncio-noticia-foto.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>RAE deja de registrar &apos;Cruzazulear&apos; y &apos;Cruzazuleada&apos; tras el bicampeonato de Cruz Azul</title>
-<description>La Real Academia Española (RAE) ha eliminado los términos &apos;cruzazulear&apos; y &apos;cruzazuleada&apos; de su observatorio de palabras, tras el bicampeonato del equipo de fútbol Cruz Azul. Estos términos, que se uti...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/b565828c-1f49-4370-be39-bc9de31f5cbc</link>
-<guid>https://killbait.com/posts/post/b565828c-1f49-4370-be39-bc9de31f5cbc</guid>
-<pubDate>Wed, 16 Dec 2026 20:25:11 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/16/rae-observatorio-concepto-cruzazulear-cruzazuleada.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
