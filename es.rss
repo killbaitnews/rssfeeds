@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>ABC despidió a Joan Guirado tras revelar que simuló una crónica sobre el vuelo de Puigdemont</title>
+<description>El diario ABC ha acordado la salida del periodista Joan Guirado tras retirar una crónica sobre el vuelo de Carles Puigdemont desde Bruselas a Barcelona. Fuentes de Vocento, grupo editor, indicaron que...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/ef08afd7-4563-4ea5-b709-c62e1531ce4b</link>
+<guid>https://killbait.com/posts/post/ef08afd7-4563-4ea5-b709-c62e1531ce4b</guid>
+<pubDate>Wed, 16 Dec 2026 05:12:41 +0100</pubDate>
+<enclosure url="https://www.elconfidencialdigital.com/media/elconfidencialdigital/images/2026/12/15/2026121511004730853.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>José Antonio Cruz Medina asume la Fiscalía de Michoacán tras ser designado por el Congreso</title>
+<description>El Congreso de Michoacán designó por unanimidad a José Antonio Cruz Medina como nuevo titular de la Fiscalía General del Estado (FGE), en sustitución de Carlos Torres Piña, quien renunció el 18 de sep...</description>
+<category>Justicia</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/26bbb5b7-e312-4b48-8011-ff3531775f39</link>
+<guid>https://killbait.com/posts/post/26bbb5b7-e312-4b48-8011-ff3531775f39</guid>
+<pubDate>Wed, 16 Dec 2026 05:05:00 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/nuevo-fiscal-michoacan-183107.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Investigación revela triangulación de fondos públicos en despachos del gobernador Samuel García</title>
 <description>La investigación publicada en septiembre de 2024 por Proceso documenta presuntas redes de triangulación de recursos públicos hacia cuentas privadas vinculadas con el gobernador de Nuevo León, Samuel G...</description>
 <category>Política</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/f9b14830-1fa8-4fa8-9bd9-b09734d94ac9</guid>
 <pubDate>Wed, 16 Dec 2026 01:55:00 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/EVZQ3KWO4BHSDNFOKFIPER5NUI.png?auth=0b4122e70a994a4c4de3731b86456189e9d9e04311233353888bfece25cd863c" type="image/jpeg" />
-</item>
-<item>
-<title>Aficionados del Real Zaragoza atacan autobús del Barcelona antes del partido de Copa del Rey, ambos equipos condenan el acto</title>
-<description>El autobús del Barcelona fue atacado por aficionados rivales antes del partido de Copa del Rey contra el Real Zaragoza, lo que provocó que se rompieran las ventanas tras ser apedreado con botellas. La...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/9190962a-80ef-4415-b4cc-44a36b92f29a</link>
-<guid>https://killbait.com/posts/post/9190962a-80ef-4415-b4cc-44a36b92f29a</guid>
-<pubDate>Wed, 16 Dec 2026 01:52:25 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Aficionados_del_Deportes_Tolima.jpg/1280px-Aficionados_del_Deportes_Tolima.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>André Jardine celebra el segundo aniversario del tricampeonato de América con un mensaje en redes</title>
-<description>El entrenador brasileño André Jardine, actualmente sin equipo tras su salida del Shabab Al-Ahli de los Emiratos Árabes Unidos, recordó el tricampeonato del Club América en la Liga MX, logrado hace dos...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/eba253f5-1635-453f-bf97-0752725b75e0</link>
-<guid>https://killbait.com/posts/post/eba253f5-1635-453f-bf97-0752725b75e0</guid>
-<pubDate>Wed, 16 Dec 2026 01:35:00 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/15/andre-jardine-recuerda-tricampeonato-america.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
