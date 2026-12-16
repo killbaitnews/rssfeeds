@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El Bebeto confirma que se encuentra bien tras ataque armado en Puebla; dos compañeros heridos</title>
+<description>El cantante El Bebeto confirmó que se encuentra bien tras un ataque armado ocurrido en el autobús en el que viajaba junto con su equipo en Puebla. Dos de sus compañeros resultaron heridos, uno de ello...</description>
+<category>Criminalidad</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/0ca3141c-6e1d-44a2-810d-8b54b15ed419</link>
+<guid>https://killbait.com/posts/post/0ca3141c-6e1d-44a2-810d-8b54b15ed419</guid>
+<pubDate>Wed, 16 Dec 2026 07:15:00 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/el-autobus-donde-viajaba-el-bebeto-fue-atacado-205952.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Un motor de ajedrez de bajo coste y sin búsqueda en un chip de $2 alcanza 1730 en Lichess</title>
+<description>Un equipo de desarrolladores ha creado un motor de ajedrez llamado TinyPawn que funciona en un chip Wi-Fi de solo $2 (ESP8266) y un ESP32-S3. El motor utiliza una red neuronal de 0,88 millones de pará...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c4d808be-04f4-4df1-a1a0-62fc6a7352c4</link>
+<guid>https://killbait.com/posts/post/c4d808be-04f4-4df1-a1a0-62fc6a7352c4</guid>
+<pubDate>Wed, 16 Dec 2026 07:11:17 +0100</pubDate>
+<enclosure url="https://repository-images.githubusercontent.com/1493766592/87c1c8b7-6337-44a2-9214-fa3f675192a0" type="image/jpeg" />
+</item>
+<item>
 <title>Cómic &apos;Nanbanjin&apos; explora la amistad y aceptación entre civilizaciones en un relato visual de 480 páginas</title>
 <description>El cómic &apos;Nanbanjin&apos;, publicado por Norma Editorial, narra el encuentro entre Europa y Japón durante el periodo Muromachi del siglo XVI a través de dos perspectivas: la del soldado portugués Fernando ...</description>
 <category>Cómic</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/f63afd04-0989-42d1-bf82-2431bb6f0222</guid>
 <pubDate>Wed, 16 Dec 2026 04:10:54 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/XM6D3OCJXVBRTDHIQS242UP6MI.png?auth=8f1070d6319996e83ef6629efbb51a0142bc91d89bb09c2f7d0aaa14f5d502d9" type="image/jpeg" />
-</item>
-<item>
-<title>Tigres suspende operaciones de fichajes hasta definir nuevo entrenador</title>
-<description>El club Tigres de la Liga MX se encuentra en una situación de espera en el mercado de fichajes debido a la falta de un entrenador definitivo. Según la información proporcionada, la directiva del equip...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/6e7e473b-f11f-49ce-8770-dfd05edce1e2</link>
-<guid>https://killbait.com/posts/post/6e7e473b-f11f-49ce-8770-dfd05edce1e2</guid>
-<pubDate>Wed, 16 Dec 2026 04:05:00 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/15/marcelo-flores-jugadores-saldrian-equipo.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Pablo Hernández de Cos, nuevo presidente del BCE, podría exigir a Francia reformas fiscales similares a las de España en 2012</title>
-<description>Según un informe de BCA Research, Pablo Hernández de Cos, recién nombrado presidente del Banco Central Europeo (BCE), no seguirá la línea de los &apos;palomas&apos; monetarios, sino que defenderá una estricta d...</description>
-<category>Economía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ca80ad50-a201-4633-849a-527207e420f5</link>
-<guid>https://killbait.com/posts/post/ca80ad50-a201-4633-849a-527207e420f5</guid>
-<pubDate>Wed, 16 Dec 2026 03:49:40 +0100</pubDate>
-<enclosure url="https://s03.s3c.es/imag/_v0/1200x675/8/b/3/cos-europa-bce.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
