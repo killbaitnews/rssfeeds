@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Estudio satelital identifica 559 zonas en España con hundimiento del terreno vinculado al estrés hídrico de acuíferos</title>
+<description>Un estudio liderado por el Instituto Geológico y Minero de España (IGME-CSIC) ha identificado 559 zonas en España donde el terreno presenta descenso asociado al estrés hídrico de los acuíferos. El aná...</description>
+<category>Geología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/3ba9152a-0fe2-4dea-858e-06266317f241</link>
+<guid>https://killbait.com/posts/post/3ba9152a-0fe2-4dea-858e-06266317f241</guid>
+<pubDate>Wed, 16 Dec 2026 19:56:06 +0100</pubDate>
+<enclosure url="https://www.csic.es/sites/default/files/noticia/2026-12-14/WhatsApp%20Image%202026-12-11%20at%2014.25.33.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Silvia Intxaurrondo destaca el eslabón omitido en la sentencia de la Kitchen en &apos;La Hora de La 1&apos;</title>
 <description>Silvia Intxaurrondo, presentadora de &apos;La Hora de La 1&apos; en TVE, ha analizado en profundidad la sentencia del caso Kitchen, destacando un &apos;eslabón que falta&apos; en la cadena de mando del Ministerio del Int...</description>
 <category>Justicia</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/5a17c03b-7e86-4d09-bda9-b72691931b51</guid>
 <pubDate>Wed, 16 Dec 2026 17:01:52 +0100</pubDate>
 <enclosure url="https://pbs.twimg.com/amplify_video_thumb/2132937093395410944/img/jLjVlwae7EaRLQIY.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Usuarios deben vincular su número celular con CURP antes del 15 de diciembre para evitar suspensión</title>
-<description>La Comisión Reguladora de Telecomunicaciones (CRT) exhorta a los usuarios de telefonía móvil en México a completar el registro obligatorio de sus líneas celulares antes del 15 de diciembre. Este día v...</description>
-<category>Telecomunicaciones</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/520ba42d-47fd-4385-972d-e6b04189ff2d</link>
-<guid>https://killbait.com/posts/post/520ba42d-47fd-4385-972d-e6b04189ff2d</guid>
-<pubDate>Wed, 16 Dec 2026 16:55:58 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/SUXPZYNY7ZBH3C3R7LK6X3G3CQ.jpg?auth=0c3c1128a3cd0eb59679f0e39aeb8ee4ee70b85d3f9a853180fcf4c2bc20b47e" type="image/jpeg" />
 </item>
 </channel>
 </rss>
