@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Protocolo ONCF permite la federación de comentarios en noticias independientes</title>
+<description>El protocolo Open News Comment Federation (ONCF), desarrollado por Rafael Pastor, busca resolver el problema de que los comentarios en noticias se queden aislados en plataformas independientes. Este p...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/23a2628e-5b63-4a46-be98-9086b74d16e6</link>
+<guid>https://killbait.com/posts/post/23a2628e-5b63-4a46-be98-9086b74d16e6</guid>
+<pubDate>Wed, 16 Dec 2026 12:45:23 +0100</pubDate>
+<enclosure url="https://opengraph.githubassets.com/04f90c2e6fa4f6d0bee4730fa2fe706b2eda4d17731d566490aaec6124d88470/rafapedroche/oncf-protocol" type="image/jpeg" />
+</item>
+<item>
+<title>Federica Montseny y su ambición política en el contexto de la Guerra Civil española</title>
+<description>El artículo, publicado en el contexto del 90º aniversario de la Guerra Civil española, recrea un día en 1936 desde la perspectiva de José Ángel Mañas. Se centra en Federica Montseny, figura anarquista...</description>
+<category>Historia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/f1396f28-933e-46ba-b765-eb647bb650fc</link>
+<guid>https://killbait.com/posts/post/f1396f28-933e-46ba-b765-eb647bb650fc</guid>
+<pubDate>Wed, 16 Dec 2026 12:40:05 +0100</pubDate>
+<enclosure url="https://cdn.zendalibros.com/wp-content/uploads/2026/12/federica-montseny.png" type="image/jpeg" />
+</item>
+<item>
 <title>El Gobierno de Ayuso inicia expedientes contra sindicalistas forestales por participar en manifestación por la educación pública</title>
 <description>El Gobierno regional de Madrid, liderado por Isabel Díaz Ayuso, ha iniciado un proceso de sanciones contra cinco representantes sindicales de bomberos forestales de Tragsa. La medida se adopta tras la...</description>
 <category>Politica</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/3dc6d022-8d91-417d-b906-dfc02505e356</guid>
 <pubDate>Wed, 16 Dec 2026 10:00:00 +0100</pubDate>
 <enclosure url="https://live.staticflickr.com/8392/8582017913_6c1f5b0aae_b.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Congreso de CDMX discutirá Ley de Rentas Justas para limitar alzas en alquileres a la inflación</title>
-<description>El Congreso de la Ciudad de México se prepara para discutir la iniciativa de Ley de Rentas Justas, propuesta por Morena, que busca limitar los aumentos en el alquiler de viviendas a la inflación anual...</description>
-<category>Derecho a la vivienda</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/74f42406-063e-4237-9779-075cd815cd84</link>
-<guid>https://killbait.com/posts/post/74f42406-063e-4237-9779-075cd815cd84</guid>
-<pubDate>Wed, 16 Dec 2026 09:55:00 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/07/sat-vigila-renta-casas-departamentos-125341.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Exvocero de La Luz del Mundo, Silem &apos;N&apos;, detenido en Veracruz por orden internacional por crimen organizado</title>
-<description>Silem &apos;N&apos;, exvocero y apoderado legal de la iglesia La Luz del Mundo, fue detenido en Xalapa, Veracruz, a las 16:15 horas del 15 de diciembre, según informó la Policía Estatal de Veracruz. El detenido...</description>
-<category>Criminalidad</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/c293dde6-7e09-496d-8715-28b336f31938</link>
-<guid>https://killbait.com/posts/post/c293dde6-7e09-496d-8715-28b336f31938</guid>
-<pubDate>Wed, 16 Dec 2026 09:52:25 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/RGPYYMAGGVHPLCF7MPJJNOQ4X4.jpeg?smart=true&amp;auth=25cfb746daf36dfd803b0b790e3a47de6c88e041076472e21d90c319204ebcd2&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
