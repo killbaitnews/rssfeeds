@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Bruselas acusa a España de discriminación laboral en empleo temporal público</title>
+<description>La Comisión Europea ha denunciado a España ante el Tribunal de Justicia de la Unión Europea por dos infracciones relacionadas con el empleo temporal en el sector público. Según el Ejecutivo comunitari...</description>
+<category>Justicia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/394a6e0a-f0cb-4992-b75f-913d7a5a63e7</link>
+<guid>https://killbait.com/posts/post/394a6e0a-f0cb-4992-b75f-913d7a5a63e7</guid>
+<pubDate>Wed, 16 Dec 2026 21:45:21 +0100</pubDate>
+<enclosure url="https://efe.com/wp-content/uploads/2026/12/Bruselas-lleva-a-Espana-ante-la-Justicia-europea-por-el-empleo-temporal-del-sector-publico.webp" type="image/jpeg" />
+</item>
+<item>
+<title>Baby Audio lanza BA-Connect, un entorno modular con 51 módulos para crear sintetizadores personalizados</title>
+<description>Baby Audio ha abierto la beta gratuita de BA-Connect, un entorno modular con 51 módulos que funciona como plugin para DAWs y como aplicación independiente. El software permite crear sintetizadores per...</description>
+<category>Música</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/34895fe9-3886-4a27-8a9c-8a2609717448</link>
+<guid>https://killbait.com/posts/post/34895fe9-3886-4a27-8a9c-8a2609717448</guid>
+<pubDate>Wed, 16 Dec 2026 21:35:59 +0100</pubDate>
+<enclosure url="https://files.soniccdn.com/images/articles/amp/49531.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Peso mexicano se debilita ante amenaza de nuevos aranceles de EU y cierre de producción en Tijuana</title>
 <description>El peso mexicano perdió valor durante la sesión nocturna, alcanzando un máximo de 19.94 y un mínimo de 19.87 pesos por dólar. Según Bloomberg, inició con una apreciación de 0.07% a 19.88 pesos por dól...</description>
 <category>Economía</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/f464414e-b44d-479d-8ec2-5df67c7eb261</guid>
 <pubDate>Wed, 16 Dec 2026 19:18:52 +0100</pubDate>
 <enclosure url="https://www.jotdown.es/wp-content/uploads/2026/12/61Q3pgdiwQL._SL1135_bn.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Un caso médico alerta sobre los riesgos de abrir botellas de champán sin precauciones</title>
-<description>Un hombre de 83 años sufrió una grave lesión ocular tras ser golpeado por el corcho de una botella de champán en un accidente ocurrido hace varios años. El incidente, analizado en un estudio publicado...</description>
-<category>Salud</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/a3836a33-45e5-41ca-b579-ba247b37637b</link>
-<guid>https://killbait.com/posts/post/a3836a33-45e5-41ca-b579-ba247b37637b</guid>
-<pubDate>Wed, 16 Dec 2026 19:15:00 +0100</pubDate>
-<enclosure url="https://imagenes.elpais.com/resizer/v2/3FN3ONNGRRFYXIT2TZA4O5SZJ4.jpg?auth=d67b6bda0972be980d47d7a815488eddd88027f18950bd92ba31b8b47190bfcd&amp;width=1200" type="image/jpeg" />
-</item>
-<item>
-<title>Ayuso reduce el presupuesto de vivienda para 2027 en un 26,8% con una disminución de 202 millones de euros</title>
-<description>El Gobierno de Madrid ha reducido las partidas de gasto en vivienda para el año 2027, pasando de 754,1 millones de euros a 551,8 millones, lo que supone una reducción del 26,8%. La inversión real tamb...</description>
-<category>Vivienda</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/e3d7407a-b8c7-445e-91f3-a80224b61128</link>
-<guid>https://killbait.com/posts/post/e3d7407a-b8c7-445e-91f3-a80224b61128</guid>
-<pubDate>Wed, 16 Dec 2026 19:01:19 +0100</pubDate>
-<enclosure url="https://www.elplural.com/uploads/s1/51/74/09/8/la-presidenta-de-la-comunidad-de-madrid-isabel-diaz-ayuso-ep-1_17_1200x630.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
