@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>European Space Agency Approves Independent Human Spaceflight Program</title>
+<description>European space ministers have authorized the European Space Agency (ESA) to develop an independent human spaceflight program, aiming to send astronauts to the Moon without relying on NASA or SpaceX. T...</description>
+<category>Space</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/7a2f46dd-a96d-4310-828c-80e8bfd1a0f7</link>
+<guid>https://killbait.com/posts/post/7a2f46dd-a96d-4310-828c-80e8bfd1a0f7</guid>
+<pubDate>Wed, 16 Dec 2026 08:15:01 +0100</pubDate>
+<enclosure url="https://a.fsdn.com/sd/topics/space_64.png" type="image/jpeg" />
+</item>
+<item>
 <title>Rottinger Hip Surgery Technique Allows Faster Mobility and Reduced Recovery Restrictions</title>
 <description>The Rottinger hip surgery method, introduced at Singapore General Hospital (SGH) and Changi General Hospital (CGH) since early 2023, enables patients to move sooner without strict post-operative restr...</description>
 <category>Health</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/a91549dc-2a3b-4587-bee7-238f3f869997</guid>
 <pubDate>Wed, 16 Dec 2026 06:35:01 +0100</pubDate>
 <enclosure url="https://media.wired.com/photos/6b2090899eb16f2016b15902/191:100/w_1280,c_limit/Science_Exclusive-%20Science%20Corp_v2.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>NHS England to Launch Pharmacy-Based Vaccination Catch-Up Program for Ages 16-24 Starting 2027</title>
-<description>NHS England has announced a new community pharmacy service to provide catch-up vaccinations for young people aged 16-24 who missed school-based immunizations. The service, set to begin in February 202...</description>
-<category>Health</category>
-<killbait:country>US</killbait:country>
-<link>https://killbait.com/posts/post/5f77cfc7-1325-4b9a-b510-c7038eabc49a</link>
-<guid>https://killbait.com/posts/post/5f77cfc7-1325-4b9a-b510-c7038eabc49a</guid>
-<pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
-<enclosure url="https://pharmaceutical-journal.com/wp-content/uploads/2026/12/National-pharmacy-vaccination-catch-up-service-for-young-people-to-begin-in-2027.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
