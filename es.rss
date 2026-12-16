@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El tráiler de &apos;El señor de los anillos: La caza de Gollum&apos; refleja la saturación de franquicias y la falta de innovación en Hollywood</title>
+<description>El artículo analiza el tráiler de &apos;El señor de los anillos: La caza de Gollum&apos;, criticando su enfoque como un ejemplo de fan service barato y falta de creatividad en Hollywood. El autor señala que la ...</description>
+<category>Cine</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/0c5aba66-029c-40d8-8ead-f708bf762628</link>
+<guid>https://killbait.com/posts/post/0c5aba66-029c-40d8-8ead-f708bf762628</guid>
+<pubDate>Wed, 16 Dec 2026 09:15:00 +0100</pubDate>
+<enclosure url="https://i.blogs.es/f41393/senor/840_560.jpeg" type="image/jpeg" />
+</item>
+<item>
+<title>La Comisión Europea examina si la recalificación de Valdebebas constituye una ayuda pública incompatible con normas comunitarias</title>
+<description>La Comisión Europea está analizando si la recalificación de los terrenos de la Ciudad Deportiva del Real Madrid en Valdebebas, que elevaría su valor a 360,1 millones de euros, constituye una ayuda púb...</description>
+<category>Deportes</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/bcc1ac17-65d1-469d-8ea9-3eede1157a27</link>
+<guid>https://killbait.com/posts/post/bcc1ac17-65d1-469d-8ea9-3eede1157a27</guid>
+<pubDate>Wed, 16 Dec 2026 09:12:46 +0100</pubDate>
+<enclosure url="https://elfolio.es/wp-content/uploads/2026/12/ayudas-al-Real-Madrid-en-Valdebebas.webp" type="image/jpeg" />
+</item>
+<item>
 <title>Microsoft exigirá UEFI como requisito obligatorio para Windows a partir de 2027, eliminando soporte para BIOS Legacy</title>
 <description>Microsoft ha confirmado que a partir de principios de 2027, las nuevas versiones de Windows requerirán el uso exclusivo de firmware UEFI para el arranque, eliminando la compatibilidad con BIOS Legacy....</description>
 <category>Tecnología</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/8f704c46-b43b-4f31-a0bd-0fb3642d706b</guid>
 <pubDate>Wed, 16 Dec 2026 06:05:00 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/BPRPGDL7FJHXBIDADKY64ZE7RI.png?auth=b343ccac6b277c45d7806fa5a4785a58af080e8d6ee8a1678b7b1afd1726a6c9" type="image/jpeg" />
-</item>
-<item>
-<title>Garamendi destaca que el 80% de los nuevos autónomos en España son extranjeros, según datos de la Seguridad Social</title>
-<description>El presidente de la CEOE, Antonio Garamendi, ha recordado a Vox que de los 85.000 autónomos dados de alta en España este año, el 80% son extranjeros, destacando que estos trabajadores ocupan puestos i...</description>
-<category>Empresas</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/386c2d2d-0be5-47e4-8fc7-a9f468e5a743</link>
-<guid>https://killbait.com/posts/post/386c2d2d-0be5-47e4-8fc7-a9f468e5a743</guid>
-<pubDate>Wed, 16 Dec 2026 05:49:40 +0100</pubDate>
-<enclosure url="https://www.infobae.com/resizer/v2/23HKZC6OGFDHJBYM5UGPBFTWHE.jpg?auth=300c4decb332eee4f6e9436b0c1ac3f644bfb5f1571c53f5a20116aeadb8f66b&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/jpeg" />
-</item>
-<item>
-<title>Regreso de paisanos a México: límites y excepciones para ingresar mercancías sin impuestos</title>
-<description>Durante la temporada navideña, millones de personas regresan a México desde Estados Unidos, llevando consigo regalos y artículos personales. Según la Secretaría de Relaciones Exteriores (SRE) y la Age...</description>
-<category>Viajes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/b9d19f3b-167d-4c96-b25a-ca2a1a124539</link>
-<guid>https://killbait.com/posts/post/b9d19f3b-167d-4c96-b25a-ca2a1a124539</guid>
-<pubDate>Wed, 16 Dec 2026 05:35:00 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/paisanos-que-pueden-ingresar-en-aduanas-183532.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
