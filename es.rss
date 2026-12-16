@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Alemania implementará donación de órganos por defecto, salvo rechazo expreso</title>
+<description>El Bundestag alemán ha aprobado una ley que establece la donación de órganos por defecto para todos los ciudadanos, salvo que expresen su rechazo en vida. La votación, con 355 votos a favor, 211 en co...</description>
+<category>Salud</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/7f83248d-7069-4e35-9c14-f30eebeebfc6</link>
+<guid>https://killbait.com/posts/post/7f83248d-7069-4e35-9c14-f30eebeebfc6</guid>
+<pubDate>Wed, 16 Dec 2026 03:12:46 +0100</pubDate>
+<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2021/06/08/el-hospital-miguel-servet-realiza-la-primera-donacion-de-organos-en-asistolia-con-apoyo-de-los-sistemas-ecmo.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Picardo alerta al PP sobre el riesgo para las relaciones con Reino Unido si se bloquea el acuerdo de Gibraltar</title>
 <description>El ministro principal de Gibraltar, Fabián Picardo, ha advertido al Partido Popular (PP) de que vetar el Acuerdo sobre Gibraltar en la UE pondría en peligro las relaciones con Reino Unido. En una entr...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/d3a93670-c38d-4aac-94e0-d4b03e8d0e47</guid>
 <pubDate>Wed, 16 Dec 2026 00:10:03 +0100</pubDate>
 <enclosure url="https://pbs.twimg.com/amplify_video_thumb/2132605294106525697/img/P_vfM0Tr_5bn38WH.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Congreso de EE.UU. presenta tres propuestas para garantizar el futuro del Seguro Social</title>
-<description>El Congreso de Estados Unidos analiza tres proyectos de ley para asegurar la continuidad del Seguro Social y proteger los pagos a millones de jubilados. Los planes, impulsados por demócratas e indepen...</description>
-<category>Pensiones</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/0462fb8a-8ab1-44d0-b2ab-521df961e84e</link>
-<guid>https://killbait.com/posts/post/0462fb8a-8ab1-44d0-b2ab-521df961e84e</guid>
-<pubDate>Wed, 16 Dec 2026 00:05:00 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/seguro-social-en-ee.-uu.-tres-planes-en-el-congreso-para-salvar-los-fondos-114142.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
