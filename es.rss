@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Menéame confirma robo de correos y contraseñas cifradas de usuarios en ataque de septiembre</title>
+<description>Menéame, plataforma de microblogging español, confirmó una brecha de seguridad el 14 de septiembre de 2022, detectada semanas después cuando se identificó que un foro vendía datos de usuarios. El ataq...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/5191fade-ebcc-4b9b-bfb3-039ca2f6fd80</link>
+<guid>https://killbait.com/posts/post/5191fade-ebcc-4b9b-bfb3-039ca2f6fd80</guid>
+<pubDate>Thu, 17 Dec 2026 00:45:10 +0100</pubDate>
+<enclosure url="https://brechas.es/og/brecha/meneame-2022-10-03.png" type="image/jpeg" />
+</item>
+<item>
 <title>Mundial 2030 mantendrá 48 selecciones con nuevos anfitriones y ajustes en el repechaje</title>
 <description>La FIFA ha anunciado los cambios para la Copa del Mundo de 2030, manteniendo el formato de 48 selecciones. España, Marruecos y Portugal serán anfitriones directos, junto con Argentina, Paraguay y Urug...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/72e2b2b2-e128-4081-b04f-b7dafd500743</guid>
 <pubDate>Wed, 16 Dec 2026 21:50:00 +0100</pubDate>
 <enclosure url="https://img.microsiervos.com/images2026/polyhedron.webp" type="image/jpeg" />
-</item>
-<item>
-<title>Bruselas acusa a España de discriminación laboral en empleo temporal público</title>
-<description>La Comisión Europea ha denunciado a España ante el Tribunal de Justicia de la Unión Europea por dos infracciones relacionadas con el empleo temporal en el sector público. Según el Ejecutivo comunitari...</description>
-<category>Justicia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/394a6e0a-f0cb-4992-b75f-913d7a5a63e7</link>
-<guid>https://killbait.com/posts/post/394a6e0a-f0cb-4992-b75f-913d7a5a63e7</guid>
-<pubDate>Wed, 16 Dec 2026 21:45:21 +0100</pubDate>
-<enclosure url="https://efe.com/wp-content/uploads/2026/12/Bruselas-lleva-a-Espana-ante-la-Justicia-europea-por-el-empleo-temporal-del-sector-publico.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
