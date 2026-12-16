@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Microsoft exigirá UEFI como requisito obligatorio para Windows a partir de 2027, eliminando soporte para BIOS Legacy</title>
+<description>Microsoft ha confirmado que a partir de principios de 2027, las nuevas versiones de Windows requerirán el uso exclusivo de firmware UEFI para el arranque, eliminando la compatibilidad con BIOS Legacy....</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/cfad55ca-196e-486e-a8d7-ba6c480dda66</link>
+<guid>https://killbait.com/posts/post/cfad55ca-196e-486e-a8d7-ba6c480dda66</guid>
+<pubDate>Wed, 16 Dec 2026 08:49:21 +0100</pubDate>
+<enclosure url="https://www.softzone.es/app/uploads-softzone.es/2026/12/windows-bios-legacy-uefi-2027.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Jugadoras históricas celebran décimo aniversario del América Femenil con mensajes emotivos</title>
+<description>El América Femenil celebra su décimo aniversario, momento en el que figuras históricas del equipo como Nicki Hernández, Annie Karich, Sandra Paños y Jocelyn Orejel han enviado mensajes de felicitación...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/3374f06c-e87d-4881-a2bc-b6f391da5c56</link>
+<guid>https://killbait.com/posts/post/3374f06c-e87d-4881-a2bc-b6f391da5c56</guid>
+<pubDate>Wed, 16 Dec 2026 08:35:00 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/15/america-femenil-puertas-ganar-bicampeonato.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Aumento histórico en el consumo de hipnosedantes y descenso en precios de drogas ilícitas en La Rioja</title>
 <description>Según la encuesta Edades, el consumo de hipnosedantes en España ha alcanzado un máximo histórico del 13,3% de la población en el último año, más del doble que en 2005 (5,1%). El médico especialista en...</description>
 <category>Salud</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/b9d19f3b-167d-4c96-b25a-ca2a1a124539</guid>
 <pubDate>Wed, 16 Dec 2026 05:35:00 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/paisanos-que-pueden-ingresar-en-aduanas-183532.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>La Región de Murcia mantiene el menor presupuesto sanitario por habitante en España para 2027</title>
-<description>La Región de Murcia iniciará 2027 con el menor presupuesto sanitario por habitante de España, según la Federación de Asociaciones en Defensa de la Sanidad Pública (FADSP). Se destinarán 1.531,18 euros...</description>
-<category>Salud</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/a4b761b3-6421-4a88-a1eb-20c12cc1d0f6</link>
-<guid>https://killbait.com/posts/post/a4b761b3-6421-4a88-a1eb-20c12cc1d0f6</guid>
-<pubDate>Wed, 16 Dec 2026 05:30:46 +0100</pubDate>
-<enclosure url="https://s1.ppllstatics.com/laverdad/www/multimedia/local/2026/12/15/1513987209-RPPssIDZl2Rvqtus4Gw96nN-1200x840@La%20Verdad.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>ABC despidió a Joan Guirado tras revelar que simuló una crónica sobre el vuelo de Puigdemont</title>
-<description>El diario ABC ha acordado la salida del periodista Joan Guirado tras retirar una crónica sobre el vuelo de Carles Puigdemont desde Bruselas a Barcelona. Fuentes de Vocento, grupo editor, indicaron que...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ef08afd7-4563-4ea5-b709-c62e1531ce4b</link>
-<guid>https://killbait.com/posts/post/ef08afd7-4563-4ea5-b709-c62e1531ce4b</guid>
-<pubDate>Wed, 16 Dec 2026 05:12:41 +0100</pubDate>
-<enclosure url="https://www.elconfidencialdigital.com/media/elconfidencialdigital/images/2026/12/15/2026121511004730853.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
