@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Estudio revela que más de la mitad de los hombres cree que se ha perdido la presunción de inocencia en casos de violencia de género</title>
+<description>Un estudio realizado por el Grupo Tangente y financiado por el Ministerio de Igualdad revela que el 55,3% de los hombres en España considera que en los juzgados de violencia de género se ha perdido la...</description>
+<category>Sociedad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/1080a282-2d00-43a0-a00d-6904c7e94acd</link>
+<guid>https://killbait.com/posts/post/1080a282-2d00-43a0-a00d-6904c7e94acd</guid>
+<pubDate>Wed, 16 Dec 2026 04:30:47 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261215183746_1200.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Meteorólogo advierte que en 20 años España vivirá veranos extremos con temperaturas superiores a 40°C y humedad elevada</title>
 <description>El meteorólogo José Miguel Viñas alerta en el podcast Dime con quién hablas de que España experimentará en dos décadas veranos similares a los del golfo Pérsico, con temperaturas superiores a 40°C y a...</description>
 <category>Cambio climático</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/03f5f5b1-5e14-4966-8796-2a9f0df35002</guid>
 <pubDate>Wed, 16 Dec 2026 01:12:45 +0100</pubDate>
 <enclosure url="https://www.swissinfo.ch/content/wp-content/uploads/sites/13/2026/12/2026-12-15T143A163A53Z-92546580.jpg?ver=383149c9&amp;fit=946,630" type="image/jpeg" />
-</item>
-<item>
-<title>México será anfitrión del G20 en 2029, confirmó la presidencia de Sheinbaum</title>
-<description>La presidenta Claudia Sheinbaum confirmó que México será anfitrión de la cumbre del G20 en 2029, según la declaración final de la reunión de este año celebrada en el Trump National Doral Miami. La cum...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/ecf4b2fb-9646-4b9c-8fdf-79a707eaca07</link>
-<guid>https://killbait.com/posts/post/ecf4b2fb-9646-4b9c-8fdf-79a707eaca07</guid>
-<pubDate>Wed, 16 Dec 2026 00:55:07 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/RLVJOM5R6BA5TDYNKMQAF6B5NQ.png?smart=true&amp;auth=21a7c8c7604b8afc57ca99381461d46b065e3a9b76b15a4b0a9d3e78fdcd6186&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
