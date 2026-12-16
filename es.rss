@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Sentencia del caso Kitchen confirma corrupción estatal para ocultar pruebas de la trama Gürtel</title>
+<description>La sentencia del caso Kitchen confirma que altos cargos del Gobierno del PP utilizaron estructuras estatales para boicotear la Justicia y eliminar pruebas de corrupción. Según el informe, se movilizar...</description>
+<category>Criminalidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c74f9058-928c-4c44-9a48-0a7bf539ec8b</link>
+<guid>https://killbait.com/posts/post/c74f9058-928c-4c44-9a48-0a7bf539ec8b</guid>
+<pubDate>Wed, 16 Dec 2026 11:30:45 +0100</pubDate>
+<enclosure url="https://cadenaser.com/resizer/v2/Y6EOIA6RCZDMPDICGLPSZHNBWU.png?auth=707cd8db4a5810fdd494d2345aad217c8a0e81c31b136ec7ad9bec552e792e20&amp;quality=70&amp;width=1200&amp;height=675&amp;smart=true" type="image/jpeg" />
+</item>
+<item>
 <title>Fiscalía Europea solicita levantar inmunidad de eurodiputado de Vox para investigar contratos de asistentes</title>
 <description>La Fiscalía Europea (EPPO) ha solicitado al Parlamento Europeo el levantamiento de la inmunidad parlamentaria del eurodiputado Jorge Buxadé, líder de Vox en la Eurocámara, para investigar contratos de...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/0c5aba66-029c-40d8-8ead-f708bf762628</guid>
 <pubDate>Wed, 16 Dec 2026 09:15:00 +0100</pubDate>
 <enclosure url="https://i.blogs.es/f41393/senor/840_560.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>La Comisión Europea examina si la recalificación de Valdebebas constituye una ayuda pública incompatible con normas comunitarias</title>
-<description>La Comisión Europea está analizando si la recalificación de los terrenos de la Ciudad Deportiva del Real Madrid en Valdebebas, que elevaría su valor a 360,1 millones de euros, constituye una ayuda púb...</description>
-<category>Deportes</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/bcc1ac17-65d1-469d-8ea9-3eede1157a27</link>
-<guid>https://killbait.com/posts/post/bcc1ac17-65d1-469d-8ea9-3eede1157a27</guid>
-<pubDate>Wed, 16 Dec 2026 09:12:46 +0100</pubDate>
-<enclosure url="https://elfolio.es/wp-content/uploads/2026/12/ayudas-al-Real-Madrid-en-Valdebebas.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
