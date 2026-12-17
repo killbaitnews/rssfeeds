@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Aena confirma filtración de datos tras acceso no autorizado externo</title>
+<description>Aena ha informado de un acceso no autorizado por parte de un agente externo que provocó la filtración de información en diferentes repositorios documentales. El incidente, detectado el 14 de diciembre...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/e5bded79-6193-48d5-8b1d-5b0bbc1342fe</link>
+<guid>https://killbait.com/posts/post/e5bded79-6193-48d5-8b1d-5b0bbc1342fe</guid>
+<pubDate>Thu, 17 Dec 2026 01:45:00 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261216195521_1200.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Encuesta del INE revela cómo distribuyen su tiempo los españoles en actividades cotidianas</title>
 <description>El Instituto Nacional de Estadística (INE) ha publicado una nueva Encuesta de Empleo del Tiempo, la primera en 15 años, que analiza cómo los españoles distribuyen sus horas diarias entre actividades c...</description>
 <category>Sociedad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/54bc46c0-0559-4812-b681-919235c5be89</guid>
 <pubDate>Wed, 16 Dec 2026 22:55:00 +0100</pubDate>
 <enclosure url="https://imagenes.elpais.com/resizer/v2/REXCJSSF4TF6S5O3EFRP3LNVV4.jpg?auth=58a47a7768787f1f027e1263cbe0f1f009ab72d9e37744793b90a89e6a83366f&amp;width=1200" type="image/jpeg" />
-</item>
-<item>
-<title>Los Seises de Toledo celebrarán concierto navideño en la Catedral el 18 de diciembre con motivo de su origen histórico</title>
-<description>El concierto navideño de los Seises, grupo musical de la Catedral de Toledo, se celebrará el viernes 18 de diciembre de 2026 a las 20:30 horas. Los Seises, nombre derivado de los seis niños selecciona...</description>
-<category>Música</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/742cb414-14c7-4a02-83a3-5d2d06d9fcb5</link>
-<guid>https://killbait.com/posts/post/742cb414-14c7-4a02-83a3-5d2d06d9fcb5</guid>
-<pubDate>Wed, 16 Dec 2026 22:20:00 +0100</pubDate>
-<enclosure url="https://i0.wp.com/elretohistorico.com/wp-content/uploads/2026/12/concierto-navidad-seises-toledo-catedral-noche.jpg?fit=1600%2C1067&amp;ssl=1" type="image/jpeg" />
 </item>
 </channel>
 </rss>
