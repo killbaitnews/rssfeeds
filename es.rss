@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Fiscalía Europea investiga contrataciones de asistentes en Vox por presuntas irregularidades</title>
+<description>La Fiscalía Europea (EPPO) ha realizado este jueves medidas de investigación en la sede de Vox, tras solicitar investigar al eurodiputado Jorge Buxadé por presuntas irregularidades en las contratacion...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/d29dc4c2-9b83-4733-9910-fabb78bc6870</link>
+<guid>https://killbait.com/posts/post/d29dc4c2-9b83-4733-9910-fabb78bc6870</guid>
+<pubDate>Thu, 17 Dec 2026 10:40:00 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261217092023_1200.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Las películas &apos;Drácula&apos; y &apos;Frankenstein&apos; de 1931 pasarán al dominio público el 1 de enero en EE.UU.</title>
 <description>El 1 de enero de 2027, las versiones originales de las películas &apos;Drácula&apos; (1931) con Bela Lugosi y &apos;El doctor Frankenstein&apos; (1931) con Boris Karloff pasarán al dominio público en Estados Unidos. Esta...</description>
 <category>Cine</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/bb71da41-562e-481e-a1cb-6caa5dba071c</guid>
 <pubDate>Thu, 17 Dec 2026 07:30:05 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/AK5SHQZ3WZGANA4W4E6HIHHLKE.jpg?smart=true&amp;auth=81bdfe724bc67ac441e2f1cf1e358e290eefe43eeaabb7a586f3e9d63c3ee248&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Avengers: Doomsday limita escenas postcréditos a salas con certificación Infinity Vision</title>
-<description>La película &apos;Avengers: Doomsday&apos; de Marvel Studios presenta una novedad en su estructura de escenas postcréditos, restringiendo dichas secuencias exclusivamente a salas certificadas con el formato Inf...</description>
-<category>Cine</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/da91939c-7a6e-4e20-ba7a-217d8210cffb</link>
-<guid>https://killbait.com/posts/post/da91939c-7a6e-4e20-ba7a-217d8210cffb</guid>
-<pubDate>Thu, 17 Dec 2026 07:25:00 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/26T477NT55E5DHA2JI65QKQHYU.jpg?auth=d482c731490ff16dcac7f36cf600c119f531ae4d9ea6a3b39d2636a5f377c921" type="image/jpeg" />
 </item>
 </channel>
 </rss>
