@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El cómic &apos;Internet Friends&apos; de xkcd explora las relaciones en línea con humor y crítica</title>
+<description>El cómic &apos;Internet Friends&apos; publicado en xkcd, una webcomic de romance, sarcasmo, matemáticas y lenguaje, aborda de forma humorística las dinámicas de las relaciones en línea. La publicación, actualiz...</description>
+<category>Cómic</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/d6756cb3-c0ad-4d17-8f38-3842fd4ebdc3</link>
+<guid>https://killbait.com/posts/post/d6756cb3-c0ad-4d17-8f38-3842fd4ebdc3</guid>
+<pubDate>Thu, 17 Dec 2026 11:20:00 +0100</pubDate>
+<enclosure url="https://imgs.xkcd.com/internet_friends_crop.png" type="image/jpeg" />
+</item>
+<item>
 <title>TheGrefg niega haber sido sancionado por rifa de Tesla, atribuye multa a empresa contratante</title>
 <description>El streamer TheGrefg ha desmentido haber recibido una multa de 750.000 euros por organizar una rifa de un Tesla Model S Plaid personalizado con decoración de Rayo McQueen. Según la noticia, la sanción...</description>
 <category>Empresas</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/5f9332b0-54ac-46d5-a74c-b225de77c478</guid>
 <pubDate>Thu, 17 Dec 2026 09:00:00 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/WSG4OWDF5BEFPMTBFIOARBFREE.jpg?smart=true&amp;auth=a2ffbcb84ba7db332a653c78fd8f1705e80de193240334d85d1063795fe4a892&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>El guerrillero manchego Francisco Sánchez Fernández, conocido como Francisquete, fue la inspiración real del &apos;Tío Camuñas&apos; que asustaba a los niños</title>
-<description>La noticia confirma que el personaje folclórico &apos;Tío Camuñas&apos;, usado para asustar a los niños en España, tenía una base histórica real. Francisco Sánchez Fernández, nacido en Camuñas (Toledo) en 1762,...</description>
-<category>Historia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/129be7d1-2da3-4886-a28b-2dca981bcec2</link>
-<guid>https://killbait.com/posts/post/129be7d1-2da3-4886-a28b-2dca981bcec2</guid>
-<pubDate>Thu, 17 Dec 2026 08:45:59 +0100</pubDate>
-<enclosure url="https://www.elcafedelahistoria.com/wp-content/uploads/2026/10/goya-con-razon-o-sin-ella-guerrilla.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
