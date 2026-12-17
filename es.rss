@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El PP gallego y el narco: conexiones históricas con el contrabando y el tráfico de drogas</title>
+<description>La noticia analiza las supuestas conexiones históricas entre el Partido Popular gallego y el narcotráfico, desde los tiempos de Alianza Popular hasta la detención reciente de un concejal del PP en Rib...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/453be3ab-6647-49cb-a6bb-2d7362918fbe</link>
+<guid>https://killbait.com/posts/post/453be3ab-6647-49cb-a6bb-2d7362918fbe</guid>
+<pubDate>Thu, 17 Dec 2026 06:35:11 +0100</pubDate>
+<enclosure url="https://static.eldiario.es/clip/fe40bc77-7db1-4856-848c-5d9bb9c4c685_facebook-aspect-ratio-1200-675_default_0_x663y132.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Partido Somos exige garantías de seguridad para elecciones 2027 tras asesinato de aspirante en Morelos</title>
 <description>El partido Somos exige garantías de seguridad para las elecciones de 2027 tras el asesinato de Oswaldo Castañeda Barrera, aspirante a la alcaldía de Puente de Ixtla, Morelos. Castañeda recibió adverte...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/97d955d5-d769-4080-8ee3-bc608588a26a</guid>
 <pubDate>Thu, 17 Dec 2026 02:50:05 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/OKJ5FMCJ3FAUZE5IZRK35TNZSQ.jpg?smart=true&amp;auth=316849b3421442fbd139d2575f02fa5c963916317c550d8939f0d7aef65134dc&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>FBI incluye en lista de más buscados a presunto autor del atentado contra García Harfuch</title>
-<description>El Departamento de Justicia de Estados Unidos ha incluido en su lista de los 10 más buscados al presunto autor intelectual del atentado contra el exsecretario de Seguridad Federal Omar García Harfuch,...</description>
-<category>Criminalidad</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/ec175022-83cd-46d2-92c2-ef686eef9f25</link>
-<guid>https://killbait.com/posts/post/ec175022-83cd-46d2-92c2-ef686eef9f25</guid>
-<pubDate>Thu, 17 Dec 2026 02:45:16 +0100</pubDate>
-<enclosure url="https://live.staticflickr.com/65535/52165509253_e3c2bfaeea_b.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
