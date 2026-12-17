@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Arqueólogos descubren cómo se organizaban los suministros alimenticios en Nigin, ciudad sumeria del 3000 a.C.</title>
+<description>Los arqueólogos de la Universidad de Roma La Sapienza han presentado los resultados de excavaciones en Tell Zurghul, en Irak, donde se encontraron recipientes que indican una organización específica p...</description>
+<category>Arqueología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c2956521-c55e-4575-8b1c-717d610fa3a5</link>
+<guid>https://killbait.com/posts/post/c2956521-c55e-4575-8b1c-717d610fa3a5</guid>
+<pubDate>Thu, 17 Dec 2026 19:40:00 +0100</pubDate>
+<enclosure url="https://i0.wp.com/elretohistorico.com/wp-content/uploads/2026/12/erh-nigin-portada.jpg?fit=1600%2C695&amp;ssl=1" type="image/jpeg" />
+</item>
+<item>
 <title>El Parlamento Europeo aprueba normativa para reembolsar fraudes por suplantación bancaria</title>
 <description>El Parlamento Europeo aprobó el 15 de diciembre en Estrasburgo una reforma que obliga a devolver el dinero en casos de suplantación bancaria, incluso si el cliente autorizó el pago engañado. La norma,...</description>
 <category>Derecho</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/4b0490f0-5da6-41f2-b9ee-ae7b55ac4c77</guid>
 <pubDate>Thu, 17 Dec 2026 17:15:00 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/11/imagen-2026-11-22t010402.810-010406.png" type="image/jpeg" />
-</item>
-<item>
-<title>La SER obtiene el vídeo de la corrección de Feijóo en Canal Sur tras su error al mencionar Barbastro</title>
-<description>La Cadena SER ha accedido a un vídeo que muestra cómo el entonces director de comunicación de la Junta de Andalucía, Sebastián Torres, intervino tras un lapsus del líder del PP, Alberto Núñez Feijóo, ...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/1c460204-afbf-463d-95fa-4bd8ebcc018b</link>
-<guid>https://killbait.com/posts/post/1c460204-afbf-463d-95fa-4bd8ebcc018b</guid>
-<pubDate>Thu, 17 Dec 2026 17:15:00 +0100</pubDate>
-<enclosure url="https://cadenaser.com/resizer/v2/J4TTMFIRYFBB3JFSDRTW552FZU.png?auth=a23df2d14489a067a000081e9fb9e1e815e4c5a3b6f53e0ade343552ac5cd7ae&amp;quality=70&amp;width=1200&amp;height=675&amp;smart=true" type="image/jpeg" />
 </item>
 </channel>
 </rss>
