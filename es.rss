@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Restaurante con decoración excesiva genera lista de espera de tres meses</title>
+<description>Una cadena de restaurantes con presencia nacional y europea alquiló una casa de 800 metros cuadrados en el centro de la ciudad para convertirla en un establecimiento gastronómico. Sin embargo, tras de...</description>
+<category>Gastronomía</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/cf59efbc-c9fa-4b1d-9db7-f2803f6db9cf</link>
+<guid>https://killbait.com/posts/post/cf59efbc-c9fa-4b1d-9db7-f2803f6db9cf</guid>
+<pubDate>Thu, 17 Dec 2026 12:05:06 +0100</pubDate>
+<enclosure url="https://substackcdn.com/image/fetch/$s_!zr1H!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fc85f8a43-a9b7-4ccf-a275-6c7b00cb8cbc_1731x909.png" type="image/jpeg" />
+</item>
+<item>
 <title>La Razón omite la condena de Fernández Díaz a 12 años de cárcel en su portada</title>
 <description>El periódico &apos;La Razón&apos; ha omitido en su portada del miércoles 16 de diciembre de 2026 la noticia de la condena de Jorge Fernández Díaz, exministro del Interior del Gobierno de Rajoy, a 12 años y tres...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/0a9fe85a-0294-44e5-bd60-ad606d196006</guid>
 <pubDate>Thu, 17 Dec 2026 10:05:00 +0100</pubDate>
 <enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/OLE02160-U62678316816osx-1200x630@diario_abc.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Canadá recomienda a ciudadanos mantener efectivo y prepararse ante posibles interrupciones por ciberataques</title>
-<description>El Gobierno canadiense ha recomendado a la población que mantenga dinero en efectivo en billetes de baja denominación y se prepare para posibles interrupciones en servicios bancarios, telefónicos y el...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f5c2909b-8793-4ab9-b6be-684eb41f1467</link>
-<guid>https://killbait.com/posts/post/f5c2909b-8793-4ab9-b6be-684eb41f1467</guid>
-<pubDate>Thu, 17 Dec 2026 10:01:04 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Ley_de_Educaci%C3%B3n_busca_asegurar_servicios_b%C3%A1sicos_para_todas_las_instituciones_educativa-_C%C3%A9sar_Rodr%C3%ADguez_%284533682526%29.jpg/1280px-Ley_de_Educaci%C3%B3n_busca_asegurar_servicios_b%C3%A1sicos_para_todas_las_instituciones_educativa-_C%C3%A9sar_Rodr%C3%ADguez_%284533682526%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
