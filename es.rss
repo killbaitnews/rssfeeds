@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El costo oculto de la inteligencia artificial en el desarrollo de software: un estudio revela deudas técnicas persistentes</title>
+<description>Un estudio empírico realizado por investigadores de la Universidad de Singapur y otros centros académicos analiza el impacto real de los códigos generados por inteligencia artificial en proyectos de s...</description>
+<category>Inteligencia artificial</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/add89e63-178e-47a2-a807-5ed0525f2c7d</link>
+<guid>https://killbait.com/posts/post/add89e63-178e-47a2-a807-5ed0525f2c7d</guid>
+<pubDate>Thu, 17 Dec 2026 04:39:32 +0100</pubDate>
+<enclosure url="https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/jpeg" />
+</item>
+<item>
 <title>Movimiento Ciudadano presenta a Adrián Alcalá y Gustavo Ayón como precandidatos para gubernaturas de Baja California y Nayarit</title>
 <description>Movimiento Ciudadano presentó a Adrián Alcalá y Gustavo Ayón como precandidatos para las gubernaturas de Baja California y Nayarit, respectivamente. Alcalá, excomisionado presidente del INAI, se regis...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/e5bded79-6193-48d5-8b1d-5b0bbc1342fe</guid>
 <pubDate>Thu, 17 Dec 2026 01:45:00 +0100</pubDate>
 <enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261216195521_1200.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Encuesta del INE revela cómo distribuyen su tiempo los españoles en actividades cotidianas</title>
-<description>El Instituto Nacional de Estadística (INE) ha publicado una nueva Encuesta de Empleo del Tiempo, la primera en 15 años, que analiza cómo los españoles distribuyen sus horas diarias entre actividades c...</description>
-<category>Sociedad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f37762d8-0232-40b6-8646-1b01d30abbd4</link>
-<guid>https://killbait.com/posts/post/f37762d8-0232-40b6-8646-1b01d30abbd4</guid>
-<pubDate>Thu, 17 Dec 2026 01:29:12 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/1fe84117-3c59-4e31-a041-7223d6bf818e_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
