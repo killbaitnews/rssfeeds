@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Argentina registra recesión técnica en tercer trimestre, con caída del PIB en 1.6%</title>
+<description>La economía argentina entró en recesión técnica durante el tercer trimestre de 2026, según datos publicados por la agencia de estadísticas del país. El producto interno bruto (PIB) disminuyó 1.6% en c...</description>
+<category>Economía</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/944095a7-12ef-42b5-9be7-37f995f3484a</link>
+<guid>https://killbait.com/posts/post/944095a7-12ef-42b5-9be7-37f995f3484a</guid>
+<pubDate>Thu, 17 Dec 2026 01:00:03 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/HGX46JX3CZG75DLHTEQIFGALFY.jpg?smart=true&amp;auth=61bfad20365708a123c74028908d3ae14e69651e3153ba674aef2d125a66df12&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>Menéame confirma robo de correos y contraseñas cifradas de usuarios en ataque de septiembre</title>
 <description>Menéame, plataforma de microblogging español, confirmó una brecha de seguridad el 14 de septiembre de 2022, detectada semanas después cuando se identificó que un foro vendía datos de usuarios. El ataq...</description>
 <category>Ciberseguridad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/274bbe54-6a55-428d-8562-7257a555dfa3</guid>
 <pubDate>Wed, 16 Dec 2026 21:51:42 +0100</pubDate>
 <enclosure url="https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797433130533-539b22bdbfad85da.webp" type="image/jpeg" />
-</item>
-<item>
-<title>Descubre la fascinante variedad de desarrollos planos de poliedros en Polyhedron Nets</title>
-<description>Polyhedron Nets, creado por János Erdős, presenta una colección de 137 poliedros que permiten explorar sus desarrollos planos, es decir, las formas en que se pueden desplegar en 2D para luego plegar e...</description>
-<category>Ciencia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/72e2b2b2-e128-4081-b04f-b7dafd500743</link>
-<guid>https://killbait.com/posts/post/72e2b2b2-e128-4081-b04f-b7dafd500743</guid>
-<pubDate>Wed, 16 Dec 2026 21:50:00 +0100</pubDate>
-<enclosure url="https://img.microsiervos.com/images2026/polyhedron.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
