@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>UDEF abandona sede de Vox tras recabar información sobre contratos en Bruselas</title>
+<description>Los agentes de la Unidad de Delincuencia Económica y Fiscal (UDEF) de la Policía Nacional han abandonado la sede de Vox en Madrid tras obtener los datos solicitados por la Fiscalía Europea. La operaci...</description>
+<category>Justicia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c0bc89bc-22ac-4608-b38a-27c6d6600f80</link>
+<guid>https://killbait.com/posts/post/c0bc89bc-22ac-4608-b38a-27c6d6600f80</guid>
+<pubDate>Fri, 18 Dec 2026 00:10:00 +0100</pubDate>
+<enclosure url="https://efe.com/wp-content/uploads/2026/12/udef-vox-sede.webp" type="image/jpeg" />
+</item>
+<item>
 <title>Marhuenda y Crespo se enfrentan en &apos;Espejo Público&apos; por la omisión de la sentencia de la &apos;Kitchen&apos; en &apos;La Razón&apos;</title>
 <description>El director de &apos;La Razón&apos;, Francisco Marhuenda, perdió los nervios durante un programa de &apos;Espejo Público&apos; al ser confrontado por el director general de &apos;Público&apos;, Chema Crespo, sobre la omisión de la...</description>
 <category>Politica</category>
@@ -33,7 +43,7 @@
 <link>https://killbait.com/posts/post/973767a5-4320-4ebf-ad9d-99058ce841d4</link>
 <guid>https://killbait.com/posts/post/973767a5-4320-4ebf-ad9d-99058ce841d4</guid>
 <pubDate>Thu, 17 Dec 2026 23:41:35 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Estacion_de_Entrevias_-_Asamblea_de_Madrid.jpg/1280px-Estacion_de_Entrevias_-_Asamblea_de_Madrid.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 <item>
 <title>Fiscales europeos investigan a Vox por presunta malversación de fondos y fraude en presupuesto de la UE</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/328ca27f-5ac6-4ad5-94e7-0c83605db1bc</guid>
 <pubDate>Thu, 17 Dec 2026 22:05:00 +0100</pubDate>
 <enclosure url="https://imagenes.elpais.com/resizer/v2/2AGS7BVGQVE3HPMT6IXVTPYHIU.JPG?auth=6b82ed3dfcb82776c8299bbf17d1b45dcb2f8e01999fcdb19c2ca6689f5c308f&amp;width=1200" type="image/jpeg" />
-</item>
-<item>
-<title>La filosofía y la historia nos preguntan: ¿seríamos justos sin miedo a las consecuencias?</title>
-<description>La noticia explora la idea de una noche en la que todas las leyes se suspenden, inspirada en la saga cinematográfica &apos;La Purga&apos;. Analiza cómo la justicia se relaciona con el miedo a las consecuencias ...</description>
-<category>Filosofía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/1d5e5bf5-6d09-4cfc-8783-d33a06f73ee8</link>
-<guid>https://killbait.com/posts/post/1d5e5bf5-6d09-4cfc-8783-d33a06f73ee8</guid>
-<pubDate>Thu, 17 Dec 2026 21:55:00 +0100</pubDate>
-<enclosure url="https://historiasdelahistoria.com/wp-content/uploads/2026/12/Purga.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
