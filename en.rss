@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>60-Year-Old Man Dies After Wheel Detaches from SUV, Strikes Sedan on Highway 401</title>
+<description>A 60-year-old Mississauga man died on Wednesday evening, December 16, after a detached wheel from an SUV struck the sedan he was driving on Highway 401 near Dixon Road in Etobicoke. Ontario Provincial...</description>
+<category>Incidents</category>
+<killbait:country>CA</killbait:country>
+<link>https://killbait.com/posts/post/335e098b-af07-48b2-8234-be59fc704ecc</link>
+<guid>https://killbait.com/posts/post/335e098b-af07-48b2-8234-be59fc704ecc</guid>
+<pubDate>Thu, 17 Dec 2026 19:20:06 +0100</pubDate>
+<enclosure url="https://globalnews.ca/wp-content/uploads/2026/11/a20d44d2660ed3d0d48c02bde76526ebf5940f88c928da8fb48fc6ac7800b8fd_24a833.jpg?quality=65&amp;strip=all&amp;w=720&amp;h=379&amp;crop=1" type="image/jpeg" />
+</item>
+<item>
+<title>IRFU Reverses Ticket Allocation Policy After Fan Feedback on Six Nations Ballot</title>
+<description>The Irish Rugby Football Union (IRFU) has apologized to members of the Irish Rugby Supporters Club (IRSC) for a miscommunication regarding ticket allocation for the 2027 Six Nations tournament. Initia...</description>
+<category>Sports</category>
+<killbait:country>IE</killbait:country>
+<link>https://killbait.com/posts/post/acab88be-36be-4b19-ab44-6de38a7c5a43</link>
+<guid>https://killbait.com/posts/post/acab88be-36be-4b19-ab44-6de38a7c5a43</guid>
+<pubDate>Thu, 17 Dec 2026 19:08:45 +0100</pubDate>
+<enclosure url="https://img2.thejournal.ie/article/7262223/river/?height=400&amp;version=7262249" type="image/jpeg" />
+</item>
+<item>
 <title>Singapore Researchers Develop Modular Solar Panels for Cost-Effective Building Integration</title>
 <description>Singapore&apos;s Solar Energy Research Institute of Singapore (SERIS) has developed small, modular solar panels that can be arranged in various patterns on HDB (Housing and Development Board) building wall...</description>
 <category>Technology</category>
@@ -33,7 +53,7 @@
 <link>https://killbait.com/posts/post/370c8b05-bc16-4a3e-ba52-98a81055fb15</link>
 <guid>https://killbait.com/posts/post/370c8b05-bc16-4a3e-ba52-98a81055fb15</guid>
 <pubDate>Thu, 17 Dec 2026 19:00:00 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/37/Histopathology_of_malaria_exoerythrocytic_forms_in_liver_07G0024_lores.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
 </item>
 <item>
 <title>Philippines Senate Convicts Vice President on Unexplained Wealth Charges</title>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/cdc6fa76-13e9-47de-bfb7-2b657afdd405</guid>
 <pubDate>Thu, 17 Dec 2026 18:10:02 +0100</pubDate>
 <enclosure url="https://images.7news.com.au/publication/C-23301786/0c2735a3c0ebb6bc3eb09799b9cc5032766ecb14-16x9-x0y314w6000h3375.jpg?imwidth=1200" type="image/jpeg" />
-</item>
-<item>
-<title>Former CFS Workers Warned of Risks Weeks Before Manitoba Girl&apos;s Death in Care</title>
-<description>Two former Waywayseecappo Child and Family Services (CFS) workers revealed that a case worker had raised concerns about a four-year-old girl and her sisters living in a home on Long Plain First Nation...</description>
-<category>Justice</category>
-<killbait:country>CA</killbait:country>
-<link>https://killbait.com/posts/post/b776970a-029a-4cb5-9cf2-4253282a768b</link>
-<guid>https://killbait.com/posts/post/b776970a-029a-4cb5-9cf2-4253282a768b</guid>
-<pubDate>Thu, 17 Dec 2026 18:10:01 +0100</pubDate>
-<enclosure url="https://i.cbc.ca/ais/1.6248207,1744147289000/full/max/0/default.jpg?im=Crop%2Crect%3D%2828%2C0%2C795%2C447%29%3BResize%3D620" type="image/jpeg" />
-</item>
-<item>
-<title>Andy Burnham Unveils 10-Year Plan to Reclaim Public Control Over Essential Services</title>
-<description>Andy Burnham, the Prime Minister of the United Kingdom, has launched &apos;Hope for Britain&apos;, a 10-year plan aimed at restoring public control over housing, transport, energy, and water. The plan addresses...</description>
-<category>Politics</category>
-<killbait:country>GB</killbait:country>
-<link>https://killbait.com/posts/post/2161c4cb-878b-4430-927c-ee76f259f264</link>
-<guid>https://killbait.com/posts/post/2161c4cb-878b-4430-927c-ee76f259f264</guid>
-<pubDate>Thu, 17 Dec 2026 18:10:01 +0100</pubDate>
-<enclosure url="https://i.guim.co.uk/img/media/9b6e2d49f5ec222c3bd78bb6b721b097ba46db92/616_0_3554_2843/master/3554.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&amp;enable=upscale&amp;s=0e9b240d150d916547de28d8ffc146e2" type="image/jpeg" />
 </item>
 </channel>
 </rss>
