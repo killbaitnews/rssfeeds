@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>PSOE-M denuncia manipulación en reportaje de Telemadrid sobre detención de docentes</title>
+<description>El Partido Socialista de Madrid (PSOE-M) ha acusado a la televisión autonómica Telemadrid de manipulación por atribuir a los docentes detenidos ante la presidenta Isabel Díaz Ayuso los términos &apos;acoso...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/1abe5842-bbfa-411d-8f83-051586d56491</link>
+<guid>https://killbait.com/posts/post/1abe5842-bbfa-411d-8f83-051586d56491</guid>
+<pubDate>Thu, 17 Dec 2026 12:20:00 +0100</pubDate>
+<enclosure url="https://www.elplural.com/uploads/s1/51/73/78/1/ojo_17_1200x630.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Restaurante con decoración excesiva genera lista de espera de tres meses</title>
 <description>Una cadena de restaurantes con presencia nacional y europea alquiló una casa de 800 metros cuadrados en el centro de la ciudad para convertirla en un establecimiento gastronómico. Sin embargo, tras de...</description>
 <category>Gastronomía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/26502f43-0339-4714-943d-a9de6ee49e92</guid>
 <pubDate>Thu, 17 Dec 2026 10:10:00 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/CHUUWIFH3JBHBNMNDS6QBVS2LE.png?auth=31cbdc871ef87dc99a5efeabe8744bb0108ad8cea42ca73ae47e7287469deb6d" type="image/jpeg" />
-</item>
-<item>
-<title>El túnel de la Castellana se inaugurará este jueves, liberando 70.000 metros cuadrados para un parque urbano en 2027</title>
-<description>El alcalde de Madrid, José Luis Martínez-Almeida, visitó el nuevo túnel de Parque Castellana, que abrirá al tráfico este jueves a las 6.00 horas. La infraestructura, de 571 metros y tres carriles por ...</description>
-<category>Urbanismo</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/0a9fe85a-0294-44e5-bd60-ad606d196006</link>
-<guid>https://killbait.com/posts/post/0a9fe85a-0294-44e5-bd60-ad606d196006</guid>
-<pubDate>Thu, 17 Dec 2026 10:05:00 +0100</pubDate>
-<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/16/OLE02160-U62678316816osx-1200x630@diario_abc.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
