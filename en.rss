@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Google Introduces LiteRT Accelerators for Faster Desktop Inference of Gemma 4 Models</title>
+<description>Google has unveiled new LiteRT accelerators that significantly enhance the performance of Gemma 4 models on desktop devices. The new GPU and Neural Processing Unit (NPU) backends, developed in collabo...</description>
+<category>Artificial intelligence</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/b948c2ad-a780-47e1-bad9-06cabfa34b40</link>
+<guid>https://killbait.com/posts/post/b948c2ad-a780-47e1-bad9-06cabfa34b40</guid>
+<pubDate>Thu, 17 Dec 2026 21:25:01 +0100</pubDate>
+<enclosure url="https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini_Generated_Image_86eb2a6757.2e16d0ba.fill-1200x600.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Man Climbs Floodlight at Bayern Munich Training Ground, Police Respond to Fire Threat</title>
 <description>A masked man climbed a floodlight at Bayern Munich&apos;s training ground in Munich, threatening to set himself on fire unless he was allowed to speak to midfielder Joshua Kimmich. Emergency services, incl...</description>
 <category>Crime</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/938fbedd-612a-4f8a-8bea-871eedc03e8b</guid>
 <pubDate>Thu, 17 Dec 2026 20:35:01 +0100</pubDate>
 <enclosure url="https://i.dailymail.com/1s/2026/12/17/17/113152321-0-image-a-28_1797527900655.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Windscribe to relocate headquarters amid Canadian &apos;lawful access&apos; legislation concerns</title>
-<description>Windscribe, a Canadian-based virtual private network (VPN) service provider, has announced it will move its headquarters out of Canada due to the newly enacted &apos;lawful access&apos; bill, C-22. The legislat...</description>
-<category>Government &amp; policy</category>
-<killbait:country>CA</killbait:country>
-<link>https://killbait.com/posts/post/853794cc-ad9c-486b-9b19-e32c2c98d5e2</link>
-<guid>https://killbait.com/posts/post/853794cc-ad9c-486b-9b19-e32c2c98d5e2</guid>
-<pubDate>Thu, 17 Dec 2026 20:30:01 +0100</pubDate>
-<enclosure url="https://globalnews.ca/wp-content/uploads/2026/12/cellphone-5-e1797518061973.jpg?quality=65&amp;strip=all&amp;w=720&amp;h=379&amp;crop=1" type="image/jpeg" />
 </item>
 </channel>
 </rss>
