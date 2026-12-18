@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>EE.UU. registra 253 muertos en ataques contra embarcaciones en el Caribe desde septiembre de 2025</title>
+<description>Estados Unidos atacó el jueves una pequeña embarcación en el Caribe, lo que provocó la muerte de tres personas, según informaron las fuerzas armadas. Este es el cuarto ataque en tres semanas y eleva a...</description>
+<category>Conflicto</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/711b0e58-7e0a-42a1-9ae3-1297e6f08285</link>
+<guid>https://killbait.com/posts/post/711b0e58-7e0a-42a1-9ae3-1297e6f08285</guid>
+<pubDate>Fri, 18 Dec 2026 11:26:17 +0100</pubDate>
+<enclosure url="https://upload.wikimedia.org/wikipedia/commons/8/88/Advertisement_-_Caribe_Hilton.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
+</item>
+<item>
 <title>49ers vencen a Chargers 31-21 en Semana 15 de la NFL 2026</title>
 <description>Los San Francisco 49ers lograron una victoria contundente ante los Los Angeles Chargers por 31-21 en el SoFi Stadium durante la Semana 15 de la NFL 2026. El equipo californiano, con una marca de 13-1,...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/a4bc5f3f-8519-4c1e-b958-ae3bfcbf18f6</guid>
 <pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
 <enclosure url="https://killbait.com/assets/sn_icons/tiktok-killbait-default.png" type="image/jpeg" />
-</item>
-<item>
-<title>Antiguos desarrolladores de VirtualBox exploran crear proyecto independiente tras cambios en Oracle</title>
-<description>Varios antiguos miembros del equipo de VirtualBox, incluido Alexander Eichner, están evaluando continuar el desarrollo del software con un nombre diferente. La iniciativa busca aprovechar el código ab...</description>
-<category>Tecnología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/dfa9b4f8-b87e-4f37-aa9d-112fddd002d7</link>
-<guid>https://killbait.com/posts/post/dfa9b4f8-b87e-4f37-aa9d-112fddd002d7</guid>
-<pubDate>Fri, 18 Dec 2026 08:56:08 +0100</pubDate>
-<enclosure url="https://acf.geeknetic.es/imagenes/auto/26/12/17/q1y-virtualbox.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
