@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Gobernador de Nuevo León afirma haber obtenido amparo para liberar cuentas congeladas por UIF</title>
+<description>El gobernador de Nuevo León, Samuel García, anunció que obtuvo una suspensión judicial que ordena el desbloqueo de sus cuentas bancarias, congeladas por la Unidad de Inteligencia Financiera (UIF) en u...</description>
+<category>Politica</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/5cebf349-4069-4837-9c03-816b4bfc80dd</link>
+<guid>https://killbait.com/posts/post/5cebf349-4069-4837-9c03-816b4bfc80dd</guid>
+<pubDate>Fri, 18 Dec 2026 10:55:34 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/06/samuel-garcia-busca-frenar-juicio-politico-e-su-contra-193640.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Eugenio Pino, exnúmero dos de la Policía Nacional, condenado a 11 años y 11 meses por la Operación Kitchen</title>
+<description>El exdirector adjunto operativo (DAO) de la Policía Nacional, Eugenio Pino Sánchez, ha sido condenado a 11 años y 11 meses de prisión por la Operación Kitchen, desplegada entre 2013 y 2015 para espiar...</description>
+<category>Criminalidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/6423698f-a339-45b7-9a76-6bfca2885f9e</link>
+<guid>https://killbait.com/posts/post/6423698f-a339-45b7-9a76-6bfca2885f9e</guid>
+<pubDate>Fri, 18 Dec 2026 10:50:00 +0100</pubDate>
+<enclosure url="https://images.ecestaticos.com/W-OlU_7vnbXtdaDDv51JEWJVNjs=/0x0:2272x1193/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/507/c69/52c/507c6952c13fa4f7044ea751bda7f08b.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Anna&apos;s Archive, biblioteca digital de libros y documentos, finaliza operaciones tras perder acceso a servidores</title>
 <description>Anna&apos;s Archive, considerado el mayor repositorio de libros digitales de Internet, ha anunciado su cierre definitivo tras perder el acceso a sus servidores debido a una medida de ejecución. El equipo d...</description>
 <category>Tecnología</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/7a92def0-0e4e-4700-ab76-78ed694fc59f</guid>
 <pubDate>Fri, 18 Dec 2026 08:30:00 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/11/congreso-124606.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Reformas pendientes en la Cámara de Diputados: antinomia constitucional, violencia vicaria y reforma al Buró de Crédito</title>
-<description>La Cámara de Diputados ha acumulado 7,803 iniciativas desde el inicio de la 64 Legislatura en septiembre de 2024. Durante el último periodo de sesiones se aprobaron 33 dictámenes, incluyendo una refor...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/1775c305-aff1-400b-8a3c-8e0d0cf7490d</link>
-<guid>https://killbait.com/posts/post/1775c305-aff1-400b-8a3c-8e0d0cf7490d</guid>
-<pubDate>Fri, 18 Dec 2026 08:25:00 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/11/camara-de-diputados-141953.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Empresario mexicano Francisco Aguirre, acusado de abuso sexual infantil, es visto en restaurante de Houston</title>
-<description>El empresario mexicano Francisco Aguirre fue captado en el restaurante &apos;Bari&apos;, ubicado en el River Oaks District de Houston, Texas, el 17 de diciembre. Las autoridades de la Ciudad de México investiga...</description>
-<category>Criminalidad</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/ce6bdd85-6ae8-4b2b-806a-e9554445f87a</link>
-<guid>https://killbait.com/posts/post/ce6bdd85-6ae8-4b2b-806a-e9554445f87a</guid>
-<pubDate>Fri, 18 Dec 2026 08:20:00 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/VBGVLKOMSFHB5BOAL3VSMXIA4A.jpeg?smart=true&amp;auth=06f177b9c544540dd9cc87f0442d6cc595512d499f0f6fa413c753de2dce9ee9&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
