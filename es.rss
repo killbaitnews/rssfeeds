@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Joven informático abandona programación para dedicarse a la agricultura en Aragón</title>
+<description>Javier Duque, de 28 años, abandonó su carrera como programador tras un año en el sector para dedicarse a la agricultura, siguiendo el ejemplo de su padre. Tras trabajar brevemente como repartidor de C...</description>
+<category>Cultura</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/35971bee-693d-442e-bead-310ce5f0d389</link>
+<guid>https://killbait.com/posts/post/35971bee-693d-442e-bead-310ce5f0d389</guid>
+<pubDate>Fri, 18 Dec 2026 23:13:04 +0100</pubDate>
+<enclosure url="https://i.blogs.es/a6af9f/agricultor-28-anos/1366_2000.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Coordinador de ONG vasca denunciado por agresiones sexuales en Lesbos, según testimonios de voluntarias</title>
 <description>Al menos dos voluntarias han denunciado agresiones sexuales cometidas por un coordinador del campamento de la ONG vasca Zaporeak en Lesbos, Grecia. Los hechos ocurrieron durante una salida nocturna en...</description>
 <category>Criminalidad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/e9cb535d-d4de-459a-8d09-a2a6bdbca3ec</guid>
 <pubDate>Fri, 18 Dec 2026 20:38:28 +0100</pubDate>
 <enclosure url="https://img2.huffingtonpost.es/files/image_1200_800/uploads/2026/12/18/la-consejera-de-educacion-de-la-comunidad-de-madrid-mercedes-zarzalejo.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Lizbeth Ovalle y Julián Quiñones compiten por el Gol del Año de Concacaf en categoría femenil y masculina</title>
-<description>Lizbeth Ovalle y Julián Quiñones, jugadores de la Selección Mexicana, han sido nominados al Gol del Año 2026 de Concacaf por sus goles destacados en competiciones internacionales. Ovalle, conocida com...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/069de92a-7962-42d6-ade4-23fb629e5fd7</link>
-<guid>https://killbait.com/posts/post/069de92a-7962-42d6-ade4-23fb629e5fd7</guid>
-<pubDate>Fri, 18 Dec 2026 20:35:00 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/18/ovalle-quinones-nominados-gol-ano.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
