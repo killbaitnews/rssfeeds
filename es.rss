@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Sheinbaum destaca la contribución de los migrantes mexicanos en Estados Unidos durante la mañanera del 18 de diciembre</title>
+<description>La presidenta Claudia Sheinbaum Pardo realizó su tradicional conferencia mañanera el viernes 18 de diciembre de 2026 en el Salón de Tesorería del Palacio Nacional. Durante el evento, se destacó el Día...</description>
+<category>Politica</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/2ff2c8d8-6690-4dff-afb5-f79d167d9d28</link>
+<guid>https://killbait.com/posts/post/2ff2c8d8-6690-4dff-afb5-f79d167d9d28</guid>
+<pubDate>Fri, 18 Dec 2026 19:15:10 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/lunes-071408-070512.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>José Antonio Marina: Diferencia entre ser listo y ser inteligente en la era de la manipulación digital</title>
 <description>El filósofo José Antonio Marina, de 87 años, reflexiona en una charla en Aprendemos Juntos BBVA sobre la diferencia entre ser &apos;listo&apos; y &apos;inteligente&apos;, destacando que el listo actúa en su propio benefi...</description>
 <category>Filosofía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/e71ae336-da9f-4273-ac0b-b93f2590c499</guid>
 <pubDate>Fri, 18 Dec 2026 17:05:00 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/18/marko-mitrovic-junto-a-paunovic.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Sheinbaum realiza conferencia mañanera en directo desde Palacio Nacional</title>
-<description>La conferencia mañanera de la presidenta Claudia Sheinbaum se llevó a cabo en vivo el 18 de diciembre de 2026, a las 07:29 horas, según el reporte de la redacción. El evento, transmitido en directo, f...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/81c909cc-2d5a-43d6-be4c-73613d04d5dc</link>
-<guid>https://killbait.com/posts/post/81c909cc-2d5a-43d6-be4c-73613d04d5dc</guid>
-<pubDate>Fri, 18 Dec 2026 16:35:00 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Rosa_Icela.jpg/1280px-Rosa_Icela.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
