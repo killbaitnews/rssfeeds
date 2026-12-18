@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Somos solicita intervención federal para esclarecer asesinato de su coordinador en Puente de Ixtla</title>
+<description>El partido Somos ha solicitado una reunión con la presidenta Claudia Sheinbaum y el secretario de Seguridad Omar García Harfuch para pedir la intervención federal en el caso del asesinato de Oswaldo C...</description>
+<category>Politica</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/7a2b0617-be07-4569-8326-09f16209ddbf</link>
+<guid>https://killbait.com/posts/post/7a2b0617-be07-4569-8326-09f16209ddbf</guid>
+<pubDate>Fri, 18 Dec 2026 12:35:00 +0100</pubDate>
+<enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/3f/Laura_Fernandez_Pinaperfil.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
+</item>
+<item>
 <title>Muse de Meta alcanza récord de descargas en Europa, pero los usuarios deben ajustar configuraciones para proteger su privacidad</title>
 <description>Muse, el agente de inteligencia artificial de Meta, ha registrado 874.000 descargas en un día en la Unión Europea, convirtiéndose en la aplicación más descargada en España, Alemania, Francia e Italia....</description>
 <category>Inteligencia artificial</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/fd5ecda4-e3ce-458e-a901-54b4c3489982</guid>
 <pubDate>Fri, 18 Dec 2026 10:00:01 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/17/ers-vs-chargers-horario-canal.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Fiscalía Anticorrupción analiza contratos de mascarillas de Ayuso por posibles sobreprecios y falta de transparencia</title>
-<description>La Fiscalía Anticorrupción, dirigida por Alejandro Luzón, ha ordenado auditar los contratos de mascarillas y material sanitario del Gobierno de Isabel Díaz Ayuso durante la pandemia, valorados en 133 ...</description>
-<category>Política</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/94cc018c-b28c-4227-9806-9e53174f3b10</link>
-<guid>https://killbait.com/posts/post/94cc018c-b28c-4227-9806-9e53174f3b10</guid>
-<pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/21190c82-e7e7-47ac-aa41-927372a5b618_facebook-aspect-ratio-1200-675_default_0_x1230y560.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
