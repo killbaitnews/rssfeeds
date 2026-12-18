@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>La Policía Nacional investiga sede del PP y Vox tras solicitud de la Fiscalía Europea</title>
+<description>La Policía Nacional pasó cerca de once horas en la sede del PP en la calle Génova a petición de la Fiscalía Europea, según informa la noticia. El presidente del PP, Alberto Núñez Feijóo, se encuentra ...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c87e5437-228c-40d0-87d2-5d6d50b1aa80</link>
+<guid>https://killbait.com/posts/post/c87e5437-228c-40d0-87d2-5d6d50b1aa80</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:46 +0100</pubDate>
+<enclosure url="https://www.elplural.com/uploads/s1/51/85/56/3/el-presidente-del-pp-alberto-nunez-feijoo-en-su-despacho-en-la-calle-genova-ep_17_1200x630.jpeg" type="image/jpeg" />
+</item>
+<item>
+<title>Vox utiliza fondos europeos para pagar a un diputado del Congreso por informes jurídicos</title>
+<description>El grupo político Vox está utilizando parte de los fondos destinados a &apos;asistencia parlamentaria&apos; del Parlamento Europeo para pagar a José María Sánchez García, diputado del Congreso por Alicante, por...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/65305a96-e38c-4759-90fb-9f35d6125fde</link>
+<guid>https://killbait.com/posts/post/65305a96-e38c-4759-90fb-9f35d6125fde</guid>
+<pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+<enclosure url="https://cadenaser.com/resizer/v2/OHO7DPNJ2FFP3K4OSAW7KNFMME.jpg?auth=d51afe760d9f66a561e849a5dfb0cc4a5fa51144675de4045b5b8ce0c78dba83&amp;quality=70&amp;width=1200&amp;height=675&amp;smart=true" type="image/jpeg" />
+</item>
+<item>
 <title>Dante Delgado acusa a Sheinbaum de utilizar instituciones para atacar a Movimiento Ciudadano</title>
 <description>El fundador de Movimiento Ciudadano, Dante Delgado, salió al paso del gobernador de Nuevo León, Samuel García Sepúlveda, en medio de investigaciones financieras en su contra y el congelamiento de una ...</description>
 <category>Politica</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/85fcba04-da93-41dd-ac00-f6c207e4d0ff</guid>
 <pubDate>Fri, 18 Dec 2026 09:50:05 +0100</pubDate>
 <enclosure url="https://theintercept.com/wp-content/uploads/2026/12/AP26073374600937-e1797377801992.jpg?fit=6000%2C3000&amp;w=1200&amp;h=800" type="image/jpeg" />
-</item>
-<item>
-<title>Costos de liberar vehículo en CDMX tras reprobar alcoholímetro: arrastre, almacenaje y multa</title>
-<description>En la Ciudad de México, el costo de liberar un vehículo del corralón tras reprobar el alcoholímetro en 2026 incluye varios rubros. El almacenaje diario cuesta aproximadamente 104 pesos por día natural...</description>
-<category>Transporte</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/c61131ae-9ede-4fc1-ab76-4148c11a8ed0</link>
-<guid>https://killbait.com/posts/post/c61131ae-9ede-4fc1-ab76-4148c11a8ed0</guid>
-<pubDate>Fri, 18 Dec 2026 09:30:00 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/17/reprobar-alcoholimetro-ciudad-mexico-salir.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Jake Paul propone enfrentamiento con Floyd Mayweather tras amenaza de bancarrota</title>
-<description>El youtuber y boxeador Jake Paul expresó su interés en organizar un combate contra el histórico Floyd Mayweather Jr., quien enfrenta una amenaza de bancarrota por parte de tres acreedores que buscan s...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/f45c4634-e2c8-44cf-9270-2b467afd3ce6</link>
-<guid>https://killbait.com/posts/post/f45c4634-e2c8-44cf-9270-2b467afd3ce6</guid>
-<pubDate>Fri, 18 Dec 2026 09:25:01 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/IRSYQGUV4ZEA5PNLC2APY2G5Z4.jpg?smart=true&amp;auth=bcdc035ecd9dbc8832e9e695de1915b600a85016b7a13ae5e9530726f5ca6c8f&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
