@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>GLS Spain informa de incidente de seguridad en su extranet afectando a datos de proveedores y destinatarios</title>
+<description>GLS Spain ha detectado un acceso no autorizado a su plataforma de extranet, utilizada por empresas para gestionar envíos. Como consecuencia, se han extraído datos identificativos y de contacto de algu...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/06166846-5b24-4f06-92c0-a38fcdb98071</link>
+<guid>https://killbait.com/posts/post/06166846-5b24-4f06-92c0-a38fcdb98071</guid>
+<pubDate>Sat, 19 Dec 2026 00:13:12 +0100</pubDate>
+<enclosure url="https://gls-group.com/ES/images/2021/Driver-riding-an-ebike-on-a-park_SEO_SOCIAL_OPENGRAPH.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Dos hombres condenados a tres años y seis meses por agresión sexual a menor de 17 años en Córdoba durante despedida de soltero</title>
+<description>La Audiencia Provincial de Córdoba ha condenado a tres años y seis meses de prisión a dos hombres por agresión sexual a una estudiante sueca menor de 17 años en un hostal de la ciudad en mayo de 2019....</description>
+<category>Criminalidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/359538a4-5d7b-4298-b226-cfe9d019c3e1</link>
+<guid>https://killbait.com/posts/post/359538a4-5d7b-4298-b226-cfe9d019c3e1</guid>
+<pubDate>Sat, 19 Dec 2026 00:05:00 +0100</pubDate>
+<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/6400aeb0-3c42-40fa-acdc-22267279bbaa_16-9-discover-aspect-ratio_default_1535159.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Vito Quiles y su plataforma Combativos: financiación pública opaca y prácticas periodísticas cuestionables</title>
 <description>El artículo analiza el caso de Vito Quiles, periodista asociado a EDATV y fundador de la plataforma Combativos, cuyo trabajo se centra en provocar conflictos y acoso en espacios públicos. Según la inv...</description>
 <category>Politica</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/85e8ad1c-0a92-46bd-b735-dd695cac80e6</guid>
 <pubDate>Fri, 18 Dec 2026 21:40:04 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/XRCBEX5XORCU3PHR7YCUIGQUPE.png?smart=true&amp;auth=faf61c4595c1ffc2a86865142dc2b786a3dab478dfaeddad5da158afdf6f793b&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Gobierno de México declara 2027 como año de Gertrudis Bocanegra, figura clave en la Independencia</title>
-<description>La presidenta de México, Claudia Sheinbaum Pardo, propuso declarar el año 2027 como &apos;Año de Gertrudis Bocanegra, La Heroína de Pátzcuaro&apos;, con motivo del 262 aniversario de su natalicio. El proyecto d...</description>
-<category>Historia</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/02e2b420-38d9-4e4a-b1ae-d96bc212e920</link>
-<guid>https://killbait.com/posts/post/02e2b420-38d9-4e4a-b1ae-d96bc212e920</guid>
-<pubDate>Fri, 18 Dec 2026 21:35:05 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/I5YXFD2GE5DMHAKK2WQAQJS3LM.png?auth=61d984dcc2658d77c5b995d915a2f77cd10a0db30078a5a4170e251aada4c937" type="image/jpeg" />
-</item>
-<item>
-<title>Renfe confirma robo de datos personales tras ciberataque en sus sistemas</title>
-<description>Renfe ha anunciado que sufrió un ciberataque el pasado viernes 11 de diciembre, detectado el lunes 14, que comprometió datos personales de sus clientes registrados en Renfe Viajeros. La información ro...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/474213b6-711d-4d4b-a548-f5c60ee98427</link>
-<guid>https://killbait.com/posts/post/474213b6-711d-4d4b-a548-f5c60ee98427</guid>
-<pubDate>Fri, 18 Dec 2026 21:35:04 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/a6aec992-b472-4a2b-a9a7-a5d74006c57d_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
