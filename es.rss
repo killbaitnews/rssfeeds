@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Neel Nanda, ex científico de Google, abandona la empresa y advierte sobre riesgos de seguridad en la IA</title>
+<description>Neel Nanda, ex responsable del equipo de interpretabilidad de Google DeepMind, ha anunciado su dimisión tras tres años en la empresa, advirtiendo que la inteligencia artificial avanza demasiado rápido...</description>
+<category>Inteligencia artificial</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/f20f47d1-c5ec-42fa-9032-3ea643ae7f60</link>
+<guid>https://killbait.com/posts/post/f20f47d1-c5ec-42fa-9032-3ea643ae7f60</guid>
+<pubDate>Sat, 19 Dec 2026 16:20:00 +0100</pubDate>
+<enclosure url="https://i.blogs.es/bddc66/retrato-editorial-de-hombre-con-sudadera-floral/840_560.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Kshama Sawant: No se puede derrotar a la derecha desde dentro del Partido Demócrata</title>
 <description>La exconcejala socialista Kshama Sawant, en una entrevista con Chris Hedges, analiza la situación política en Estados Unidos tras la victoria demócrata en las elecciones de 2026. Sawant sostiene que l...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/c3a62108-5579-4c0f-9961-39b78212e882</guid>
 <pubDate>Sat, 19 Dec 2026 13:30:01 +0100</pubDate>
 <enclosure url="https://killbait.com/assets/sn_icons/tiktok-killbait-default.png" type="image/jpeg" />
-</item>
-<item>
-<title>Mi contra para el @tmeo.bsky.social que acaba de salir.</title>
-<description>&lt;p&gt;No se ha podido analizar el contenido del post. Presentamos la fuente original.&lt;/p&gt;</description>
-<category>Bluesky</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/74a88a21-7cec-45f3-839b-eedf94f5b780</link>
-<guid>https://killbait.com/posts/post/74a88a21-7cec-45f3-839b-eedf94f5b780</guid>
-<pubDate>Sat, 19 Dec 2026 13:25:00 +0100</pubDate>
-<enclosure url="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ycytw4ctfn345u6vjzzfdsmb/bafkreidxyddefrogrnogjjn2ykklbglvwgjlawmcvnvrgvhtsluirxam7a" type="image/jpeg" />
 </item>
 </channel>
 </rss>
