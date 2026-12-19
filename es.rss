@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Rayadas y América se enfrentan en la Final de Ida de la Liga MX Femenil 2026</title>
+<description>Las Rayadas de Monterrey se enfrentarán a América en la Final de Ida del Apertura 2026 de la Liga BBVA Femenil, disputándose hoy viernes 18 de diciembre a las 20:00 horas en el Estadio BBVA de Monterr...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/76676e7c-2c23-4c84-9014-433513870b5c</link>
+<guid>https://killbait.com/posts/post/76676e7c-2c23-4c84-9014-433513870b5c</guid>
+<pubDate>Sat, 19 Dec 2026 05:05:04 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/18/consulta-previa-rayadas-vs-america-2.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Fallecimiento de un militar de la Fuerza Aérea tras su regreso de Irán: Un caso de daño moral en el servicio</title>
+<description>El sargento Nigel Pajakowski, de 24 años, falleció por suicidio en agosto de 2026 tras regresar de su despliegue en Irán, convirtiéndose en el primer caso conocido de un miembro de la Fuerza Aérea que...</description>
+<category>Conflicto</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/dab34821-ddb6-40de-afc0-76f573ad2cb5</link>
+<guid>https://killbait.com/posts/post/dab34821-ddb6-40de-afc0-76f573ad2cb5</guid>
+<pubDate>Sat, 19 Dec 2026 05:05:03 +0100</pubDate>
+<enclosure url="https://theintercept.com/wp-content/uploads/2026/12/1218_Iran-Airforce-Suicide.jpg?fit=2000%2C1000&amp;w=1200&amp;h=800" type="image/jpeg" />
+</item>
+<item>
 <title>Acceso a los archivos liberados sobre Jeffrey Epstein: búsqueda por página en documentos oficiales</title>
 <description>El Departamento de Justicia, el FBI y el Congreso han liberado documentos relacionados con Jeffrey Epstein. Estos archivos permiten buscar por página específica y acceder directamente al PDF oficial. ...</description>
 <category>Criminalidad</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/1c9929ab-39ef-47ba-ad0e-2f6a1be4efc3</guid>
 <pubDate>Sat, 19 Dec 2026 02:20:00 +0100</pubDate>
 <enclosure url="https://img.microsiervos.com/images2026/enshittification-index-every-time.webp" type="image/jpeg" />
-</item>
-<item>
-<title>Antiguos desarrolladores de VirtualBox buscan continuar el proyecto tras la desactivación de Oracle</title>
-<description>Un grupo de antiguos desarrolladores de VirtualBox, incluyendo a Alexander Eichner, Andreas Löffler y Klaus Espenlaub, planea crear una bifurcación (fork) del proyecto para evitar su desaparición. Ora...</description>
-<category>Tecnología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/526765ab-db54-4b9f-9bb7-f4b7cdf07cfa</link>
-<guid>https://killbait.com/posts/post/526765ab-db54-4b9f-9bb7-f4b7cdf07cfa</guid>
-<pubDate>Sat, 19 Dec 2026 02:15:08 +0100</pubDate>
-<enclosure url="https://www.softzone.es/app/uploads-softzone.es/2022/07/guest-virtualbox-1.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Hombre herido de bala en intento de robo afuera de centro comercial Antara en Granada</title>
-<description>Un hombre fue herido de bala en la pierna durante un intento de asalto afuera del centro comercial Antara, ubicado en la colonia Granada de la alcaldía Miguel Hidalgo, Ciudad de México. Según la Secre...</description>
-<category>Criminalidad</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/dc54367c-670f-4b28-aa13-6a0b5ba5ac88</link>
-<guid>https://killbait.com/posts/post/dc54367c-670f-4b28-aa13-6a0b5ba5ac88</guid>
-<pubDate>Sat, 19 Dec 2026 02:05:00 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/AntaraBuilding.jpg/1280px-AntaraBuilding.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
