@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>MTA propone aumento del 4% en el pasaje del metro de Nueva York para 2027</title>
+<description>La Autoridad Metropolitana de Transporte (MTA) de Nueva York planea un incremento del 4% en los ingresos por tarifas y peajes del metro a partir de marzo de 2027, según su plan financiero 2027-2030. C...</description>
+<category>Transporte</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/cbce1d3b-9041-4289-950c-711826dc7bfc</link>
+<guid>https://killbait.com/posts/post/cbce1d3b-9041-4289-950c-711826dc7bfc</guid>
+<pubDate>Sat, 19 Dec 2026 01:40:00 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/metro-nueva-york-103212.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Ciberataques masivos y falta de responsabilidad: ¿Hasta cuándo normalizaremos la inseguridad digital?</title>
+<description>El artículo analiza la creciente frecuencia de ciberataques masivos que afectan a grandes empresas y entidades gubernamentales, destacando que en una semana se registraron siete intrusiones con más de...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/8ed129b3-0275-4634-a81b-9a11f8ccca4b</link>
+<guid>https://killbait.com/posts/post/8ed129b3-0275-4634-a81b-9a11f8ccca4b</guid>
+<pubDate>Sat, 19 Dec 2026 01:35:00 +0100</pubDate>
+<enclosure url="https://i.blogs.es/551011/xataka-opinion-filtraciones-cambiar-cerradura/840_560.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Denuncian maltrato animal en Lanzarote: perro de caza encontrado con heridas y desnutrición</title>
 <description>Una ciudadana de Lanzarote ha denunciado el maltrato animal tras encontrar un perro de caza encadenado, desnutrido, deshidratado y con múltiples heridas en su cuerpo. El animal presentaba callosidades...</description>
 <category>Sucesos</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/0ff1f6fa-49fc-4f7b-8934-5cb4c0766a1d</guid>
 <pubDate>Fri, 18 Dec 2026 23:15:05 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/IRLTKNMXERD6NHVQ7QHHSDONCQ.jpg?smart=true&amp;auth=4e7f1006f08749d09844a1439b983ec47fc2646a76645e02c2fc15585f248c91&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Joven informático abandona programación para dedicarse a la agricultura en Aragón</title>
-<description>Javier Duque, de 28 años, abandonó su carrera como programador tras un año en el sector para dedicarse a la agricultura, siguiendo el ejemplo de su padre. Tras trabajar brevemente como repartidor de C...</description>
-<category>Cultura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/35971bee-693d-442e-bead-310ce5f0d389</link>
-<guid>https://killbait.com/posts/post/35971bee-693d-442e-bead-310ce5f0d389</guid>
-<pubDate>Fri, 18 Dec 2026 23:13:04 +0100</pubDate>
-<enclosure url="https://i.blogs.es/a6af9f/agricultor-28-anos/1366_2000.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Coordinador de ONG vasca denunciado por agresiones sexuales en Lesbos, según testimonios de voluntarias</title>
-<description>Al menos dos voluntarias han denunciado agresiones sexuales cometidas por un coordinador del campamento de la ONG vasca Zaporeak en Lesbos, Grecia. Los hechos ocurrieron durante una salida nocturna en...</description>
-<category>Criminalidad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/3eb0b73a-605a-465b-b0ac-35dc49144407</link>
-<guid>https://killbait.com/posts/post/3eb0b73a-605a-465b-b0ac-35dc49144407</guid>
-<pubDate>Fri, 18 Dec 2026 22:51:15 +0100</pubDate>
-<enclosure url="https://images.ecestaticos.com/mhAl-9mCZM7A9dGr1mdwxZ5qApc=/0x0:2272x1514/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/332/bc0/3e2/332bc03e22c461f53a87a0911941e8de.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
