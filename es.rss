@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Plataformas tecnológicas incrementan precios y reducen funcionalidades según índice de mierdificación</title>
+<description>El índice de la mierdificación, un proyecto que documenta cómo las grandes empresas tecnológicas deterioran sus servicios, registra 479 casos en 158 servicios durante las últimas dos décadas. Entre la...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/1c9929ab-39ef-47ba-ad0e-2f6a1be4efc3</link>
+<guid>https://killbait.com/posts/post/1c9929ab-39ef-47ba-ad0e-2f6a1be4efc3</guid>
+<pubDate>Sat, 19 Dec 2026 02:20:00 +0100</pubDate>
+<enclosure url="https://img.microsiervos.com/images2026/enshittification-index-every-time.webp" type="image/jpeg" />
+</item>
+<item>
+<title>Antiguos desarrolladores de VirtualBox buscan continuar el proyecto tras la desactivación de Oracle</title>
+<description>Un grupo de antiguos desarrolladores de VirtualBox, incluyendo a Alexander Eichner, Andreas Löffler y Klaus Espenlaub, planea crear una bifurcación (fork) del proyecto para evitar su desaparición. Ora...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/526765ab-db54-4b9f-9bb7-f4b7cdf07cfa</link>
+<guid>https://killbait.com/posts/post/526765ab-db54-4b9f-9bb7-f4b7cdf07cfa</guid>
+<pubDate>Sat, 19 Dec 2026 02:15:08 +0100</pubDate>
+<enclosure url="https://www.softzone.es/app/uploads-softzone.es/2022/07/guest-virtualbox-1.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Hombre herido de bala en intento de robo afuera de centro comercial Antara en Granada</title>
 <description>Un hombre fue herido de bala en la pierna durante un intento de asalto afuera del centro comercial Antara, ubicado en la colonia Granada de la alcaldía Miguel Hidalgo, Ciudad de México. Según la Secre...</description>
 <category>Criminalidad</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/05b76db2-9c83-4b26-8b61-64fb84316de9</guid>
 <pubDate>Fri, 18 Dec 2026 23:55:00 +0100</pubDate>
 <enclosure url="https://theganivet.es/og/Hl5skmmxu5Cp.jpg?v=2026-12-18T18%3A17%3A54.605Z" type="image/jpeg" />
-</item>
-<item>
-<title>Estudio científico refuta explicación astronómica de la estrella de Belén y la vincula a tradiciones antiguas de luces guía</title>
-<description>Un estudio publicado en la revista npj Heritage Science, realizado por el físico Aaron M. Adair, concluye que la estrella de Belén descrita en el Evangelio de Mateo no podría haber sido un fenómeno as...</description>
-<category>Historia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/e563ca10-57d9-402f-96a4-ce1b95a5c753</link>
-<guid>https://killbait.com/posts/post/e563ca10-57d9-402f-96a4-ce1b95a5c753</guid>
-<pubDate>Fri, 18 Dec 2026 23:51:50 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Templo_del_Antiguo_Hospital_de_Nuestra_Se%C3%B1ora_de_Bel%C3%A9n.jpg/1280px-Templo_del_Antiguo_Hospital_de_Nuestra_Se%C3%B1ora_de_Bel%C3%A9n.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>Conagua advierte sobre río atmosférico y frentes fríos que provocarán lluvias en México</title>
-<description>La Comisión Nacional del Agua (Conagua) informó que este fin de semana se esperan los efectos del frente frío número 13, junto con la presencia de un río atmosférico que transportará humedad desde las...</description>
-<category>Clima</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/a69b6b00-0cb4-4584-950e-d095d91dcc07</link>
-<guid>https://killbait.com/posts/post/a69b6b00-0cb4-4584-950e-d095d91dcc07</guid>
-<pubDate>Fri, 18 Dec 2026 23:40:00 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/7IU3ZOYWKBBJPPNGW2QKTTFVNY.jpg?smart=true&amp;auth=37c4be96ca81b970afa4abf5f26a15cba7cc649d5460d0c7b9858d073e72814f&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
