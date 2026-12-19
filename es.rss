@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Policía Nacional detiene a tres empresarios por financiar campaña electoral ilegal de partido de extrema derecha</title>
+<description>La Policía Nacional ha detenido a tres empresarios en una operación por presunta financiación irregular del partido Se Acabó La Fiesta (SALF) de Alvise Pérez, eurodiputado de extrema derecha. Los dete...</description>
+<category>Criminalidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/4a1adb9c-c2f4-4736-be69-28022fec53dd</link>
+<guid>https://killbait.com/posts/post/4a1adb9c-c2f4-4736-be69-28022fec53dd</guid>
+<pubDate>Sat, 19 Dec 2026 03:35:00 +0100</pubDate>
+<enclosure url="https://www.lavanguardia.com/files/image_1920_1080/files/fp/uploads/2026/11/05/6aed03ae376df.r_d.3479-1768-2743.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Banca March fusiona sus tres sicav españolas en fondos luxemburgueses tras autorización de la CNMV</title>
 <description>Banca March ha decidido poner fin a sus tres históricas sicav españolas, Torrenova de Inversiones, Cartera Bellver y Lluc Valores, tras obtener la autorización de la Comisión Nacional del Mercado de V...</description>
 <category>Empresas</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ee806e5f-18b8-42e3-b05c-252d9a5f7b76</guid>
 <pubDate>Sat, 19 Dec 2026 00:45:04 +0100</pubDate>
 <enclosure url="https://img2.huffingtonpost.es/files/image_1200_800/uploads/2026/12/18/emilio-delgado-sobre-la-ausencia-de-ayuso.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Documental &apos;¿Quién mueve Estados Unidos?&apos; retrata la lucha sindical de 340.000 trabajadores de UPS ante la multinacional</title>
-<description>El documental &apos;¿Quién mueve Estados Unidos?&apos;, dirigido por Yael Bridge, explora la organización sindical de los trabajadores de la logística estadounidense, centrándose en el conflicto laboral de 2023...</description>
-<category>Cine</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/c1955ad5-f017-4895-bcab-6a7a39a74f40</link>
-<guid>https://killbait.com/posts/post/c1955ad5-f017-4895-bcab-6a7a39a74f40</guid>
-<pubDate>Sat, 19 Dec 2026 00:35:04 +0100</pubDate>
-<enclosure url="https://i0.wp.com/sindicalismo.org/wp-content/uploads/2026/12/Screenshot-2026-12-18-at-19-34-03-Who-Moves-America-The-New-Union-Documentary-about-UPS-Teamsters-and-Strikes.webp?fit=1114%2C748&amp;ssl=1" type="image/jpeg" />
 </item>
 </channel>
 </rss>
