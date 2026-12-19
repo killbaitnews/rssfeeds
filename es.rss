@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>AZ Alkmaar vence a Excelsior 3-1 en la Eredivisie con participación destacada de Mateo Chávez</title>
+<description>AZ Alkmaar logró una victoria contundente por 3-1 ante Excelsior en la Jornada 17 de la Eredivisie, regresando a la senda del triunfo tras tres jornadas sin ganar. El mexicano Mateo Chávez, titular en...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/685f384b-6006-4542-8c45-56844ba8aa14</link>
+<guid>https://killbait.com/posts/post/685f384b-6006-4542-8c45-56844ba8aa14</guid>
+<pubDate>Sat, 19 Dec 2026 23:47:16 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/19/jugadores-az-alkmaar-celebran-anotar.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>El gobierno de Canadá publica una guía de preparación ante fallos tecnológicos</title>
+<description>El gobierno de Canadá ha publicado una lista de comprobación para prepararse ante posibles fallos tecnológicos masivos. La guía incluye recomendaciones para proteger dispositivos, gestionar finanzas, ...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/14c2ef34-a23c-4de3-959c-3ee256fcc32d</link>
+<guid>https://killbait.com/posts/post/14c2ef34-a23c-4de3-959c-3ee256fcc32d</guid>
+<pubDate>Sat, 19 Dec 2026 23:40:00 +0100</pubDate>
+<enclosure url="https://img.microsiervos.com/images2026/ApocalypseLoading.webp" type="image/jpeg" />
+</item>
+<item>
 <title>Exinvestigador de Google advierte sobre riesgos de IA sin regulación adecuada</title>
 <description>Neel Nanda, exinvestigador de DeepMind en Google, ha abandonado la compañía tras advertir sobre los riesgos de un &apos;Chernóbil de la IA&apos; si no se implementan controles en su desarrollo. Nanda, quien lid...</description>
 <category>Tecnología</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/da6c1e17-c5de-4ab7-8385-7d32c44712ef</guid>
 <pubDate>Sat, 19 Dec 2026 21:50:00 +0100</pubDate>
 <enclosure url="https://elcaso.elnacional.cat/uploads/s1/61/02/39/57/recurs-urbana-bcn-cotxe_33_1258x630.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>El 20 de junio de 2025, la UCO acudió a Ferraz para copiar el correo de Santos Cerdán.</title>
-<description>&lt;p&gt;No se ha podido analizar el contenido del post. Presentamos la fuente original.&lt;/p&gt;</description>
-<category>Twitter</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f3219469-4a1e-4886-97ba-44db70f3ee72</link>
-<guid>https://killbait.com/posts/post/f3219469-4a1e-4886-97ba-44db70f3ee72</guid>
-<pubDate>Sat, 19 Dec 2026 21:30:41 +0100</pubDate>
-<enclosure url="https://pbs.twimg.com/media/HZ2EpI0XAAAcobU.jpg?name=orig" type="image/jpeg" />
-</item>
-<item>
-<title>La lectura profunda en peligro: ¿cómo afecta la aceleración digital a nuestra capacidad de concentración?</title>
-<description>El artículo analiza la preocupación creciente sobre la pérdida de la capacidad para leer textos largos sin distracciones en la era digital. El autor, basándose en su experiencia personal, describe cóm...</description>
-<category>Cultura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/9459b47b-15c7-4f1e-89dd-8caffd3d0c1a</link>
-<guid>https://killbait.com/posts/post/9459b47b-15c7-4f1e-89dd-8caffd3d0c1a</guid>
-<pubDate>Sat, 19 Dec 2026 21:20:00 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!Vmub!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4fae848b-99d2-4407-b1ce-572db262c96a_1376x768.png" type="image/jpeg" />
 </item>
 </channel>
 </rss>
