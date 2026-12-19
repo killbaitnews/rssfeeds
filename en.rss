@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Prince William to Host Earthshot Prize in Sydney 2027, Marking First Australian Visit in 13 Years</title>
+<description>Prince William has announced his first visit to Australia in 13 years, scheduled for 2027, to host the Earthshot Prize in Sydney. The event will highlight environmental initiatives across Australia, N...</description>
+<category>Environment</category>
+<killbait:country>AU</killbait:country>
+<link>https://killbait.com/posts/post/81b65dc1-8dc7-4f02-9ea2-d0bdd8521142</link>
+<guid>https://killbait.com/posts/post/81b65dc1-8dc7-4f02-9ea2-d0bdd8521142</guid>
+<pubDate>Sat, 19 Dec 2026 16:00:05 +0100</pubDate>
+<enclosure url="https://static.ffx.io/images/$zoom_0.2809%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_35%2C$y_0/t_crop_custom/q_86%2Cf_auto/572d3cc52f58b56c19a315071eab7d69cdc53220" type="image/jpeg" />
+</item>
+<item>
 <title>Elizabeth Holmes Seeks to Overturn Fraud Conviction Amid Documentary Success</title>
 <description>Elizabeth Holmes, founder of Theranos, is attempting to vacate her fraud conviction, alleging prosecutors concealed evidence. This follows the release of the documentary &apos;You Can See Everything,&apos; whic...</description>
 <category>Crime</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/6bce8066-3bb0-42f8-8c97-abdd546177a7</guid>
 <pubDate>Sat, 19 Dec 2026 14:55:05 +0100</pubDate>
 <enclosure url="https://www.rawstory.com/media-library/erika-kirk-reacts-during-the-ceremony-to-posthumously-award-the-medal-of-freedom-to-her-late-husband-reuters-kevin-lamarque.jpg?id=65203994&amp;width=1200&amp;height=600&amp;coordinates=0%2C39%2C0%2C40" type="image/jpeg" />
-</item>
-<item>
-<title>Singapore Man Loses Part of Nose While Intervening in Mall Dispute</title>
-<description>A 41-year-old Singaporean man suffered severe injuries after attempting to stop a couple&apos;s argument outside Orchard Plaza on April 9, 2026. The victim, identified as a former property agent, was bitte...</description>
-<category>Crime</category>
-<killbait:country>SG</killbait:country>
-<link>https://killbait.com/posts/post/fd0d114f-200f-4836-bf0b-c87be8966b15</link>
-<guid>https://killbait.com/posts/post/fd0d114f-200f-4836-bf0b-c87be8966b15</guid>
-<pubDate>Sat, 19 Dec 2026 14:40:04 +0100</pubDate>
-<enclosure url="https://sgp1.digitaloceanspaces.com/theindependentsg/uploads/2026/12/c7b7a61b-7d26-4bbb-b4f5-100831a4b829-large.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
