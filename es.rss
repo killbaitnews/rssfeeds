@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Sanidad investiga prescripción irregular de fármacos adelgazantes en plataforma &apos;Hi Doctor&apos;</title>
+<description>El Ministerio de Sanidad está analizando si la plataforma &apos;Hi Doctor&apos; prescribe fármacos para adelgazar a pacientes que no cumplen los requisitos médicos establecidos. Según fuentes del ministerio y l...</description>
+<category>Salud</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/ff2e774d-6924-4402-9c3e-8e3c1a7ceb7d</link>
+<guid>https://killbait.com/posts/post/ff2e774d-6924-4402-9c3e-8e3c1a7ceb7d</guid>
+<pubDate>Sat, 19 Dec 2026 08:55:04 +0100</pubDate>
+<enclosure url="https://efe.com/wp-content/uploads/2026/12/hi-doctor-recetas-farmacos.webp" type="image/jpeg" />
+</item>
+<item>
+<title>Tiago Nunes asume como nuevo entrenador de Tigres tras su trayectoria en Sudamérica</title>
+<description>El brasileño Tiago Nunes, de 46 años, será el nuevo director técnico de Tigres, tras la salida de Guido Pizarro. Nunes, conocido por su enfoque en el talento juvenil y su mano firme, ha tenido una tra...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/cd3fdf30-6668-4135-a000-7ac78282313c</link>
+<guid>https://killbait.com/posts/post/cd3fdf30-6668-4135-a000-7ac78282313c</guid>
+<pubDate>Sat, 19 Dec 2026 08:45:05 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/18/tiago-nunes-director-tecnico-tigres.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>América remonta a Rayadas en la ida de la final femenil con dos jugadoras menos</title>
 <description>América venció a Rayadas de Monterrey en la ida de la final del Apertura 2026 de Liga MX Femenil, logrando una victoria clave tras remontar el marcador. El partido, disputado en el Estadio BBVA, termi...</description>
 <category>Deportes</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/3b63f97d-865e-49b6-8a13-caef07ae170e</guid>
 <pubDate>Sat, 19 Dec 2026 05:35:00 +0100</pubDate>
 <enclosure url="https://www.publico.es/files/og_thumbnail/files/fp/uploads/2026/12/02/6b101693d0233.r_d.787-292-0.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Dólar supera los 20 pesos tras alza de tasas en Japón y desmantelamiento de operaciones de carry trade</title>
-<description>El peso mexicano cerró la jornada del viernes 18 de diciembre de 2026 con una depreciación frente al dólar, volviendo a superar los 20 pesos por dólar en el mercado cambiario. Según Gabriela Siller, d...</description>
-<category>Economía</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/e320d7b0-812b-40b6-a3e0-30de0dd9d75f</link>
-<guid>https://killbait.com/posts/post/e320d7b0-812b-40b6-a3e0-30de0dd9d75f</guid>
-<pubDate>Sat, 19 Dec 2026 05:20:00 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/dolar-se-vende-por-encima-de-los-20-pesos-193540.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Ejército israelí reconoce error en ataque que dejó cuatro muertos entre cascos azules en Siria</title>
-<description>El ejército israelí reconoció un error militar en un ataque que resultó en la muerte de cuatro cascos azules nepalíes y dejó heridos a 11 más en una instalación de la ONU en el sur de Siria. Según el ...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/321eca41-0ce6-4957-a19e-36261ea1d458</link>
-<guid>https://killbait.com/posts/post/321eca41-0ce6-4957-a19e-36261ea1d458</guid>
-<pubDate>Sat, 19 Dec 2026 05:15:10 +0100</pubDate>
-<enclosure url="https://upload.wikimedia.org/wikipedia/commons/a/ab/During_a_second_round_of_conflict_in_2012_between_Israel_and_Gaza%2C_900_Palestinians_were_injured_and_174_killed._In_this_photo%2C_children_walk_to_school_in_the_aftermath_of_this_conflict.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
 </item>
 </channel>
 </rss>
