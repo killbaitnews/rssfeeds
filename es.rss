@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Delfines varados en la costa gallega: seis en la ría de Vigo, una decena total</title>
+<description>En la costa gallega se han registrado al menos una decena de delfines varados, con seis de ellos localizados en la ría de Vigo. La información fue proporcionada por fuentes locales, aunque no se espec...</description>
+<category>Sucesos</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/201ad58b-4391-4afb-81ea-0ab0b70d0350</link>
+<guid>https://killbait.com/posts/post/201ad58b-4391-4afb-81ea-0ab0b70d0350</guid>
+<pubDate>Sun, 20 Dec 2026 05:00:00 +0100</pubDate>
+<enclosure url="https://metropolitano.gal/wp-content/uploads/2026/12/delfinvaradovigoredes.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Quentin Tarantino elogia a Pedro Almodóvar como referente del cine de autor en Estados Unidos</title>
 <description>El director Quentin Tarantino ha expresado públicamente su admiración por el cineasta español Pedro Almodóvar, destacando que en Estados Unidos no se reconoce suficientemente su labor como uno de los ...</description>
 <category>Cine</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/9ce10edf-e09a-4090-a3a1-8b04c340c48f</guid>
 <pubDate>Sun, 20 Dec 2026 01:55:00 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/G27W2QASMRHWZJRJ4O2DUAXVMY.jpg?smart=true&amp;auth=38f61ff349f194df14c0015960fac9da521af1e939fcd02c16f35a068e99d8f5&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Trump afirma que un cambio significativo en Cuba podría ocurrir en menos de dos años</title>
-<description>El expresidente estadounidense Donald Trump declaró en una entrevista en su residencia de Mar-a-Lago que algo &apos;muy dramático y positivo&apos; sucederá en Cuba antes de dos años, posiblemente antes de lo pr...</description>
-<category>Política</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/2ee0ee5a-09af-467c-ae43-3de14933e68c</link>
-<guid>https://killbait.com/posts/post/2ee0ee5a-09af-467c-ae43-3de14933e68c</guid>
-<pubDate>Sun, 20 Dec 2026 01:15:04 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/T6F4WIRYMFB7LPEJ2I67BUISAY.jpg?smart=true&amp;auth=dda17baafff19f2d3f3596d606633c7d35cc3bbbbfd221eba58033e50bd62853&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
