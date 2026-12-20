@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>La curiosidad, clave para superar la resistencia en conversaciones difíciles</title>
+<description>El artículo explora la psicología detrás de la resistencia humana ante el control, destacando que intentar imponer cambios suele generar mayor oposición. Según el autor, Raj Panjabi, médico y asesor d...</description>
+<category>Psicología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c37d3329-19f4-4c73-ad40-156e2e1766eb</link>
+<guid>https://killbait.com/posts/post/c37d3329-19f4-4c73-ad40-156e2e1766eb</guid>
+<pubDate>Sun, 20 Dec 2026 13:07:24 +0100</pubDate>
+<enclosure url="https://cdn2.psychologytoday.com/assets/styles/profile_teaser_small/public/2026-10/raj_panjabi.png.jpg?itok=3rEHKOWE" type="image/jpeg" />
+</item>
+<item>
 <title>Madres de personas desaparecidas encienden velas en Mérida para recordar a sus seres queridos</title>
 <description>En el Monumento a la Patria de Mérida, Yucatán, madres y familiares de personas desaparecidas realizaron la vigilia &apos;Luces de la Esperanza&apos; para honrar a sus seres queridos y exigir apoyo en las búsqu...</description>
 <category>Sociedad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/3625b456-7fae-4627-ab52-779c083561d1</guid>
 <pubDate>Sun, 20 Dec 2026 10:56:02 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/imagen-232212.png" type="image/jpeg" />
-</item>
-<item>
-<title>Incendio en el Puerto de Gijón afecta a miles de coches eléctricos tras temporal</title>
-<description>Un fuerte temporal de viento y oleaje en Asturias ha provocado un incendio en el Puerto de El Musel, específicamente en el muelle Romualdo Alvargonzález, donde se almacenaban miles de coches eléctrico...</description>
-<category>Transporte y logística</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/55f4ec7a-03b4-47d3-95f5-d9a10b68b648</link>
-<guid>https://killbait.com/posts/post/55f4ec7a-03b4-47d3-95f5-d9a10b68b648</guid>
-<pubDate>Sun, 20 Dec 2026 10:45:00 +0100</pubDate>
-<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/f9fa28ac-0e73-4f38-8611-87d257313f57_16-9-discover-aspect-ratio_default_1547183.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
