@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El cable submarino Medusa, con 8.700 kilómetros de longitud, se completará en junio de 2027 para conectar Europa, África y Oriente Medio</title>
+<description>El cable submarino Medusa, proyecto de gran envergadura en el Mediterráneo, tendrá una longitud de 8.700 kilómetros y unirá 21 puntos en más de diez países, incluyendo Portugal, España, Francia, Itali...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/a2a1fd3e-669e-4aa1-94c4-713d488b1840</link>
+<guid>https://killbait.com/posts/post/a2a1fd3e-669e-4aa1-94c4-713d488b1840</guid>
+<pubDate>Sun, 20 Dec 2026 06:55:00 +0100</pubDate>
+<enclosure url="https://i.blogs.es/81dd87/cable-submarino-medusa/840_560.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Accidente en la GAM deja seis heridos y un fallecido tras choque de motocicleta</title>
 <description>Un accidente de motocicleta ocurrido en la colonia Narciso Bassols, alcaldía Gustavo A. Madero (GAM), en la Ciudad de México, dejó como saldo un hombre de 26 años fallecido y seis personas lesionadas,...</description>
 <category>Sucesos</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/5d6125ab-50bb-4991-bf32-d3203f7a012d</guid>
 <pubDate>Sun, 20 Dec 2026 04:30:00 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/AILAZKMCCNERJLYFFZL64OBWKQ.png?auth=a4940aafae91fdc13a7f61231c94dce79a2992e9dae5020d7d8ce38863fb0639" type="image/jpeg" />
-</item>
-<item>
-<title>Descubrimiento arqueológico en los Pirineos revela estrategia de represión de Septimio Severo tras guerra civil</title>
-<description>Un fuerte romano descubierto cerca de Saint-Bertrand-de-Comminges, a los pies de los Pirineos, ha sido identificado como el cuartel general de la operación de represión llevada a cabo por el emperador...</description>
-<category>Arqueología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/31542225-7fb3-4cd9-af0f-2cb45050e152</link>
-<guid>https://killbait.com/posts/post/31542225-7fb3-4cd9-af0f-2cb45050e152</guid>
-<pubDate>Sun, 20 Dec 2026 04:25:55 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Septimio_Severo_-_Cabeza_-_Museo_Arqueologico_Nacional_-_Madrid_01.jpg/1280px-Septimio_Severo_-_Cabeza_-_Museo_Arqueologico_Nacional_-_Madrid_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
