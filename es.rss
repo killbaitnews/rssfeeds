@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Ciberseguridad en alerta tras múltiples robos de datos en entidades clave</title>
+<description>Los expertos en ciberseguridad advierten de una posible oleada de ciberestafas tras el robo masivo de datos en importantes entidades como Redsys, Aena, la Agencia Tributaria y Renfe. Los delincuentes ...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/3e55a2bf-ef74-4a13-8f9e-03378d5e9fec</link>
+<guid>https://killbait.com/posts/post/3e55a2bf-ef74-4a13-8f9e-03378d5e9fec</guid>
+<pubDate>Sun, 20 Dec 2026 02:40:00 +0100</pubDate>
+<enclosure url="https://www.lavanguardia.com/files/image_1920_1080/files/fp/uploads/2026/12/18/6b25851a1bf04.r_d.2126-1417-2048.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Líbano enfrenta una crisis política y militar con tensiones entre Hezbolá e Israel</title>
 <description>El conflicto entre Israel y Hezbolá en Líbano se agudiza, con Israel exigiendo el desarme de la milicia y Hezbolá reclamando la retirada israelí del sur del país. Desde 1982, cuando Israel invadió Líb...</description>
 <category>Conflicto</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/7b9ca217-82cd-4f42-a349-703b25d043b5</guid>
 <pubDate>Sun, 20 Dec 2026 00:02:13 +0100</pubDate>
 <enclosure url="https://estaticos-cdn.prensaiberica.es/clip/569cc372-d0ab-4b5d-a48d-b60374206249_16-9-discover-aspect-ratio_default_0_x960y360.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>AZ Alkmaar vence a Excelsior 3-1 en la Eredivisie con participación destacada de Mateo Chávez</title>
-<description>AZ Alkmaar logró una victoria contundente por 3-1 ante Excelsior en la Jornada 17 de la Eredivisie, regresando a la senda del triunfo tras tres jornadas sin ganar. El mexicano Mateo Chávez, titular en...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/685f384b-6006-4542-8c45-56844ba8aa14</link>
-<guid>https://killbait.com/posts/post/685f384b-6006-4542-8c45-56844ba8aa14</guid>
-<pubDate>Sat, 19 Dec 2026 23:47:16 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/19/jugadores-az-alkmaar-celebran-anotar.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
