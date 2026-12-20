@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Agenda de actividades y trámites en Madrid para el fin de semana del 19 al 20 de diciembre de 2026</title>
+<description>El contenido proporciona una agenda detallada de eventos, trámites y modificaciones en la movilidad para Madrid durante el fin de semana del 19 al 20 de diciembre de 2026. Incluye cierres de la C-5 en...</description>
+<category>Actualidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/130a4c00-f2b8-4d6a-852a-6f9cd50ca3c1</link>
+<guid>https://killbait.com/posts/post/130a4c00-f2b8-4d6a-852a-6f9cd50ca3c1</guid>
+<pubDate>Sun, 20 Dec 2026 00:55:00 +0100</pubDate>
+<enclosure url="https://aqui.madrid/wp-content/uploads/2026/12/agenda_practica_madrid-©AqM-AV-IA.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Actor Ari Telch detenido por agresiones verbales y amenazas de muerte en Cuernavaca</title>
 <description>Elementos de la policía de Cuernavaca detuvieron al actor Ari Telch Benforado en la mañana del sábado, tras presuntas agresiones verbales y amenazas de muerte contra dos vecinos en el fraccionamiento ...</description>
 <category>Sucesos</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ad45eb1c-969b-407d-91f9-1b5481872917</guid>
 <pubDate>Sat, 19 Dec 2026 22:40:23 +0100</pubDate>
 <enclosure url="https://theganivet.es/og/st_JjYrkJC8t.jpg?v=2026-12-19T17%3A00%3A00.033Z" type="image/jpeg" />
-</item>
-<item>
-<title>La biblioteca de Babel y la omnisciencia: reflexiones sobre la lectura y el conocimiento en la literatura</title>
-<description>El artículo explora la figura del &apos;Hombre del Libro&apos; en &apos;La biblioteca de Babel&apos; de Jorge Luis Borges, un bibliotecario que, tras leer un libro que contiene todos los conocimientos, adquiere una condi...</description>
-<category>Literatura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/19562627-c658-4cd1-8016-e05393493e67</link>
-<guid>https://killbait.com/posts/post/19562627-c658-4cd1-8016-e05393493e67</guid>
-<pubDate>Sat, 19 Dec 2026 22:34:31 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!q8IP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F22fb8fdd-fcf6-422d-8e0d-c7e45ac2d51b_1672x941.png" type="image/jpeg" />
 </item>
 </channel>
 </rss>
