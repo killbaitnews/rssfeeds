@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Burgos alberga belenes únicos: submarino, en la montaña y con materiales reciclados</title>
+<description>La provincia de Burgos ofrece en Navidad una serie de belenes innovadores que rompen con la tradición. En el Pozo Azul de Covanera, un belén submarino se instala cada año a diez metros de profundidad,...</description>
+<category>Turismo</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/8bc08a42-a359-4c64-b0d6-c3abad05c5cd</link>
+<guid>https://killbait.com/posts/post/8bc08a42-a359-4c64-b0d6-c3abad05c5cd</guid>
+<pubDate>Mon, 21 Dec 2026 14:18:10 +0100</pubDate>
+<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/15/6b2110b31ad9b2-68832496.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>El tequila perdido: una lección sobre el control territorial en Tamaulipas</title>
 <description>El artículo relata una experiencia personal de un amigo originario de Tampico, quien, junto con otros, planeó producir tequila en Tamaulipas, región con denominación de origen. Durante siete años cult...</description>
 <category>Criminalidad</category>
@@ -33,7 +43,7 @@
 <link>https://killbait.com/posts/post/485c8ed3-4882-47ef-aae4-3bd5b6c80b83</link>
 <guid>https://killbait.com/posts/post/485c8ed3-4882-47ef-aae4-3bd5b6c80b83</guid>
 <pubDate>Mon, 21 Dec 2026 13:49:42 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="http://images-assets.nasa.gov/image/S73-28423/S73-28423~large.jpg" type="image/jpeg" />
 </item>
 <item>
 <title>México conecta el Pacífico y el Atlántico mediante ferrocarril, uniendo dos océanos y cinco puertos</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/11d84ace-a42c-40c9-aa0f-d779ddafd07b</guid>
 <pubDate>Mon, 21 Dec 2026 12:52:04 +0100</pubDate>
 <enclosure url="https://s3.us-east-1.amazonaws.com/pocket-curatedcorpusapi-prod-images/6f601d8f-2057-4d8f-9f71-30539f6e6d45.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>España registra 22 días anuales de ola de calor, con temperaturas máximas de 40°C cada vez más frecuentes</title>
-<description>Según el meteorólogo Francisco Cacho, alcanzar los 40°C en verano en España ha dejado de ser una excepción para convertirse en algo habitual, con una media de 22 días de ola de calor al año. Este dato...</description>
-<category>Cambio climático</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/db9b4637-bdb4-4960-a9ad-e6ac868aedf1</link>
-<guid>https://killbait.com/posts/post/db9b4637-bdb4-4960-a9ad-e6ac868aedf1</guid>
-<pubDate>Mon, 21 Dec 2026 12:52:03 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/El_Ayuntamiento_pone_en_marcha_una_red_meteorol%C3%B3gica_urbana_para_luchar_contra_el_cambio_clim%C3%A1tico_01.jpg/1280px-El_Ayuntamiento_pone_en_marcha_una_red_meteorol%C3%B3gica_urbana_para_luchar_contra_el_cambio_clim%C3%A1tico_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
