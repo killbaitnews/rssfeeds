@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Meteorólogos advierten que España podría alcanzar 50 ºC en 2050 y experimentar noches tropicales</title>
+<description>El meteorólogo José Miguel Viñas ha alertado que hacia 2050, las temperaturas máximas en España podrían alcanzar los 50 ºC debido al calentamiento global. Además, las noches estivales se volverán más ...</description>
+<category>Cambio climático</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/a996a2e5-9e8b-4ceb-b383-c12570f3faed</link>
+<guid>https://killbait.com/posts/post/a996a2e5-9e8b-4ceb-b383-c12570f3faed</guid>
+<pubDate>Mon, 21 Dec 2026 20:14:34 +0100</pubDate>
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/El_Ayuntamiento_pone_en_marcha_una_red_meteorol%C3%B3gica_urbana_para_luchar_contra_el_cambio_clim%C3%A1tico_01.jpg/1280px-El_Ayuntamiento_pone_en_marcha_una_red_meteorol%C3%B3gica_urbana_para_luchar_contra_el_cambio_clim%C3%A1tico_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
+</item>
+<item>
+<title>Carmen Maura recibirá el Goya de Honor 2027 en la ceremonia de Pamplona</title>
+<description>La actriz Carmen Maura será galardonada con el Goya de Honor 2027 en la ceremonia del 6 de febrero en el Navarra Arena de Pamplona, según anunció la Academia de Cine. La Academia destacó que Maura es ...</description>
+<category>Cine</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/9d68c78d-9ad7-4af2-8e7a-4c00ea941cc2</link>
+<guid>https://killbait.com/posts/post/9d68c78d-9ad7-4af2-8e7a-4c00ea941cc2</guid>
+<pubDate>Mon, 21 Dec 2026 17:20:25 +0100</pubDate>
+<enclosure url="https://img.rtve.es/imagenes/carmen-maura-goya-honor-2027-por-ser-referente-varias-generaciones-espectadores/01797851714834.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Autoridades de Michoacán abaten a tres presuntos secuestradores y aseguran armas y camioneta en operativo</title>
 <description>Las autoridades de Michoacán informaron que, tras un operativo conjunto de la Guardia Civil estatal y la Secretaría de la Defensa Nacional (Sedena), abatieron a tres presuntos secuestradores en la loc...</description>
 <category>Criminalidad</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/d02aed31-fe74-4b65-ac64-992308aafb15</guid>
 <pubDate>Mon, 21 Dec 2026 15:55:19 +0100</pubDate>
 <enclosure url="https://images.forococheselectricos.com/wp-content/uploads/2025/04/fire-incendio-coche-quemado.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El impacto económico de la remigración: una caída del PIB superior a la Gran Recesión</title>
-<description>El análisis de la noticia examina el impacto económico de una posible &apos;remigración&apos; de trabajadores extranjeros en España. Según los datos presentados, si los extranjeros se fueran, el PIB caería entr...</description>
-<category>Economía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/c17baf7d-1206-41e7-aec6-5ab69eec3b37</link>
-<guid>https://killbait.com/posts/post/c17baf7d-1206-41e7-aec6-5ab69eec3b37</guid>
-<pubDate>Mon, 21 Dec 2026 15:49:25 +0100</pubDate>
-<enclosure url="https://s03.s3c.es/imag/_v0/1200x651/d/e/9/obreros-andamios-ep.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Macmahon logra récord en mina de oro Tropicana con perforación de 176 metros</title>
-<description>La contratista Macmahon ha establecido un récord en la mina de oro Tropicana, ubicada en Australia Occidental, al excavar un conducto de 176 metros utilizando una perforadora móvil Rhino 100. Este log...</description>
-<category>Minería</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/9f887d17-5f35-4adf-8683-9e4974349452</link>
-<guid>https://killbait.com/posts/post/9f887d17-5f35-4adf-8683-9e4974349452</guid>
-<pubDate>Mon, 21 Dec 2026 15:45:00 +0100</pubDate>
-<enclosure url="https://images.ecestaticos.com/2_1ISRxhE0Sv0HXefGbCoZBJY0o=/0x0:993x649/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/1d0/4c6/1c3/1d04c61c35c0145733952e27b1468fee.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
