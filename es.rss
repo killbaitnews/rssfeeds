@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Óscar Fernández confirma apertura de puertas para Lizbeth Ovalle en Tigres Femenil</title>
+<description>El entrenador español Óscar Fernández, recientemente presentado como técnico de las Amazonas, aseguró que Lizbeth Ovalle, máxima anotadora de Tigres Femenil, tiene las puertas abiertas para regresar a...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/4a412523-d84c-495c-8fe5-98bc3559482d</link>
+<guid>https://killbait.com/posts/post/4a412523-d84c-495c-8fe5-98bc3559482d</guid>
+<pubDate>Tue, 22 Dec 2026 04:13:58 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/21/tigres-abre-puertas-lizbeth-ovalle.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Requisitos para tramitar la CURP biométrica: documentos necesarios y pasos a seguir</title>
 <description>La Secretaría de Gobernación y el Registro Nacional de Población han detallado los requisitos para tramitar la CURP biométrica, que entró en vigor el 17 de julio de 2025 tras una reforma presentada po...</description>
 <category>Derecho</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/9ef6abe5-f952-467b-9ca2-7d6babea8814</guid>
 <pubDate>Tue, 22 Dec 2026 01:31:54 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/6TAFF4HITRDGHFFYXOCWOTLUMM.jpg?smart=true&amp;auth=0250ccf48bcc897abda547724d13c26ae68f4872943ab96880d3fce69bd9379c&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>La influencia de la identidad del autor en la valoración literaria</title>
-<description>El artículo explora cómo la identidad del autor influye en la percepción y valoración de una obra literaria. A través de varios ejemplos, el autor Ignacio Molina muestra que las lecturas y críticas su...</description>
-<category>Literatura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/fa30e378-4c84-4c03-a6d5-c60295b37ade</link>
-<guid>https://killbait.com/posts/post/fa30e378-4c84-4c03-a6d5-c60295b37ade</guid>
-<pubDate>Tue, 22 Dec 2026 01:31:30 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!cRxV!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71cb38a3-e51e-44a2-b001-d3a423f3a042_712x394.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
