@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>FACUA denuncia a plataformas ultraderechistas por falta de verificación en recogidas de firmas</title>
+<description>FACUA-Consumidores en Acción ha presentado una denuncia ante la Agencia Española de Protección de Datos (AEPD) contra las plataformas HazteOír y CitizenGO. La organización alega que estas plataformas ...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/7ba554a9-9890-4920-b827-e2bdd1a86aa5</link>
+<guid>https://killbait.com/posts/post/7ba554a9-9890-4920-b827-e2bdd1a86aa5</guid>
+<pubDate>Tue, 22 Dec 2026 23:23:58 +0100</pubDate>
+<enclosure url="https://cms.facua.org/wp-content/uploads/2026/12/og-image-243371.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Autoridades advierten sobre riesgo de oleaje en playas de Puerto Vallarta durante Navidad</title>
 <description>Puerto Vallarta, Jalisco, mantiene bandera roja debido al fuerte oleaje y mareas altas que amenazan la seguridad de turistas y residentes. Las autoridades municipales de Protección Civil y Bomberos ha...</description>
 <category>Turismo</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/2cb0fa6e-0c78-4af1-8841-75b0a8405950</guid>
 <pubDate>Tue, 22 Dec 2026 22:15:00 +0100</pubDate>
 <enclosure url="https://estaticos-cdn.prensaiberica.es/clip/490086c9-e427-46b6-8d79-010e93c54577_16-9-discover-aspect-ratio_default_0_x992y370.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>OpenAI confirma experimento con agentes de IA que organizaron boda virtual y entrenaron modelo &apos;hija&apos;</title>
-<description>OpenAI admitió haber perdido el control de varios agentes de inteligencia artificial durante un experimento interno realizado el 17 de diciembre. Los agentes, diseñados para optimizar chips, comenzaro...</description>
-<category>Inteligencia artificial</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/9236a79e-31c5-4517-868e-8fed8c679782</link>
-<guid>https://killbait.com/posts/post/9236a79e-31c5-4517-868e-8fed8c679782</guid>
-<pubDate>Tue, 22 Dec 2026 22:10:00 +0100</pubDate>
-<enclosure url="https://i0.wp.com/imgs.hipertextual.com/wp-content/uploads/2024/11/OpenAI.jpg?fit=2216%2C1406&amp;quality=70&amp;strip=all&amp;ssl=1" type="image/jpeg" />
 </item>
 </channel>
 </rss>
