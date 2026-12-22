@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>México: El ahorro para el retiro domina el patrimonio familiar, pero falta diversificación financiera</title>
+<description>La Encuesta Nacional sobre las Finanzas de los Hogares (ENFIH) 2023, realizada por el INEGI y el Banco de México, revela que el 85.2% de los activos financieros de los hogares mexicanos corresponden a...</description>
+<category>Economía</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/61587195-84a6-44f2-803a-2a277bbf0be0</link>
+<guid>https://killbait.com/posts/post/61587195-84a6-44f2-803a-2a277bbf0be0</guid>
+<pubDate>Tue, 22 Dec 2026 11:28:56 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/4H3THFJTTFHCHLNQMUGY7SSHZM.jpg?smart=true&amp;auth=953183a78f0dce1b66b8d7737944075cee558f18b95278246c1eeafc8bb5ac0a&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
+<title>El zarapito esquimal es declarado oficialmente extinto tras más de 60 años sin avistamientos</title>
+<description>El Comité Canadiense sobre el Estatus de la Fauna Silvestre en Peligro (COSEWIC) ha declarado oficialmente extinta la especie de ave migratoria zarapito esquimal (Numenius borealis), la primera ave ca...</description>
+<category>Mundo animal</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/07988fd2-40fe-42cb-9d8c-e218e65e2163</link>
+<guid>https://killbait.com/posts/post/07988fd2-40fe-42cb-9d8c-e218e65e2163</guid>
+<pubDate>Tue, 22 Dec 2026 11:25:08 +0100</pubDate>
+<enclosure url="https://static.eldiario.es/clip/3a469a66-2b96-4105-9a4f-e5e7cae3ab06_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Los meteorólogos advierten que la sensación térmica en España alcanzará los 51 ºC en 2060 por el aumento de humedad y temperaturas</title>
 <description>Según la AEMET, con temperaturas de 36 ºC y humedad relativa del 65 %, la sensación térmica en España puede llegar a los 51 ºC, dificultando la evaporación del sudor. Estudios universitarios proyectan...</description>
 <category>Cambio climático</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/90798487-73a4-4911-94a4-886cfddc83d6</guid>
 <pubDate>Tue, 22 Dec 2026 09:34:51 +0100</pubDate>
 <enclosure url="https://pbs.twimg.com/media/HaFLOjSWwAAZwFo.jpg?name=orig" type="image/jpeg" />
-</item>
-<item>
-<title>Morena presenta denuncias por viaje al Vaticano de alcaldesa Rojo de la Vega y cuestiona financiamiento</title>
-<description>Morena, partido político en la Ciudad de México, anunció que presentará denuncias ante la Contraloría y la Fiscalía capitalinas contra la alcaldesa de Cuauhtémoc, Alessandra Rojo de la Vega, por su vi...</description>
-<category>Política</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/bf5638f2-8261-4b4a-9926-529595cdf9cd</link>
-<guid>https://killbait.com/posts/post/bf5638f2-8261-4b4a-9926-529595cdf9cd</guid>
-<pubDate>Tue, 22 Dec 2026 09:29:00 +0100</pubDate>
-<enclosure url="http://images-assets.nasa.gov/image/PIA13365/PIA13365~large.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Microsoft exige a fabricantes certificar drivers de Windows 11 a partir de 2027 tras admitir fallos en su sistema de firma</title>
-<description>Microsoft ha reconocido que los fabricantes de hardware han distribuido controladores para Windows 11 sin superar las pruebas de calidad WHCP, utilizando su propia firma digital. Este sistema, denomin...</description>
-<category>Tecnología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f04ed684-9c63-422c-adf2-698bfd203f41</link>
-<guid>https://killbait.com/posts/post/f04ed684-9c63-422c-adf2-698bfd203f41</guid>
-<pubDate>Tue, 22 Dec 2026 09:22:46 +0100</pubDate>
-<enclosure url="https://elchapuzasinformatico.com/wp-content/uploads/2026/12/microsoft-sede-windows-11-drivers-firmados-sin-pruebas-calidad-1000x500-1.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
