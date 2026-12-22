@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Kutxabank detecta acceso no autorizado a datos personales en proveedor externo, aísla servidores afectados</title>
+<description>Kutxabank ha activado sus protocolos de seguridad tras detectar un incidente en servidores gestionados por un proveedor externo, que permitió el acceso no autorizado a formularios de contacto con dato...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/205c07cb-0742-4c65-bae0-9549a1af5809</link>
+<guid>https://killbait.com/posts/post/205c07cb-0742-4c65-bae0-9549a1af5809</guid>
+<pubDate>Tue, 22 Dec 2026 14:38:16 +0100</pubDate>
+<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2023/02/08/li_kutxabank.jpeg" type="image/jpeg" />
+</item>
+<item>
+<title>El presunto agresor de Carlos Mazón comparece ante los juzgados de Alicante tras ser identificado</title>
+<description>El presunto agresor de Carlos Mazón ha llegado a los juzgados de Alicante para comparecer ante la autoridad judicial. Según el título de la noticia, el sujeto, identificado como Alex Domínguez, se pre...</description>
+<category>Sucesos</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/799a3106-c06c-4f91-ae24-d7cadb0004f6</link>
+<guid>https://killbait.com/posts/post/799a3106-c06c-4f91-ae24-d7cadb0004f6</guid>
+<pubDate>Tue, 22 Dec 2026 14:35:00 +0100</pubDate>
+<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/e5412c25-1851-4a45-b978-ec2c4634ae1e_16-9-aspect-ratio_default_0_x550y194.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>El guion de &apos;Vengadores: Doomsday&apos; presenta un agujero temporal que cuestiona la coherencia narrativa</title>
 <description>La película &apos;Vengadores: Doomsday&apos; ha generado controversia entre los fans de Marvel debido a un agujero de guion relacionado con Steve Rogers. Según el contenido, en la película se revela que Loki tr...</description>
 <category>Cine</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/880b6340-ba94-4f94-b2b6-d1bc4936daa0</guid>
 <pubDate>Tue, 22 Dec 2026 12:48:41 +0100</pubDate>
 <enclosure url="https://images.euronews.com/articles/stories/10/04/38/64/1200x675_cmsv2_734913c6-5e8c-5765-a7ef-cb5606d10953-10043864.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Los mapas celestes: de las Pléyades a los atlas estelares en la historia de la navegación y la agricultura</title>
-<description>El artículo explora la relación histórica entre la humanidad y los cielos, destacando cómo las estrellas, especialmente las Pléyades, fueron fundamentales para la agricultura, la navegación y la deter...</description>
-<category>Historia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/7e50b63f-aecf-4850-85a3-ca4ca7de4a5f</link>
-<guid>https://killbait.com/posts/post/7e50b63f-aecf-4850-85a3-ca4ca7de4a5f</guid>
-<pubDate>Tue, 22 Dec 2026 12:48:32 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!ceB_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd4a94f58-1f03-4a31-8a79-8beb7cdbe416_3840x3789.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Segunda tormenta invernal afectará a cuatro estados con nieve y aguanieve este martes</title>
-<description>El Servicio Meteorológico Nacional (SMN) pronostica lluvias en 26 estados de México para el 22 de diciembre, con caída de nieve o aguanieve en Baja California, Sonora, Chihuahua y Durango. El frente f...</description>
-<category>Clima</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/ad8ddaf4-2506-4024-982e-8bda8ec23deb</link>
-<guid>https://killbait.com/posts/post/ad8ddaf4-2506-4024-982e-8bda8ec23deb</guid>
-<pubDate>Tue, 22 Dec 2026 12:36:33 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/imagen-2026-12-22t040021.077-040028.png" type="image/jpeg" />
 </item>
 </channel>
 </rss>
