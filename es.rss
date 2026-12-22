@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Morena presenta denuncias por viaje al Vaticano de alcaldesa Rojo de la Vega y cuestiona financiamiento</title>
+<description>Morena, partido político en la Ciudad de México, anunció que presentará denuncias ante la Contraloría y la Fiscalía capitalinas contra la alcaldesa de Cuauhtémoc, Alessandra Rojo de la Vega, por su vi...</description>
+<category>Política</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/bf5638f2-8261-4b4a-9926-529595cdf9cd</link>
+<guid>https://killbait.com/posts/post/bf5638f2-8261-4b4a-9926-529595cdf9cd</guid>
+<pubDate>Tue, 22 Dec 2026 09:29:00 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
+<title>Microsoft exige a fabricantes certificar drivers de Windows 11 a partir de 2027 tras admitir fallos en su sistema de firma</title>
+<description>Microsoft ha reconocido que los fabricantes de hardware han distribuido controladores para Windows 11 sin superar las pruebas de calidad WHCP, utilizando su propia firma digital. Este sistema, denomin...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/f04ed684-9c63-422c-adf2-698bfd203f41</link>
+<guid>https://killbait.com/posts/post/f04ed684-9c63-422c-adf2-698bfd203f41</guid>
+<pubDate>Tue, 22 Dec 2026 09:22:46 +0100</pubDate>
+<enclosure url="https://elchapuzasinformatico.com/wp-content/uploads/2026/12/microsoft-sede-windows-11-drivers-firmados-sin-pruebas-calidad-1000x500-1.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Reforma minera se ajustará para recuperar 43 mil millones en inversiones</title>
 <description>La reforma a la Ley Minera de 2023 sufrirá modificaciones para alinearse con el Plan México y recuperar inversiones potenciales por hasta 43 mil millones de dólares, que permanecen condicionadas a la ...</description>
 <category>Economía</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/0a881d74-07ec-4167-b6ae-37b0d548c4f9</guid>
 <pubDate>Tue, 22 Dec 2026 06:31:52 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/SR7SQSJQDBFPDNQEST5OZ2B4RE.png?auth=35e22ec7053849e609c806f3f592862a40598db3fa1ebe0cb80aa4a5006c149d" type="image/jpeg" />
-</item>
-<item>
-<title>Netanyahu acusa al nuevo Gobierno israelí de impedir un ataque contra Irán</title>
-<description>El ex primer ministro israelí Benjamin Netanyahu ha afirmado que ordenó un ataque masivo contra Irán sin consultar a Estados Unidos, decisión que fue cancelada por el nuevo Gobierno liderado por Gadi ...</description>
-<category>Política</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/e095823c-f1b4-4d58-bb16-ddbd84a53774</link>
-<guid>https://killbait.com/posts/post/e095823c-f1b4-4d58-bb16-ddbd84a53774</guid>
-<pubDate>Tue, 22 Dec 2026 06:19:45 +0100</pubDate>
-<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261221173935_1200.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Mujer de 81 años fallece tras ser atropellada por su hijo en Indé, Durango</title>
-<description>Una mujer de 81 años, Guillerma Ruacho Martínez, perdió la vida en el municipio de Indé, Durango, tras ser embestida por la camioneta que conducía su hijo, Javier Franco. El incidente ocurrió el domin...</description>
-<category>Sucesos</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/cd3e32fb-2afa-4b5b-b67b-ee5a5958dca8</link>
-<guid>https://killbait.com/posts/post/cd3e32fb-2afa-4b5b-b67b-ee5a5958dca8</guid>
-<pubDate>Tue, 22 Dec 2026 06:13:59 +0100</pubDate>
-<enclosure url="https://upload.wikimedia.org/wikipedia/commons/0/08/Miranda_o_mejor_conocida_como_%22LA_MUJER_DE_ZONA_DEL_SILENCIO%22.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
 </item>
 </channel>
 </rss>
