@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Tribunal declara improcedente despido de trabajador que continuó teletrabajando tras ser obligado a asistir presencialmente</title>
+<description>El Tribunal Superior de Justicia de Cataluña ha declarado improcedente el despido de un hombre que, tras trabajar nueve años en régimen de teletrabajo, fue obligado a acudir diariamente a la oficina. ...</description>
+<category>Derecho</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/bad84387-67f7-4879-948f-22c42bbfdbf8</link>
+<guid>https://killbait.com/posts/post/bad84387-67f7-4879-948f-22c42bbfdbf8</guid>
+<pubDate>Tue, 22 Dec 2026 07:48:03 +0100</pubDate>
+<enclosure url="https://s03.s3c.es/imag/_v0/2120x1157/2/7/2/1200x655_iStock-2233281819.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>FMF impone sanciones acumuladas de 100 años a 10 futbolistas por amaño de partidos en ligas mexicanas</title>
 <description>La Federación Mexicana de Futbol (FMF) ha impuesto sanciones acumuladas de 100 años a 10 futbolistas por su participación en la manipulación de partidos en la Liga Premier y la Liga Expansión MX. Segú...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/3e7737e2-dc64-4047-8162-775c4fba381d</guid>
 <pubDate>Tue, 22 Dec 2026 04:49:48 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/DH4MBBPYPFHEPHKIB37N5VIGBQ.png?auth=4287f71e61244c4f03797b575f0119bf97c316dbbec0162c893046c5f52a2850" type="image/jpeg" />
-</item>
-<item>
-<title>PP y Vox acuerdan controlar la Mesa del Congreso tras pacto político</title>
-<description>El Partido Popular (PP) y Vox han alcanzado un acuerdo para que los populares presidan el Congreso y el Senado, lo que permitirá a ambos partidos gestionar los ritmos de la legislatura y evitar bloque...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/49235d87-d371-45fa-8696-3b0b7f4c96f1</link>
-<guid>https://killbait.com/posts/post/49235d87-d371-45fa-8696-3b0b7f4c96f1</guid>
-<pubDate>Tue, 22 Dec 2026 04:45:46 +0100</pubDate>
-<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1474937181-U87500224441OCX-1200x630@diario_abc.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
