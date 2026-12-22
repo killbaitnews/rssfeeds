@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Cayetana Álvarez de Toledo asume la presidencia del Congreso y Pedro Rollán mantiene el Senado tras pacto PP-Vox</title>
+<description>Cayetana Álvarez de Toledo será la nueva presidenta del Congreso tras ser elegida por el Partido Popular (PP) en un acuerdo con Vox, que garantiza la presidencia de ambas cámaras al PP. Pedro Rollán r...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/4b957b56-22d8-4318-ac46-74e978f9bdc0</link>
+<guid>https://killbait.com/posts/post/4b957b56-22d8-4318-ac46-74e978f9bdc0</guid>
+<pubDate>Tue, 22 Dec 2026 21:00:25 +0100</pubDate>
+<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/22/6b2a6baeae0486-98646967.webp" type="image/jpeg" />
+</item>
+<item>
+<title>Diputado propone eliminar requisito de 5 años para pensiones por viudez en IMSS e ISSSTE</title>
+<description>El diputado Francisco Pelayo Covarrubias presentó una iniciativa para reformar las leyes del Seguro Social y del ISSSTE, eliminando el requisito de cinco años de convivencia para acceder a pensiones p...</description>
+<category>Pensiones</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/c3e5afc1-f4e6-4f6c-9a0d-4bbe134200d5</link>
+<guid>https://killbait.com/posts/post/c3e5afc1-f4e6-4f6c-9a0d-4bbe134200d5</guid>
+<pubDate>Tue, 22 Dec 2026 21:00:25 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/02/cuartoscuro-parejas-issste-143114.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Christopher Lee: del Drácula de Hammer a las canciones de heavy metal</title>
 <description>Christopher Lee, famoso por interpretar a Drácula en las películas de Hammer y a Saruman en &apos;El señor de los anillos&apos;, sorprendió a muchos al lanzar un disco de metal sinfónico a los 87 años. En 2010,...</description>
 <category>Cine</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/ea198436-da80-4f3f-9a77-e509896400ec</guid>
 <pubDate>Tue, 22 Dec 2026 19:51:24 +0100</pubDate>
 <enclosure url="https://elplacerdelalectura.com/wp-content/uploads/2026/12/lucia-sesma-destacada.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Invitado de programa de Nacho Abad confiesa haber atropellado a migrante y justifica su acción afirmando que &quot;son de goma&quot;</title>
-<description>En el programa &apos;En boca de todos&apos;, presentado por Nacho Abad, un vecino de Torre-Pacheco, identificado como Antonio, ha generado controversia al relatar que atropelló a un migrante marroquí. Durante l...</description>
-<category>Sucesos</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/328671d3-e1a5-4b11-904f-3ae2943fb092</link>
-<guid>https://killbait.com/posts/post/328671d3-e1a5-4b11-904f-3ae2943fb092</guid>
-<pubDate>Tue, 22 Dec 2026 19:45:00 +0100</pubDate>
-<enclosure url="https://www.publico.es/files/og_thumbnail/uploads/2026/12/22/6b2a766d1a00c.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Kinnikuman: ¿Un cómic para adultos en la sección infantil de bibliotecas?</title>
-<description>La noticia analiza la controversia sobre la ubicación del cómic Kinnikuman/Musculman en la sección infantil de bibliotecas catalanas, a pesar de que su contenido, creado en los años 70, incluye violen...</description>
-<category>Cómic</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/d5f520c5-2049-4d0d-bd47-7e76fda6b887</link>
-<guid>https://killbait.com/posts/post/d5f520c5-2049-4d0d-bd47-7e76fda6b887</guid>
-<pubDate>Tue, 22 Dec 2026 19:43:49 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!7mDP!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4763:0.3903!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fddc8b68d-c4d4-47fd-85d9-5f97f52d8891_2824x2036.heic" type="image/jpeg" />
 </item>
 </channel>
 </rss>
