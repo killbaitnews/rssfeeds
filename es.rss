@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Un pulgar robótico impreso en 3D mejora el sentido del tacto en prótesis</title>
+<description>Investigadores de la Universidad de Cambridge han desarrollado un pulgar robótico impreso en 3D que permite a los usuarios distinguir texturas mediante vibraciones transmitidas a la piel. El dispositi...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/5db2ec0e-1acc-4147-adf8-751d7c96c2e8</link>
+<guid>https://killbait.com/posts/post/5db2ec0e-1acc-4147-adf8-751d7c96c2e8</guid>
+<pubDate>Tue, 22 Dec 2026 21:10:00 +0100</pubDate>
+<enclosure url="https://images.euronews.com/articles/stories/10/04/49/04/1200x675_cmsv2_77eaa8e5-f9c0-5736-a373-08bbe4d63298-10044904.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Cayetana Álvarez de Toledo asume la presidencia del Congreso y Pedro Rollán mantiene el Senado tras pacto PP-Vox</title>
 <description>Cayetana Álvarez de Toledo será la nueva presidenta del Congreso tras ser elegida por el Partido Popular (PP) en un acuerdo con Vox, que garantiza la presidencia de ambas cámaras al PP. Pedro Rollán r...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/3a36f382-1520-4c3f-8bdb-132c7f952cd9</guid>
 <pubDate>Tue, 22 Dec 2026 19:56:58 +0100</pubDate>
 <enclosure url="https://static.moncloa.com/wp-content/uploads/2026/12/policia-nacional-expulsion-multirreincid-portada-1920x1280.webp" type="image/jpeg" />
-</item>
-<item>
-<title>La lingüista Lucía Sesma explica la diferencia entre &apos;ser un facha&apos; y &apos;estar hecho un facha&apos; en su nuevo libro</title>
-<description>La lingüista Lucía Sesma Prieto, conocida por su participación en Pasapalabra, ha explicado en La Ventana de los Libros de la Cadena SER la distinción entre las expresiones &apos;ser un facha&apos; y &apos;estar hec...</description>
-<category>Literatura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ea198436-da80-4f3f-9a77-e509896400ec</link>
-<guid>https://killbait.com/posts/post/ea198436-da80-4f3f-9a77-e509896400ec</guid>
-<pubDate>Tue, 22 Dec 2026 19:51:24 +0100</pubDate>
-<enclosure url="https://elplacerdelalectura.com/wp-content/uploads/2026/12/lucia-sesma-destacada.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
