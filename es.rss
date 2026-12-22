@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Irán confirma incendios en tres petroleros tras colisión con minas en el estrecho de Ormuz</title>
+<description>Las Fuerzas Armadas iraníes han anunciado que tres petroleros han sufrido incendios tras chocar con minas navales en el estrecho de Ormuz. Según la Fuerza Naval de la Guardia Revolucionaria Islámica d...</description>
+<category>Defensa</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/12cc247a-2c37-44a8-a3fe-546b8df3489c</link>
+<guid>https://killbait.com/posts/post/12cc247a-2c37-44a8-a3fe-546b8df3489c</guid>
+<pubDate>Tue, 22 Dec 2026 15:35:06 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261222064227_1200.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>China alerta sobre represalias si EE.UU. mantiene restricciones a exportaciones de IA</title>
 <description>El Ministerio de Comercio de China advirtió que tomará medidas para proteger sus intereses si Estados Unidos persiste en ampliar el concepto de &apos;seguridad nacional&apos; para restringir exportaciones de in...</description>
 <category>Tecnología</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/4a97f3c4-f08f-4824-8b9b-93e0b0ddd3c3</guid>
 <pubDate>Tue, 22 Dec 2026 14:26:16 +0100</pubDate>
 <enclosure url="https://s03.s3c.es/imag/_v0/1659x905/f/2/a/1200x655_trabajadores-centro-llamadas.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>La ciencia y la interpretación del Evangelio: Entre el rigor científico y la hermenéutica religiosa</title>
-<description>El artículo explora la relación entre la ciencia y la interpretación de textos religiosos, centrándose en el estudio astrofísico de la estrella de Belén descrita en el Evangelio de Mateo. A través de ...</description>
-<category>Filosofía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/4d4db91e-350a-4df0-908b-0a2d61030471</link>
-<guid>https://killbait.com/posts/post/4d4db91e-350a-4df0-908b-0a2d61030471</guid>
-<pubDate>Tue, 22 Dec 2026 14:25:59 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!zRZq!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3e438898-5121-40fb-abf8-c4c1c9b97188_1200x675.avif" type="image/jpeg" />
 </item>
 </channel>
 </rss>
