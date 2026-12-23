@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Abascal confirma apoyo a Feijóo pero deja abierta la posibilidad de consultas sin pacto</title>
+<description>El líder de Vox, Santiago Abascal, ha confirmado que su partido apoyará la investidura de Alberto Núñez Feijóo como presidente del Gobierno, asegurando que los votos de Vox permitirán que Pedro Sánche...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/657e1def-03f4-4509-8b06-9ebad2dfd184</link>
+<guid>https://killbait.com/posts/post/657e1def-03f4-4509-8b06-9ebad2dfd184</guid>
+<pubDate>Wed, 23 Dec 2026 04:55:00 +0100</pubDate>
+<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/23/1521980229-U23163841040xSw-1200x630@diario_abc.JPG" type="image/jpeg" />
+</item>
+<item>
 <title>Luchadora de AAA &apos;Centella&apos; fallece en accidente automovilístico en Michoacán</title>
 <description>Katia Tlatelpa Becerra, luchadora de AAA conocida como &apos;Centella&apos;, falleció en un choque frontal entre una camioneta y un camión de gas en la carretera Zitácuaro-Tuzantla, Michoacán. El accidente ocur...</description>
 <category>Sucesos</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/e20ac06b-e2cb-4273-87a6-93da4cff1aff</guid>
 <pubDate>Wed, 23 Dec 2026 00:45:00 +0100</pubDate>
 <enclosure url="https://images.euronews.com/articles/stories/10/04/54/81/1200x675_cmsv2_db8091de-30e4-5a4f-b887-ee10f463db00-10045481.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Autoridades advierten sobre riesgos en carreteras y retenes falsos para viajeros navideños</title>
-<description>Miles de personas que regresan a México para celebrar las fiestas de fin de año deben extremar precauciones debido a los riesgos en carreteras, asaltos y retenes falsos. Héctor Ramos Sánchez, presiden...</description>
-<category>Viajes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/08d4e44c-0eff-4415-b7fd-5fe5aabb2989</link>
-<guid>https://killbait.com/posts/post/08d4e44c-0eff-4415-b7fd-5fe5aabb2989</guid>
-<pubDate>Wed, 23 Dec 2026 00:36:15 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/riesgos-en-cartreteras-134034.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
