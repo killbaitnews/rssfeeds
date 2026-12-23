@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Tamaulipas registra crecimiento económico de 4.7% en primer semestre de 2026, tercero a nivel nacional</title>
+<description>La economía de Tamaulipas creció 4.7% durante el primer semestre de 2026, posicionándose como la tercera entidad con mayor expansión económica en México, según el Indicador Trimestral de la Actividad ...</description>
+<category>Economía</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/521ee73e-7ae0-4669-9951-0c6b47bce3d2</link>
+<guid>https://killbait.com/posts/post/521ee73e-7ae0-4669-9951-0c6b47bce3d2</guid>
+<pubDate>Wed, 23 Dec 2026 03:18:12 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/economia-de-tamaulipas-crecio-191857.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Superluna de diciembre 2026: Horario para observar el máximo en México</title>
 <description>La Superluna de diciembre 2026, conocida como &apos;Luna Fría&apos;, alcanzará su punto máximo el miércoles 23 de diciembre a las 19:28 horas (tiempo del centro de México), según informa StarWalk. Este fenómeno...</description>
 <category>Astronomía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/0f19e83d-322f-4b79-b411-ac0090297dc2</guid>
 <pubDate>Wed, 23 Dec 2026 00:10:00 +0100</pubDate>
 <enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/22/1521984204-U34782523032dak-1200x630@diario_abc.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Fundación Franz Weber denuncia &apos;Navidad Taurina&apos; en Sevilla por asociar violencia taurina con infancia</title>
-<description>La Fundación Franz Weber ha denunciado la iniciativa &apos;Navidad Taurina&apos;, organizada por Lances de Futuro con el Ayuntamiento de Sevilla, que incluye una cabalgata con 400 personas, entre ellas niños ve...</description>
-<category>Sociedad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ab985e11-d63e-4030-bec3-476f2921f148</link>
-<guid>https://killbait.com/posts/post/ab985e11-d63e-4030-bec3-476f2921f148</guid>
-<pubDate>Wed, 23 Dec 2026 00:06:18 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/9465c8d7-cf2b-4c8a-b687-ee40af4d809e_facebook-aspect-ratio-1200-675_default_0_x486y303.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
