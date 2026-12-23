@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Luchadora mexicana Centella fallece en accidente automovilístico, confirma AAA</title>
+<description>La empresa de lucha libre AAA confirmó el fallecimiento de Katia Tlatelpa Becerra, conocida como Centella, tras sufrir un accidente automovilístico la noche del lunes 21 de diciembre de 2026 en México...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/3efa7434-f489-482a-9d5a-f6953a852335</link>
+<guid>https://killbait.com/posts/post/3efa7434-f489-482a-9d5a-f6953a852335</guid>
+<pubDate>Wed, 23 Dec 2026 05:22:48 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/luctuoso-2-184630.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Juez federal en Nuevo León se excusa en caso de amparo del gobernador Samuel García</title>
 <description>El juez Segundo de Distrito en Materia Penal en Nuevo León, Luis Gerardo Esparza Rodríguez, se excusó de resolver la suspensión definitiva en el amparo promovido por el gobernador Samuel García Sepúlv...</description>
 <category>Justicia</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/97b5027f-9570-484a-ae27-24018570d475</guid>
 <pubDate>Wed, 23 Dec 2026 00:55:00 +0100</pubDate>
 <enclosure url="https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2026/12/22/6b2ad8018e1b3.r_d.342-218-19900.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Descubrimiento arqueológico en Toulouse: Hueso ibérico de 2.000 años con nombre de persona</title>
-<description>En Toulouse, Francia, se ha encontrado un hueso de ovino de más de 2.000 años con una inscripción en lengua ibérica, la primera de su tipo en el país. El objeto, hallado en el número 5 bis del Chemin ...</description>
-<category>Arqueología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/64c18029-98d9-4513-b8e6-3b7f7776142c</link>
-<guid>https://killbait.com/posts/post/64c18029-98d9-4513-b8e6-3b7f7776142c</guid>
-<pubDate>Wed, 23 Dec 2026 00:54:26 +0100</pubDate>
-<enclosure url="https://images-assets.nasa.gov/image/jsc2021e031150/jsc2021e031150~small.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
