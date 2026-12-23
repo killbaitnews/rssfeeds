@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>América Femenil rompe récord mundial de asistencia en final contra Rayadas</title>
+<description>La Final de Vuelta del Torneo Apertura 2026 entre Club América Femenil y Rayadas de Monterrey rompió el récord de asistencia en la Liga Femenil mexicana, con 74,950 personas en el Estadio Banorte. Est...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/3fff799f-9efb-4bf8-b3b7-6b1b03e9217f</link>
+<guid>https://killbait.com/posts/post/3fff799f-9efb-4bf8-b3b7-6b1b03e9217f</guid>
+<pubDate>Wed, 23 Dec 2026 06:22:44 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/22/america-rayadas-historia-nivel-mundial.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Starship logra recuperar ambas etapas en una misma misión, primer sistema orbital totalmente reutilizable</title>
 <description>SpaceX ha logrado un hito histórico con el 16º vuelo de Starship, convirtiendo el sistema en el primer lanzador orbital totalmente reutilizable. La misión, lanzada el 21 de diciembre de 2026 desde Sta...</description>
 <category>Astronáutica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/eb7caf29-0cb0-4b95-96f2-815e594d1f86</guid>
 <pubDate>Wed, 23 Dec 2026 01:18:17 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/BVUVHMRJ6JCFVMKCG5X7IQKGPM.jpg?smart=true&amp;auth=e004b433bead4ff1526fae1b9a278ee0629986776fe841fde286bec7be524fb6&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>SpaceX logra recuperar todos los componentes de Starship 16 en su primer vuelo exitoso</title>
-<description>El 22 de diciembre de 2026, SpaceX celebró un hito histórico al lograr recuperar todos los componentes de su cohete Starship 16 tras un vuelo exitoso. La misión, denominada Starship 16, permitió recup...</description>
-<category>Astronáutica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/4c22bb79-1477-4f25-bd22-955f61018ffd</link>
-<guid>https://killbait.com/posts/post/4c22bb79-1477-4f25-bd22-955f61018ffd</guid>
-<pubDate>Wed, 23 Dec 2026 01:17:59 +0100</pubDate>
-<enclosure url="https://img.microsiervos.com/images2026/Stahsip43Captura.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
