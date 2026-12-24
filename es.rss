@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Seis fallecidos y 11 heridos tras impacto de rayo en partido de fútbol en Limpopo</title>
+<description>En la aldea de Raphahlelo, provincia de Limpopo, al norte de Sudáfrica, un rayo cayó sobre una cancha de fútbol durante un partido, provocando la muerte de seis personas y dejando heridas a 11 más. El...</description>
+<category>Sucesos</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/d07f723d-cad3-41c3-9d3b-4cc0221faa48</link>
+<guid>https://killbait.com/posts/post/d07f723d-cad3-41c3-9d3b-4cc0221faa48</guid>
+<pubDate>Thu, 24 Dec 2026 17:14:27 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/tragedia-en-sudafricaa-rayo-cae-en-cancha-de-futbol-y-mata-a-6-personas-092839.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Trabajadores pueden demandar por despido injusto durante periodo de prueba por violación de derechos fundamentales</title>
 <description>La noticia explica que, a pesar de la creencia generalizada de que las empresas pueden despedir a trabajadores durante el periodo de prueba sin justificación, esto no es cierto si se violan derechos f...</description>
 <category>Derecho</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ee7d65be-8894-4b15-91c5-8ee178ac1bc3</guid>
 <pubDate>Thu, 24 Dec 2026 16:15:26 +0100</pubDate>
 <enclosure url="https://img.rtve.es/imagenes/spacex-hace-historia-recupera-completo-su-cohete-starship-supone-este-hito-por-era-tan-dificil/01798011531694.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Rusia acusa a Ucrania de 350 violaciones al alto al fuego durante tregua navideña</title>
-<description>El Ministerio de Defensa ruso informó que las fuerzas ucranianas han realizado cerca de 350 violaciones al alto el fuego desde que entró en vigor la tregua por Navidad, según un comunicado publicado e...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/00ceb1f4-5a2e-4c0a-9d55-c0630346efbe</link>
-<guid>https://killbait.com/posts/post/00ceb1f4-5a2e-4c0a-9d55-c0630346efbe</guid>
-<pubDate>Thu, 24 Dec 2026 16:14:35 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg/1280px-Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
