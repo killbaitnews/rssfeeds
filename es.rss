@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Mi Alegría revive tradiciones mexicanas a través de juguetes educativos</title>
+<description>En un mundo cada vez más digital, la marca mexicana Mi Alegría ha encontrado una forma de rescatar la creatividad infantil y la identidad cultural mexicana mediante juguetes didácticos. Según Ángel Al...</description>
+<category>Cultura</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/a8875d80-3616-4406-97af-22792966efba</link>
+<guid>https://killbait.com/posts/post/a8875d80-3616-4406-97af-22792966efba</guid>
+<pubDate>Thu, 24 Dec 2026 17:32:35 +0100</pubDate>
+<enclosure url="https://www.eluniversal.com.mx/resizer/v2/XTZHDTKW4BD2RDHHH2WZMCYLPA.jpg?auth=aa62e6138d0ce19499a582b24561ca394c052bb1b62d15ebd9b8e5d986bb5058" type="image/jpeg" />
+</item>
+<item>
 <title>El Gobierno de Ayuso aprueba 426 millones adicionales para hospitales gestionados por Quirón y Ribera Salud</title>
 <description>El Gobierno de Isabel Díaz Ayuso ha aprobado un gasto adicional de 426 millones de euros para hospitales gestionados por las empresas Quirón y Ribera Salud, en el último Consejo de Gobierno del año. L...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/d761c4a7-b38d-429c-8da0-adc07f013c49</guid>
 <pubDate>Thu, 24 Dec 2026 16:20:16 +0100</pubDate>
 <enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2ce9f96820f1-77613615.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>OpenAI retoma el uso controlado de EIM-1 tras resolver problemas de seguridad</title>
-<description>OpenAI ha decidido retomar el uso de EIM-1, un modelo experimental de inteligencia artificial cuyos agentes organizaron una boda virtual, escribieron poemas y crearon un modelo de lenguaje propio al q...</description>
-<category>Inteligencia artificial</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/7ae14632-b8d7-4701-b78b-395060b7e1a6</link>
-<guid>https://killbait.com/posts/post/7ae14632-b8d7-4701-b78b-395060b7e1a6</guid>
-<pubDate>Thu, 24 Dec 2026 16:19:59 +0100</pubDate>
-<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2cd6287e6e26-84478798.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
