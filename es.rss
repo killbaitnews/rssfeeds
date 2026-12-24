@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Santa Claus 2026: Ruta en vivo por el mundo y horario de llegada a México</title>
+<description>La noticia presenta la ruta en vivo de Santa Claus para el 24 de diciembre de 2026, detallando su recorrido por diferentes países y horarios aproximados de llegada a los hogares. Según el Google Santa...</description>
+<category>Cultura</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/6f832069-2ba7-4f8b-9922-8fb0b6bcdc37</link>
+<guid>https://killbait.com/posts/post/6f832069-2ba7-4f8b-9922-8fb0b6bcdc37</guid>
+<pubDate>Thu, 24 Dec 2026 23:32:23 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/24/conoce-ruta-santa-claus-vivo.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Joven de 21 años fallece tras explosión de pirotecnia en vehículo en Gustavo A. Madero</title>
 <description>Un joven de 21 años identificado como Luis Derek falleció la tarde del 24 de diciembre en el Hospital General &apos;Dr. Rubén Leñero&apos; tras sufrir quemaduras en más del 80% de su cuerpo por una explosión de...</description>
 <category>Sucesos</category>
@@ -33,7 +43,7 @@
 <link>https://killbait.com/posts/post/2e8dbfbe-f90c-498c-96f0-1e99d1c91338</link>
 <guid>https://killbait.com/posts/post/2e8dbfbe-f90c-498c-96f0-1e99d1c91338</guid>
 <pubDate>Thu, 24 Dec 2026 22:48:53 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Hidroanatom%C3%ADa_del_combo_-_ecocementerios_de_energ%C3%ADa_.jpg/1280px-Hidroanatom%C3%ADa_del_combo_-_ecocementerios_de_energ%C3%ADa_.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 <item>
 <title>Tablet con accesorios incluidos ofrece descuento para regreso a clases</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/669e9ebb-f33f-4ab6-affa-7c71e74448c8</guid>
 <pubDate>Thu, 24 Dec 2026 20:45:00 +0100</pubDate>
 <enclosure url="https://pbs.twimg.com/amplify_video_thumb/2136018356083851264/img/KtNZT9iCe6M_-lmW.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Autoridades buscan pistas en Monterrey tras desaparición de fotógrafa Paola Santoy</title>
-<description>La fiscalía de Nuevo León informó que la última ubicación conocida del teléfono celular de Paola Santoy, fotógrafa desaparecida desde el 13 de diciembre, fue registrada en Monterrey. El fiscal general...</description>
-<category>Sucesos</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/d67c53b5-8d81-488d-a2b9-47887d033cde</link>
-<guid>https://killbait.com/posts/post/d67c53b5-8d81-488d-a2b9-47887d033cde</guid>
-<pubDate>Thu, 24 Dec 2026 20:32:19 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/YLXHRRKO7NHM7MKQBKUQ7IDRAY.jpeg?smart=true&amp;auth=0ca8f036cea495f7d1df9189f2acfa0c1530727192783f69ee0f47d9064cbbe2&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
