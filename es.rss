@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Joven de 21 años fallece tras explosión de pirotecnia en vehículo en Gustavo A. Madero</title>
+<description>Un joven de 21 años identificado como Luis Derek falleció la tarde del 24 de diciembre en el Hospital General &apos;Dr. Rubén Leñero&apos; tras sufrir quemaduras en más del 80% de su cuerpo por una explosión de...</description>
+<category>Sucesos</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/1b0c82d0-4a0b-4916-83df-94602bad88c1</link>
+<guid>https://killbait.com/posts/post/1b0c82d0-4a0b-4916-83df-94602bad88c1</guid>
+<pubDate>Thu, 24 Dec 2026 23:14:24 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>Científicos alertan del riesgo de citas falsas generadas por IA en trabajos científicos</title>
 <description>Un estudio publicado en Nature ha identificado 128.000 citas inventadas por inteligencia artificial en trabajos científicos durante un año. El investigador del CSIC, Lluis Montoliu, advierte que este ...</description>
 <category>Ciencia</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/d67c53b5-8d81-488d-a2b9-47887d033cde</guid>
 <pubDate>Thu, 24 Dec 2026 20:32:19 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/YLXHRRKO7NHM7MKQBKUQ7IDRAY.jpeg?smart=true&amp;auth=0ca8f036cea495f7d1df9189f2acfa0c1530727192783f69ee0f47d9064cbbe2&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>OMS reporta aumento en casos de tuberculosis y resistencia a medicamentos en 2021</title>
-<description>Según la Organización Mundial de la Salud (OMS), en 2021 se registraron alrededor de 10.6 millones de casos de tuberculosis, un 4.5% más que en 2020. Además, la carga de tuberculosis farmacorresistent...</description>
-<category>Salud</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/e250e018-00a2-4c70-8c0d-863f66426f3a</link>
-<guid>https://killbait.com/posts/post/e250e018-00a2-4c70-8c0d-863f66426f3a</guid>
-<pubDate>Thu, 24 Dec 2026 20:14:33 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/KCDCZZGRHJGLLHTNO34LKVR3AE.jpg?smart=true&amp;auth=156772c2432a7ab0380383a84e4fa64888040ef45da5e9f5a6e8643274230edc&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
