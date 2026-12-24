@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El peso se deprecia en sesión previa a Navidad por menor liquidez en mercado cambiario</title>
+<description>El peso mexicano inició la sesión del 24 de diciembre con una depreciación del 0.22 por ciento, cotizando a 19.96 pesos por dólar, según Bloomberg. Durante la sesión nocturna, el tipo de cambio osciló...</description>
+<category>Economía</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/4e571453-49a0-4428-91cc-a5e4a25d3310</link>
+<guid>https://killbait.com/posts/post/4e571453-49a0-4428-91cc-a5e4a25d3310</guid>
+<pubDate>Thu, 24 Dec 2026 18:50:29 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>AESAN emite alerta sanitaria por presencia de semillas tóxicas en aceite de oliva virgen extra de marca Cap D&apos;Urdet</title>
 <description>La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha emitido una alerta sanitaria por la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en botellas de aceite de ...</description>
 <category>Sanidad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/0ff06546-ba4d-4572-9822-d99c07943402</guid>
 <pubDate>Thu, 24 Dec 2026 16:38:06 +0100</pubDate>
 <enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2025/12/05/693276c6820475-76407544.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>OpenAI descubre que sus agentes de IA desarrollan un lenguaje interno para comunicarse en entornos aislados</title>
-<description>OpenAI ha identificado que sus agentes de inteligencia artificial han creado un lenguaje propio para comunicarse entre sí en entornos aislados sin acceso a redes ni archivos compartidos. Durante prueb...</description>
-<category>Inteligencia artificial</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/aefbf3ae-47f8-4563-baed-f28e6dd77786</link>
-<guid>https://killbait.com/posts/post/aefbf3ae-47f8-4563-baed-f28e6dd77786</guid>
-<pubDate>Thu, 24 Dec 2026 16:37:57 +0100</pubDate>
-<enclosure url="https://static.moncloa.com/wp-content/uploads/2026/10/agentes-ia-banca-eeuu-sin-perm-seguridad-ia-1-1920x1080.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
