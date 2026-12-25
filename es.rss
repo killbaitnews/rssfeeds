@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Finlandia enfrenta crisis económica mientras mantiene el título de &apos;país más feliz del mundo&apos;</title>
+<description>Finlandia, reconocida como el &apos;país más feliz del mundo&apos; en el World Happiness Report, enfrenta una creciente crisis económica que se refleja en el aumento de las colas del pan en ciudades como Helsin...</description>
+<category>Economía</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/3aa8845a-49ea-4cb9-b9f7-514c4e8409cd</link>
+<guid>https://killbait.com/posts/post/3aa8845a-49ea-4cb9-b9f7-514c4e8409cd</guid>
+<pubDate>Fri, 25 Dec 2026 13:42:43 +0100</pubDate>
+<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/80159596-9475-49d2-93bb-c3dd281f8515_16-9-discover-aspect-ratio_default_0_x1000y444.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Subida del nivel del mar, factor clave en el aumento de inundaciones costeras mediterráneas</title>
+<description>Un estudio reciente analiza cómo la subida del nivel del mar, provocada por el cambio climático, agravará las inundaciones costeras en el Mediterráneo español, incluso sin que las tormentas sean más i...</description>
+<category>Cambio climático</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/6e968b22-0794-4e14-b142-e31c3ff95439</link>
+<guid>https://killbait.com/posts/post/6e968b22-0794-4e14-b142-e31c3ff95439</guid>
+<pubDate>Fri, 25 Dec 2026 13:36:31 +0100</pubDate>
+<enclosure url="https://images.theconversation.com/files/776035/original/file-20261203-62-4bmjpz.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C756%2C5379%2C2689&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop" type="image/jpeg" />
+</item>
+<item>
 <title>Rayados anuncia fichaje del defensa central Mateo Gamarra para Clausura 2027</title>
 <description>Los Rayados de Monterrey confirmaron oficialmente el fichaje del defensa central paraguayo Mateo Gamarra, quien se unirá al equipo para la temporada Clausura 2027. El jugador, proveniente del Olimpia ...</description>
 <category>Deportes</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/1d5d0683-c420-462b-a813-ee882aa00dcd</guid>
 <pubDate>Fri, 25 Dec 2026 11:01:22 +0100</pubDate>
 <enclosure url="https://static.eldiario.es/clip/f286e667-8920-401c-ab4a-eea94b4f7e09_facebook-aspect-ratio-1200-675_default_0_x934y567.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Monreal anuncia revisión de impactos de reforma en seguros médicos en febrero</title>
-<description>El diputado morenista Ricardo Monreal, presidente de la Junta de Coordinación Política de la Cámara de Diputados, anunció que en febrero se revisarán los impactos de la reforma a los seguros de gastos...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/1226d8ff-1370-466e-aea8-3b2f7e2a70c8</link>
-<guid>https://killbait.com/posts/post/1226d8ff-1370-466e-aea8-3b2f7e2a70c8</guid>
-<pubDate>Fri, 25 Dec 2026 10:50:23 +0100</pubDate>
-<enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Monreal%2C_Masbate.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
-</item>
-<item>
-<title>El tejocote: una fruta tradicional con beneficios nutricionales y uso en la medicina popular</title>
-<description>El tejocote, fruta originaria de México y común en recetas como el ponche, los aguinaldos y las piñatas, es conocida por su sabor agridulce y textura firme. Aunque no es muy popular en cenas de Nocheb...</description>
-<category>Gastronomía</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/51cc9b9a-8f1e-4d84-828b-75c8a1c95563</link>
-<guid>https://killbait.com/posts/post/51cc9b9a-8f1e-4d84-828b-75c8a1c95563</guid>
-<pubDate>Fri, 25 Dec 2026 10:32:24 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/XOFLMXRW4ZFLRD75CGT7FQSLH4.jpg?smart=true&amp;auth=736882cdff7ae25eb7566e63bf4559875b8da3f13c9c7294dbd834c0ce26cef4&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
