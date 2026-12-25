@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>CDMX presenta clima nublado y frío en Navidad con lluvias aisladas y heladas en zonas altas</title>
+<description>La Ciudad de México presentará un clima nublado y frío durante la celebración navideña del 25 de diciembre de 2026, según el Servicio Meteorológico Nacional. Se pronostican temperaturas mínimas entre ...</description>
+<category>Clima</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/a5b5ac68-d15c-44f3-907d-cf3837d2df7d</link>
+<guid>https://killbait.com/posts/post/a5b5ac68-d15c-44f3-907d-cf3837d2df7d</guid>
+<pubDate>Fri, 25 Dec 2026 11:32:24 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/cdmx-nublada-y-con-frio-esta-navidad-se-esperan-lluvias-aisladas-y-heladas-194726.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>EEUU se acerca a su primera caída demográfica por políticas migratorias restrictivas</title>
 <description>Estados Unidos registra un saldo migratorio negativo de 28.344 personas entre julio de 2025 y julio de 2026, con una tasa de crecimiento poblacional récord baja, de solo 507.000 habitantes. La Adminis...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ba4fd79a-57db-4683-9b31-ee244bcafe9f</guid>
 <pubDate>Fri, 25 Dec 2026 08:50:12 +0100</pubDate>
 <enclosure url="https://estaticos-cdn.prensaiberica.es/clip/787098e0-ab53-459b-94bf-9eef5a371edc_16-9-discover-aspect-ratio_default_0_x886y433.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Especialistas comparten 7 rituales para recibir el Año Nuevo 2027 con intuición y prosperidad</title>
-<description>La numerología señala que el año 2027, al sumar sus dígitos, forma el número maestro 11, asociado a la intuición y la apertura de conciencia. Según el podcast Numerologuía, especialistas Marycarmen Gu...</description>
-<category>Cultura</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/8f88c996-81a5-4b9d-a2e0-521e2256668a</link>
-<guid>https://killbait.com/posts/post/8f88c996-81a5-4b9d-a2e0-521e2256668a</guid>
-<pubDate>Fri, 25 Dec 2026 08:32:25 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/rituales-ano-nuevo-2027-1200x675-220756.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
