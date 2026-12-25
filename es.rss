@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Arqueólogos descubren asentamiento romano fortificado en la sierra de Granada</title>
+<description>Un equipo de arqueólogos ha descubierto un asentamiento romano fortificado en la sierra de Granada, conocido como Marmolance, ubicado en el municipio de Huéscar. Este yacimiento, que abarca cuatro hec...</description>
+<category>Arqueología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/3a06057f-bb35-427d-a3d0-9ee2f4f000e3</link>
+<guid>https://killbait.com/posts/post/3a06057f-bb35-427d-a3d0-9ee2f4f000e3</guid>
+<pubDate>Fri, 25 Dec 2026 16:38:18 +0100</pubDate>
+<enclosure url="https://imagenes.elpais.com/resizer/v2/BSLRL3SMDBCQFPOCSCQQAODVFU.png?auth=9b36fb24bd53fb86717b788c4eb3ed6a57066f8f9c2a7c0f8602f939c733c896&amp;width=1200" type="image/jpeg" />
+</item>
+<item>
+<title>Rusia y Ucrania se acusan mutuamente de violar tregua navideña tras ataques que dejan dos muertos</title>
+<description>El viernes, funcionarios de Ucrania y Rusia informaron que los ataques rusos y ucranianos causaron víctimas civiles a lo largo de la línea del frente, mientras ambos países se acusaban mutuamente de i...</description>
+<category>Conflicto</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/c16703bb-caf2-4cd3-8c32-cccdb965abd3</link>
+<guid>https://killbait.com/posts/post/c16703bb-caf2-4cd3-8c32-cccdb965abd3</guid>
+<pubDate>Fri, 25 Dec 2026 16:32:19 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>Atlas confirma a Denzell García como segundo refuerzo para Clausura 2027</title>
 <description>El club Atlas anunció oficialmente la contratación del volante mexicano Denzell García, de 23 años, como su segundo refuerzo para el torneo Clausura 2027. El jugador, proveniente de FC Juárez, se suma...</description>
 <category>Deportes</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/30d0588b-68cf-4993-ac8d-5c3ab29a60ea</guid>
 <pubDate>Fri, 25 Dec 2026 13:48:45 +0100</pubDate>
 <enclosure url="https://substackcdn.com/image/fetch/$s_!5p5d!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F981263d4-5065-46e0-b026-0529c59d9669_997x624.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Finlandia enfrenta crisis económica mientras mantiene el título de &apos;país más feliz del mundo&apos;</title>
-<description>Finlandia, reconocida como el &apos;país más feliz del mundo&apos; en el World Happiness Report, enfrenta una creciente crisis económica que se refleja en el aumento de las colas del pan en ciudades como Helsin...</description>
-<category>Economía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/3aa8845a-49ea-4cb9-b9f7-514c4e8409cd</link>
-<guid>https://killbait.com/posts/post/3aa8845a-49ea-4cb9-b9f7-514c4e8409cd</guid>
-<pubDate>Fri, 25 Dec 2026 13:42:43 +0100</pubDate>
-<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/80159596-9475-49d2-93bb-c3dd281f8515_16-9-discover-aspect-ratio_default_0_x1000y444.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Subida del nivel del mar, factor clave en el aumento de inundaciones costeras mediterráneas</title>
-<description>Un estudio reciente analiza cómo la subida del nivel del mar, provocada por el cambio climático, agravará las inundaciones costeras en el Mediterráneo español, incluso sin que las tormentas sean más i...</description>
-<category>Cambio climático</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/6e968b22-0794-4e14-b142-e31c3ff95439</link>
-<guid>https://killbait.com/posts/post/6e968b22-0794-4e14-b142-e31c3ff95439</guid>
-<pubDate>Fri, 25 Dec 2026 13:36:31 +0100</pubDate>
-<enclosure url="https://images.theconversation.com/files/776035/original/file-20261203-62-4bmjpz.jpeg?ixlib=rb-4.1.1&amp;rect=0%2C756%2C5379%2C2689&amp;q=45&amp;auto=format&amp;w=1356&amp;h=668&amp;fit=crop" type="image/jpeg" />
 </item>
 </channel>
 </rss>
