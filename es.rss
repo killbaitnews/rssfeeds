@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El róver Curiosity alcanza 5112 días en Marte y celebra con un selfie tras cinco años</title>
+<description>El róver Curiosity de la NASA ha superado el récord de la misión Opportunity al alcanzar 5112 días marcianos en la superficie de Marte, convirtiéndose en la misión más longeva en el planeta rojo. Este...</description>
+<category>Astronáutica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/fd702fba-893d-403b-b21c-34a6f9b26916</link>
+<guid>https://killbait.com/posts/post/fd702fba-893d-403b-b21c-34a6f9b26916</guid>
+<pubDate>Fri, 25 Dec 2026 04:32:05 +0100</pubDate>
+<enclosure url="https://astroaventura.net/wp-content/uploads/2026/12/curiosity-marte-portada-sol-5112-1200x675.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>HBO Max revive a Peeves, el poltergeist olvidado de &apos;Harry Potter&apos; que las películas eliminaron</title>
 <description>La nueva serie de &apos;Harry Potter&apos; que estrenará su primera temporada el 25 de diciembre en HBO Max promete ser más fiel a las novelas de J.K. Rowling, recuperando personajes omitidos en las películas, ...</description>
 <category>Cine</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/30e0531d-4223-4f5e-871b-e4183f05e7c6</guid>
 <pubDate>Fri, 25 Dec 2026 02:02:05 +0100</pubDate>
 <enclosure url="https://e01-phantom-elmundo.uecdn.es/6fd8fab0e4cefc5a37fc49a3d8591773/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/24/17981115825909.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Consejos para proteger a mascotas de estrés por pirotecnia en festividades</title>
-<description>La sensibilidad auditiva de las mascotas, que supera el umbral humano de 20,000 Hz, las hace vulnerables al estrés causado por la pirotecnia y el ruido durante Navidad y Año Nuevo. Según expertos en m...</description>
-<category>Animales</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/552bf31c-fbab-4496-b231-e2a405fb4a26</link>
-<guid>https://killbait.com/posts/post/552bf31c-fbab-4496-b231-e2a405fb4a26</guid>
-<pubDate>Fri, 25 Dec 2026 01:50:24 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/ZWCSWUONOFENVKKPIVMXHL746I.png?auth=59f7b3539c21c4edbee4ce959e3c1d5a5da074a05a3a540f0d0feb8ebba5a69b" type="image/jpeg" />
 </item>
 </channel>
 </rss>
