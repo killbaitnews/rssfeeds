@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Sam Altman exige regulación gubernamental más estricta para la inteligencia artificial</title>
+<description>Sam Altman, CEO de OpenAI, ha llamado a una supervisión gubernamental más integral de la industria de la inteligencia artificial, advirtiendo que la tecnología ya supera a los humanos en algunas áreas...</description>
+<category>Tecnología</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/0e55631f-5690-4cdc-9962-8e08f9ffd02b</link>
+<guid>https://killbait.com/posts/post/0e55631f-5690-4cdc-9962-8e08f9ffd02b</guid>
+<pubDate>Fri, 25 Dec 2026 04:50:22 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>Los Mossos investigan el apuñalamiento de un menor en Vallirana, vinculado al hermano del rapero Morad</title>
 <description>Los Mossos d&apos;Esquadra buscan al hermano del rapero Morad por su presunta implicación en una pelea registrada el 23 de diciembre en Vallirana (Barcelona), donde un menor resultó herido por arma blanca....</description>
 <category>Criminalidad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/c0bcbd7c-ec17-4409-9636-3b92132d9d99</guid>
 <pubDate>Fri, 25 Dec 2026 02:19:22 +0100</pubDate>
 <enclosure url="http://images-assets.nasa.gov/image/201303010005HQ/201303010005HQ~large.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Montse Saldívar podría dejar el América Femenil tras rumores de interés europeo</title>
-<description>El América Femenil podría experimentar cambios en su plantilla tras conquistar el bicampeonato de la Liga MX Femenil. Surgieron rumores sobre la posible salida de Montserrat Saldívar, quien ha mostrad...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/ff1c26ec-6443-4803-97cb-7cd687ce35b6</link>
-<guid>https://killbait.com/posts/post/ff1c26ec-6443-4803-97cb-7cd687ce35b6</guid>
-<pubDate>Fri, 25 Dec 2026 02:14:36 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/URJN3CDULVHFVLMQ7NG3KC5K7Y.jpg?smart=true&amp;auth=6e584146b0008932acb6dc85f2060f541f19427904297fbefa5a63ebf2e393e6&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
