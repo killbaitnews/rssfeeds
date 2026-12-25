@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Autoridades finlandesas informan sobre derribo de misil ruso en zona fronteriza</title>
+<description>Las autoridades finlandesas han iniciado una rueda de prensa para explicar los hechos relacionados con un presunto ataque aéreo en la zona fronteriza. Durante la reunión, estuvieron presentes el jefe ...</description>
+<category>Conflicto</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/0c5eb8f5-c928-4111-bcb6-3d6ab9de6160</link>
+<guid>https://killbait.com/posts/post/0c5eb8f5-c928-4111-bcb6-3d6ab9de6160</guid>
+<pubDate>Fri, 25 Dec 2026 15:56:10 +0100</pubDate>
+<enclosure url="https://img.img-cdn.yle.fi/crop_extract,w_5706,h_3209,x_0,y_471/crop_fill,w_1200,h_628/f_auto/39-17579646b2e439730d12/1798194293" type="image/jpeg" />
+</item>
+<item>
+<title>Sismo de magnitud 4.0 registra el Servicio Sismológico Nacional en Guerrero</title>
+<description>El Servicio Sismológico Nacional (SSN) de la UNAM reportó un sismo de magnitud 4.0 en la zona noroeste de Petatlán, Guerrero, el viernes 25 de diciembre de 2026 a las 05:42:47 horas. El movimiento tel...</description>
+<category>Actualidad</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/7f3d697f-8228-40fd-bfef-ef234e0a558a</link>
+<guid>https://killbait.com/posts/post/7f3d697f-8228-40fd-bfef-ef234e0a558a</guid>
+<pubDate>Fri, 25 Dec 2026 15:50:18 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2025/05/01/temblor-hoy-foto-especial.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Papa León XIV aboga por humanidad en mensaje navideño, destacando crisis en Ucrania, Gaza y Sudán</title>
 <description>El papa León XIV, primer papa estadounidense en la historia, presentó su mensaje tradicional del día de Navidad en la Plaza de San Pedro del Vaticano, lamentando el sufrimiento de niños en Ucrania, Ga...</description>
 <category>Religión</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/8b344ab1-19a6-48ed-9db0-b8b4f7f16fa7</guid>
 <pubDate>Fri, 25 Dec 2026 13:07:30 +0100</pubDate>
 <enclosure url="http://images-assets.nasa.gov/image/PIA03319/PIA03319~large.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Descubierto backdoor en Debian anacron que permite ejecutar código oculto con privilegios root</title>
-<description>Un backdoor en el paquete Debian anacron, presente desde diciembre de 2025 en las versiones 2.3-46 a 2.3-53, permite ejecutar una carga oculta con privilegios de root. El experto Charlie Schaezlein re...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/366e657d-839c-401f-9790-acaa7678c69a</link>
-<guid>https://killbait.com/posts/post/366e657d-839c-401f-9790-acaa7678c69a</guid>
-<pubDate>Fri, 25 Dec 2026 12:56:02 +0100</pubDate>
-<enclosure url="https://freenode.net/media/og-default.png" type="image/jpeg" />
-</item>
-<item>
-<title>Navidad 2026: Lluvias intensas y frío extremo afectarán gran parte de México</title>
-<description>Este viernes 25 de diciembre de 2026, el frente frío 14 provocará lluvias muy fuertes en Chiapas y Quintana Roo, fuertes en Oaxaca, Veracruz y Tabasco, y chubascos en Campeche. El ambiente frío a géli...</description>
-<category>Clima</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/0d89b95c-2720-4a5b-a8ad-62551bfd9ac9</link>
-<guid>https://killbait.com/posts/post/0d89b95c-2720-4a5b-a8ad-62551bfd9ac9</guid>
-<pubDate>Fri, 25 Dec 2026 12:50:26 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/navidad-con-lluvias-y-ambiente-frio-este-viernes-en-la-mayor-parte-del-pais-193844.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
