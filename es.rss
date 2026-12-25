@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El ponche navideño mexicano: un viaje histórico de ingredientes globales</title>
+<description>El ponche navideño mexicano, una bebida emblemática de las fiestas decembrinas, es el resultado de siglos de intercambios globales. Sus ingredientes, como el tejocote mesoamericano, el tamarindo afric...</description>
+<category>Gastronomía</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/6b68199e-fc63-4f8a-9611-5c49f60696f5</link>
+<guid>https://killbait.com/posts/post/6b68199e-fc63-4f8a-9611-5c49f60696f5</guid>
+<pubDate>Fri, 25 Dec 2026 09:32:19 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/NMSA5T3CYRFCLGENV2IDNF7RZ4.jpg?smart=true&amp;auth=c1c4d9e65f3c3fdf48566938606cb9a3b601881bafe06b0a5bf349584e611e07&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>Neurocientífico advierte: Dar juguetes predefinidos limita la creatividad infantil</title>
 <description>David Bueno, neurocientífico y profesor de la Universitat de Barcelona, destaca en una entrevista en el pódcast Vidas Ajenas la importancia de permitir que los niños exploren su creatividad a través d...</description>
 <category>Educación</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/9f898b87-be07-457f-8aa8-27017b6a3109</guid>
 <pubDate>Fri, 25 Dec 2026 06:14:21 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/24/yasiel-puig-vuelve-mexico-jugar.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Trump promulga ley que permite a productores estadounidenses usar nombres de quesos europeos en exportación</title>
-<description>La nueva &apos;Farm Bill&apos; promulgada por Donald Trump incluye una cláusula que permite a los productores estadounidenses comercializar sus quesos y otros productos alimenticios bajo nombres protegidos por ...</description>
-<category>Economía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/3e50b10a-3d7f-4e43-b534-e0f29002066b</link>
-<guid>https://killbait.com/posts/post/3e50b10a-3d7f-4e43-b534-e0f29002066b</guid>
-<pubDate>Fri, 25 Dec 2026 06:02:01 +0100</pubDate>
-<enclosure url="https://img.20mn.fr/SdfemlUVTiKt1e3r21fkhyk/1444x920_le-president-donald-trump-signe-un-projet-de-loi-agricole-bipartite-quinquennal-dans-son-domaine-de-mar-a-lago-a-palm-beach-en-floride-le-mercredi-23-decembre-2026-ap-photo-jacquelyn-martin-fljm239-26357801512061-2612232317" type="image/jpeg" />
 </item>
 </channel>
 </rss>
