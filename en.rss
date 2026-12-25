@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Finnish Air Force Intercepts Suspected Unmanned Aircraft Near Pihtipudas</title>
+<description>On December 23, 2026, the Finnish Air Force intercepted a suspected unmanned aerial vehicle (UAV) in the Havukkamaki area, approximately 20 kilometers northeast of Pihtipudas in Central Finland. F/A-1...</description>
+<category>Conflict</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/f3bbf0ef-e47f-4981-befe-f12a14a51c23</link>
+<guid>https://killbait.com/posts/post/f3bbf0ef-e47f-4981-befe-f12a14a51c23</guid>
+<pubDate>Fri, 25 Dec 2026 20:32:34 +0100</pubDate>
+<enclosure url="https://www.rawstory.com/media-library/image.jpg?id=69011156&amp;width=1200&amp;height=600&amp;coordinates=0%2C167%2C0%2C168" type="image/jpeg" />
+</item>
+<item>
 <title>Meghan Markle Shares Christmas Decorations with As Ever Brand Amid Royal Family&apos;s Sandringham Walkabout</title>
 <description>Meghan Markle, Duchess of Sussex, has shared a festive Instagram post featuring her decorating a Christmas tree surrounded by products from her lifestyle brand As Ever. The post, published on 25 Decem...</description>
 <category>Royals</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/300ebcfe-1c5b-4e3a-91c8-affaa1fe8efe</guid>
 <pubDate>Fri, 25 Dec 2026 19:10:46 +0100</pubDate>
 <enclosure url="https://www.rte.ie/images/0025925f-1600.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Experience Kenya&apos;s Maasai Culture and Wilderness Through Intimate Bushwalks</title>
-<description>The article explores an alternative to traditional safari tourism in Kenya, focusing on Loita Hills Basecamp in the Maasai Mara ecosystem. Located within the Loita Community Wildlife Conservancy, the ...</description>
-<category>Travel</category>
-<killbait:country>AU</killbait:country>
-<link>https://killbait.com/posts/post/7f9a27bc-b4d9-4782-9415-1f212526f586</link>
-<guid>https://killbait.com/posts/post/7f9a27bc-b4d9-4782-9415-1f212526f586</guid>
-<pubDate>Fri, 25 Dec 2026 19:10:25 +0100</pubDate>
-<enclosure url="https://static.ffx.io/images/$zoom_0.26264880952380953%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_99/t_crop_custom/q_86%2Cf_auto/t_metro_traveller_no_label_no_age_social_wm/122e155733a0bfb0fd4875e1c8c3df140aeb61ee" type="image/jpeg" />
 </item>
 </channel>
 </rss>
