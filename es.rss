@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Kioxia presenta SSD autorreparables para entornos espaciales con temperaturas extremas</title>
+<description>Kioxia ha anunciado el desarrollo de una tecnología para SSD que se reparan a sí mismos en el espacio, aprovechando las temperaturas extremas que oscilan entre -150 °C y 150 °C. La compañía, financiad...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/25a86bf9-cf26-472e-97a6-8c3a695616b3</link>
+<guid>https://killbait.com/posts/post/25a86bf9-cf26-472e-97a6-8c3a695616b3</guid>
+<pubDate>Fri, 25 Dec 2026 17:42:32 +0100</pubDate>
+<enclosure url="https://elchapuzasinformatico.com/wp-content/uploads/2026/12/SSD-Kioxia-autoreparacion-de-memoria-NAND-Flash-con-calor-del-sol.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Atlas se consolida como equipo financieromente fuerte tras adquisición por Grupo Prodi</title>
 <description>El Atlas, equipo de la Liga MX, ha sido catalogado como el &apos;nuevo rico&apos; del fútbol mexicano tras la adquisición del club por parte de Grupo Prodi, propiedad del empresario mexiquense José Miguel Bejos...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/50480429-f6ee-4335-be28-4bfef7a6181d</guid>
 <pubDate>Fri, 25 Dec 2026 14:55:22 +0100</pubDate>
 <enclosure url="https://static.grupojoly.com/clip/14508562-d6b9-4a30-be76-5a8d7c6f0588_facebook-aspect-ratio_default_0.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Reino Unido recicla primer submarino nuclear con 90% de aprovechamiento de materiales</title>
-<description>El Reino Unido completó el desmantelamiento del HMS Swiftsure, primer submarino nuclear británico en pasar por reciclaje, en el astillero de Rosyth, Escocia. Según el Ministerio de Defensa, el proceso...</description>
-<category>Defensa</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/10129439-9782-4b41-b163-5b52e610f364</link>
-<guid>https://killbait.com/posts/post/10129439-9782-4b41-b163-5b52e610f364</guid>
-<pubDate>Fri, 25 Dec 2026 14:50:32 +0100</pubDate>
-<enclosure url="https://live.staticflickr.com/4120/4810291090_42ee9d5115.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
