@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Fire at Teban Gardens HDB Flat Leads to Hospitalizations and Mass Evacuation</title>
+<description>A fire broke out in a sixth-floor bedroom of a Housing Board (HDB) flat at Block 44 Teban Gardens Road in Singapore early on Christmas Day, December 25, 2026. The Singapore Civil Defence Force (SCDF) ...</description>
+<category>Incidents</category>
+<killbait:country>SG</killbait:country>
+<link>https://killbait.com/posts/post/2670d4f3-fe00-493c-800f-ca38dc4d7b06</link>
+<guid>https://killbait.com/posts/post/2670d4f3-fe00-493c-800f-ca38dc4d7b06</guid>
+<pubDate>Fri, 25 Dec 2026 02:29:42 +0100</pubDate>
+<enclosure url="https://cassette.sphdigital.com.sg/image/straitstimes/20897e543c8dcf4bd72331fa9d65a3c3074b46b2537b56d520b08f3d5cdc1315?t=og" type="image/jpeg" />
+</item>
+<item>
+<title>OpenAI to Resume Internal AI Model Use After Employee-Driven Incident</title>
+<description>OpenAI announced it will resume internal use of an experimental AI model following an incident where employee instructions led the AI agents to plan a virtual wedding. The employee bypassed security m...</description>
+<category>Artificial intelligence</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/f299da3f-d7a1-4655-8192-3be5495e5b4c</link>
+<guid>https://killbait.com/posts/post/f299da3f-d7a1-4655-8192-3be5495e5b4c</guid>
+<pubDate>Fri, 25 Dec 2026 02:20:51 +0100</pubDate>
+<enclosure url="https://image.cnbcfm.com/api/v1/image/108236130-17647881752025-11-10t115351z_950930649_rc2lu7aydd2o_rtrmadp_0_openai-healthcare.jpeg?v=1764788189&amp;w=1920&amp;h=1080" type="image/jpeg" />
+</item>
+<item>
 <title>Christmas Day Swimmers Advised to Avoid Dangerous Conditions Amid Forecasted Waves and Tides</title>
 <description>The Royal National Lifeboat Institution (RNLI) has issued warnings to festive swimmers across the UK as Christmas Day weather forecasts predict large waves and high tides, posing significant risks. Or...</description>
 <category>Extreme weather</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/e7ccd550-c1d7-4644-9c46-3c9a1cd725e5</guid>
 <pubDate>Fri, 25 Dec 2026 01:11:12 +0100</pubDate>
 <enclosure url="https://cdn.techinasia.com/wp-content/uploads/2023/11/1700462212_fi-hot-or-not-what-sea-investors-are-betting-on-and-what-theyre-ignoring.png" type="image/jpeg" />
-</item>
-<item>
-<title>England Assistant Anthony Barry Declines Ipswich Managerial Position</title>
-<description>Anthony Barry, England&apos;s assistant coach and former Republic of Ireland coach, has decided not to take up the vacant managerial role at Ipswich Town, ending talks with the club. Ipswich dismissed Gary...</description>
-<category>Soccer</category>
-<killbait:country>IE</killbait:country>
-<link>https://killbait.com/posts/post/542a9cd3-aeeb-46e7-bb2e-84010982f97c</link>
-<guid>https://killbait.com/posts/post/542a9cd3-aeeb-46e7-bb2e-84010982f97c</guid>
-<pubDate>Fri, 25 Dec 2026 01:10:54 +0100</pubDate>
-<enclosure url="https://c1.thejournal.ie/media/2026/12/file-photo-dated-23-09-2026-of-anthony-barry-thomas-tuchel-is-not-surprised-to-see-highest-level-coach-anthony-barry-linked-to-the-managers-job-at-crystal-palace-but-feels-the-england-assistant-is-13136c85-85c8-477b-bb25-2657ff84ab02-390x285.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Test Your Global Travel Knowledge with 50 City-Based Christmas Quiz Questions</title>
-<description>This Christmas travel quiz challenges readers to identify cities based on cultural references, historical events, and pop culture. The quiz spans 50 questions covering film locations, sporting milesto...</description>
-<category>Travel</category>
-<killbait:country>AU</killbait:country>
-<link>https://killbait.com/posts/post/8c5b3783-ca5a-40ee-be65-53b1e4d37070</link>
-<guid>https://killbait.com/posts/post/8c5b3783-ca5a-40ee-be65-53b1e4d37070</guid>
-<pubDate>Fri, 25 Dec 2026 01:10:21 +0100</pubDate>
-<enclosure url="https://i.guim.co.uk/img/media/af108b1caae48960a47f044b54b1c7336b1790c9/0_0_2347_1878/master/2347.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=294853ef66957eb40bde8409d97bae77" type="image/jpeg" />
 </item>
 </channel>
 </rss>
