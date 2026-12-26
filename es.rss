@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>España cae al puesto 29 en clasificación mundial de libertad de prensa por deterioro laboral, judicial y de seguridad</title>
+<description>España ha retrocedido seis posiciones en la clasificación mundial de libertad de prensa de 2026, situándose en el puesto 29, según Reporteros Sin Fronteras (RSF). La organización señala que el deterio...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/b666959d-0f22-413b-8001-f8f5861d8b67</link>
+<guid>https://killbait.com/posts/post/b666959d-0f22-413b-8001-f8f5861d8b67</guid>
+<pubDate>Sat, 26 Dec 2026 13:20:11 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>NFL 2026: Tres partidos clave en Navidad para definir clasificación a postemporada</title>
 <description>La NFL programará tres partidos importantes el viernes 25 de diciembre de 2026, coincidiendo con la celebración navideña. Los Bears vs. Packers, Broncos vs. Bills y Seahawks vs. Rams serán los encuent...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/6e6ca014-1e3d-4745-aa2e-c4873764c785</guid>
 <pubDate>Sat, 26 Dec 2026 10:50:09 +0100</pubDate>
 <enclosure url="https://imagenes.elpais.com/resizer/v2/DQE3TPID2RNJJP3ODIUNZ5MP4A.jpg?auth=e65a0f984e71b6d3adf46b92d13abefc510190a1022323b34fe6d0338a2980ba&amp;width=1200" type="image/jpeg" />
-</item>
-<item>
-<title>México registra primer prisionero de guerra en Ucrania tras ser reclutado por fuerzas rusas</title>
-<description>Osvaldo Ponce Casillas, guardia de seguridad de Tijuana, Baja California, se convirtió en el primer mexicano hecho prisionero en Ucrania tras ser reclutado por fuerzas rusas. Según el proyecto ucrania...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/31f981da-fa5a-4490-9aad-b8762f53a0df</link>
-<guid>https://killbait.com/posts/post/31f981da-fa5a-4490-9aad-b8762f53a0df</guid>
-<pubDate>Sat, 26 Dec 2026 10:32:19 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Conflicto_antarcticus.jpg/1280px-Conflicto_antarcticus.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
