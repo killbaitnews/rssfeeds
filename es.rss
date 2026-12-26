@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>AEMET publica predicción climática para finales de diciembre 2026 y principios de enero 2027</title>
+<description>La Agencia Estatal de Meteorología (AEMET) ha publicado su predicción climática para las semanas del 28 de diciembre de 2026 al 17 de enero de 2027. Para la primera semana (28 de diciembre al 3 de ene...</description>
+<category>Clima</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/adccfbc2-cd30-466c-b229-94022fc196b6</link>
+<guid>https://killbait.com/posts/post/adccfbc2-cd30-466c-b229-94022fc196b6</guid>
+<pubDate>Sat, 26 Dec 2026 11:32:10 +0100</pubDate>
+<enclosure url="https://aemetblog.es/wp-content/uploads/2026/12/Prediccion-Blog-53.png" type="image/jpeg" />
+</item>
+<item>
 <title>Clima en CDMX: sábado con temperaturas entre 6 y 23 grados y cielo parcialmente nublado</title>
 <description>El Servicio Meteorológico Nacional pronostica para el sábado 26 de diciembre de 2026 en la Ciudad de México cielo parcialmente nublado con ambiente fresco a templado, sin probabilidad de lluvias. Las ...</description>
 <category>Clima</category>
@@ -43,7 +53,7 @@
 <link>https://killbait.com/posts/post/31f981da-fa5a-4490-9aad-b8762f53a0df</link>
 <guid>https://killbait.com/posts/post/31f981da-fa5a-4490-9aad-b8762f53a0df</guid>
 <pubDate>Sat, 26 Dec 2026 10:32:19 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Conflicto_antarcticus.jpg/1280px-Conflicto_antarcticus.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 <item>
 <title>Buque estadounidense avistado cerca de Cuba durante festividades navideñas</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/c32af94e-70db-40e7-8d10-19f4c776ddf6</guid>
 <pubDate>Sat, 26 Dec 2026 08:32:17 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/25/obed-balderas-regreso-camino-ligas.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Detenido un joven de 23 años por asesinato en Igualada tras pelea en plena calle el día de Navidad</title>
-<description>El día de Navidad en Igualada, capital de l&apos;Anoia, se registró un crimen trágico cuando un joven de 21 años, de origen magrebí, falleció tras ser apuñalado en plena calle durante una pelea entre jóven...</description>
-<category>Sucesos</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/afcc1f78-7d67-4bfc-9821-7c59fd526b3f</link>
-<guid>https://killbait.com/posts/post/afcc1f78-7d67-4bfc-9821-7c59fd526b3f</guid>
-<pubDate>Sat, 26 Dec 2026 08:26:02 +0100</pubDate>
-<enclosure url="https://elcaso.elnacional.cat/uploads/s1/61/20/39/99/cal-font-igualada_33_1258x630.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
