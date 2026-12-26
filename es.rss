@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Aviones militares estadounidenses se desplazan a Florida durante crecientes tensiones con Cuba</title>
+<description>Varios aviones de reabastecimiento de combustible de la Fuerza Aérea de Estados Unidos, como los modelos KC-135 y KC-46, se trasladaron a Florida entre el 25 y 26 de diciembre de 2026, según datos de ...</description>
+<category>Defensa</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/b6df6650-be1a-41b9-86f5-7923978d91b9</link>
+<guid>https://killbait.com/posts/post/b6df6650-be1a-41b9-86f5-7923978d91b9</guid>
+<pubDate>Sat, 26 Dec 2026 17:50:18 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/estados-unidos-aviones-fuerza-aerea-095523.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Nace Fundación Contexto y Acción para defender los derechos humanos y fortalecer la democracia</title>
 <description>La Fundación Contexto y Acción, una entidad sin ánimo de lucro con fines sociales, se ha constituido para defender los derechos humanos y fortalecer la democracia mediante la información veraz. Su fun...</description>
 <category>Opinión</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/fa4416f0-1bc2-4ecf-b206-0bea7df624e8</guid>
 <pubDate>Sat, 26 Dec 2026 15:50:14 +0100</pubDate>
 <enclosure url="https://e01-phantom-elmundo.uecdn.es/8dca37435265d400e816158cc5d0a648/crop/0x337/976x987/f/webp/assets/multimedia/imagenes/2026/12/26/17982780284200.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Los cristianos no robaron la Navidad: estudio refuta la teoría de sincretismo con Saturnales y Mitra</title>
-<description>El artículo analiza y refuta la teoría popular de que los cristianos se apropiaron de la fecha del 25 de diciembre para celebrar la Navidad, tomando elementos de festividades paganas como las Saturnal...</description>
-<category>Historia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f915adfc-1b3f-400e-8dda-dd7405bc02e2</link>
-<guid>https://killbait.com/posts/post/f915adfc-1b3f-400e-8dda-dd7405bc02e2</guid>
-<pubDate>Sat, 26 Dec 2026 15:44:03 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!xEaG!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85b69e5a-6552-4c9b-8450-0330b3a71598_2000x1125.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
