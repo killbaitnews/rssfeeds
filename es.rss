@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>México registra primer prisionero de guerra en Ucrania tras ser reclutado por fuerzas rusas</title>
+<description>Osvaldo Ponce Casillas, guardia de seguridad de Tijuana, Baja California, se convirtió en el primer mexicano hecho prisionero en Ucrania tras ser reclutado por fuerzas rusas. Según el proyecto ucrania...</description>
+<category>Conflicto</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/31f981da-fa5a-4490-9aad-b8762f53a0df</link>
+<guid>https://killbait.com/posts/post/31f981da-fa5a-4490-9aad-b8762f53a0df</guid>
+<pubDate>Sat, 26 Dec 2026 10:32:19 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>Buque estadounidense avistado cerca de Cuba durante festividades navideñas</title>
 <description>El buque de guerra estadounidense USS Hershel «Woody» Williams fue avistado frente a la costa de Cuba el 24 de diciembre de 2026 por pasajeros de un crucero, a 12 kilómetros de Playa Covarrubias. Las ...</description>
 <category>Conflicto</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/f0ffe5c0-4c77-4fe9-87e4-ef221cdb18c0</guid>
 <pubDate>Sat, 26 Dec 2026 07:50:17 +0100</pubDate>
 <enclosure url="https://s2.ppllstatics.com/lasprovincias/www/multimedia/economia/2026/12/25/123864284-kjlB-U401055125669O5F-1200x840@Las%20Provincias.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Vecina detenida por robar tarjeta bancaria y gastar 2.337 euros en compras fraudulentas</title>
-<description>La Guardia Civil ha detenido a una mujer de 53 años, vecina de Museros (Valencia), como presunta autora de hurto y 14 estafas tras sustraer la tarjeta bancaria de su vecina y realizar transacciones po...</description>
-<category>Criminalidad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/0a981e3f-393e-435a-8ee4-e37d0aae68b5</link>
-<guid>https://killbait.com/posts/post/0a981e3f-393e-435a-8ee4-e37d0aae68b5</guid>
-<pubDate>Sat, 26 Dec 2026 07:44:19 +0100</pubDate>
-<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/c01de1fa-fce6-44fd-8c3c-99c71882ca26_16-9-discover-aspect-ratio_default_0_x845y340.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
