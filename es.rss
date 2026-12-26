@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Congreso de la Unión retoma temas pendientes: renovación del INE y regreso del ascenso en Liga MX</title>
+<description>El Congreso de la Unión concluyó el año 2026 con cuatro asuntos relevantes sin resolver, que deberán abordarse en 2027. Entre ellos destacan la renovación de la presidencia del Instituto Nacional Elec...</description>
+<category>Politica</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/b8fc56bc-5462-4440-91ed-746407b3be34</link>
+<guid>https://killbait.com/posts/post/b8fc56bc-5462-4440-91ed-746407b3be34</guid>
+<pubDate>Sat, 26 Dec 2026 23:22:13 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/R3B36FPDCBGWXAYXKUUQHBIMDM.jpg?smart=true&amp;auth=e586fac024b49cc435fe25ea2452d7aee70442a919b59001e39ad9118e8f8b08&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>NASA reprograma segunda caminata espacial para reparar sistema de refrigeración en EEI</title>
 <description>La NASA reprogramó la segunda caminata espacial de los astronautas Joshua Kutryk y Anil Menon para continuar con la reparación de una bomba de refrigeración averiada en la Estación Espacial Internacio...</description>
 <category>Astronomía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/445f0aa8-4998-4436-8584-8eab1b2f621f</guid>
 <pubDate>Sat, 26 Dec 2026 20:38:13 +0100</pubDate>
 <enclosure url="https://www.infobae.com/resizer/v2/S6ORD7546ZHVPGXO4I6MAWOPMM.jpg?auth=5e403399d6024337015ed281bc6a5ed4da44dfacef7103648d3fbdb41323f9e9&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/jpeg" />
-</item>
-<item>
-<title>Buque estadounidense se posiciona cerca de Cuba en medio de tensiones militares</title>
-<description>Un buque de guerra estadounidense, el USS Hershel &apos;Woody&apos; Williams, fue observado a 12 kilómetros de la costa oriental de Cuba, específicamente frente a la playa de Covarrubias en la provincia de Las ...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/09c1cc26-5c59-440f-a04b-206aec6f6dc8</link>
-<guid>https://killbait.com/posts/post/09c1cc26-5c59-440f-a04b-206aec6f6dc8</guid>
-<pubDate>Sat, 26 Dec 2026 20:32:22 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/HFSSFZWJBFEATNYDF5TMEWLCWU.jpg?smart=true&amp;auth=2d87120b6f1942364c3acb5d71c5e7103cd1f9038d7bc67a1aa33615d79cc1cc&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
