@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Hull City enfrenta a Liverpool en partido de la Premier League por Boxing Day</title>
+<description>El partido entre Hull City y Liverpool, programado para el sábado 26 de diciembre de 2026, se disputará en el MKM Stadium como parte de la Jornada 17 de la Premier League. Hull City, con 7 bajas confi...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/2aeb0f70-5003-4be6-a4f7-06e11b97c40f</link>
+<guid>https://killbait.com/posts/post/2aeb0f70-5003-4be6-a4f7-06e11b97c40f</guid>
+<pubDate>Sat, 26 Dec 2026 17:14:21 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/26/liverpool-busca-hilar-victorias-de.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Villarejo afirma que frenó una investigación para ayudar a un empresario vinculado al campo de golf de Alcalá</title>
 <description>&lt;article&gt;&lt;h2&gt;Villarejo asegura ante Esperanza Aguirre que intervino para ayudar a un empresario vinculado al negocio del golf&lt;/h2&gt; &lt;p&gt;Las conversaciones entre el excomisario José Manuel Villarejo y la...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/d92f97f5-d2e5-4cbf-ad9b-f45ce38a623d</guid>
 <pubDate>Sat, 26 Dec 2026 15:05:25 +0100</pubDate>
 <enclosure url="https://killbait.com/assets/sn_icons/tiktok-killbait-default.png" type="image/jpeg" />
-</item>
-<item>
-<title>Aficionado alemán desarrolla comedero inteligente para identificar 155 especies de aves mediante software libre y reconocimiento acústico</title>
-<description>Un aficionado alemán, Georg Wilhelm, ha creado un comedero inteligente para pájaros utilizando software libre, impresión 3D y Raspberry Pi. El sistema identifica aves mediante imágenes y sonidos, reco...</description>
-<category>Tecnología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/88de2803-7067-448d-be6f-f75d9a48c7d1</link>
-<guid>https://killbait.com/posts/post/88de2803-7067-448d-be6f-f75d9a48c7d1</guid>
-<pubDate>Sat, 26 Dec 2026 15:02:13 +0100</pubDate>
-<enclosure url="https://ecoinventos.com/wp-content/uploads/2026/12/comedero-inteligente-pajaros-raspberry-pi-inteligencia-artificial-3.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
