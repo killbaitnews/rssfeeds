@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Clima en CDMX: sábado con temperaturas entre 6 y 23 grados y cielo parcialmente nublado</title>
+<description>El Servicio Meteorológico Nacional pronostica para el sábado 26 de diciembre de 2026 en la Ciudad de México cielo parcialmente nublado con ambiente fresco a templado, sin probabilidad de lluvias. Las ...</description>
+<category>Clima</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/d1ab7ea9-5877-4700-8fc2-a2ce551c68fa</link>
+<guid>https://killbait.com/posts/post/d1ab7ea9-5877-4700-8fc2-a2ce551c68fa</guid>
+<pubDate>Sat, 26 Dec 2026 11:14:16 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/imagen-023247.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Finlandia confirma presunta violación de espacio aéreo por misil ruso con explosivos</title>
 <description>Finlandia anunció que un misil de crucero ruso Kh-101, cargado con explosivos, violó su espacio aéreo el miércoles 23 de diciembre, siendo derribado por aviones caza F/A-18 Hornet tras 35 minutos de p...</description>
 <category>Conflicto</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/afcc1f78-7d67-4bfc-9821-7c59fd526b3f</guid>
 <pubDate>Sat, 26 Dec 2026 08:26:02 +0100</pubDate>
 <enclosure url="https://elcaso.elnacional.cat/uploads/s1/61/20/39/99/cal-font-igualada_33_1258x630.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Buque estadounidense avistado cerca de costa cubana durante tensiones diplomáticas</title>
-<description>Un buque de guerra estadounidense, el Hershel &apos;Woody&apos; Williams, fue avistado a 12 kilómetros de Playa Covarrubias, a 10 horas en auto de La Habana, durante las vacaciones de Navidad. El avistamiento, ...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/808dc114-55fd-4a17-b56d-13475bd84e72</link>
-<guid>https://killbait.com/posts/post/808dc114-55fd-4a17-b56d-13475bd84e72</guid>
-<pubDate>Sat, 26 Dec 2026 08:14:21 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/A_95_year_old_woman_with_her_pet_rooster%2C_Havana%2C_Cuba.jpg/1280px-A_95_year_old_woman_with_her_pet_rooster%2C_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
