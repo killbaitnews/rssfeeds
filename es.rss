@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Alud en Esmeraldas deja 17 muertos tras intensas lluvias por El Niño</title>
+<description>En la provincia de Esmeraldas, ubicada a 132 kilómetros al norte de Quito, un alud provocado por intensas lluvias asociadas al fenómeno de El Niño sepultó viviendas y dejó un saldo de 17 fallecidos. L...</description>
+<category>Sucesos</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/f11f9569-4b20-4aa6-8024-58c26e785727</link>
+<guid>https://killbait.com/posts/post/f11f9569-4b20-4aa6-8024-58c26e785727</guid>
+<pubDate>Sat, 26 Dec 2026 07:14:16 +0100</pubDate>
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Escudo_Loja_%28Ecuador%29.jpg/1280px-Escudo_Loja_%28Ecuador%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
+</item>
+<item>
 <title>La IA impacta en el mercado laboral español: 33% de empresas la utilizan y el 64% de trabajadores no ha recibido formación</title>
 <description>Según un informe de UGT, la Inteligencia Artificial ya toma decisiones clave sobre la relación laboral para cerca de la mitad de las personas ocupadas en España. El sindicato denuncia que el 64% de lo...</description>
 <category>Inteligencia artificial</category>
@@ -73,7 +83,7 @@
 <link>https://killbait.com/posts/post/c674a8f1-bc03-4f17-b5cc-b3acc8d3f16d</link>
 <guid>https://killbait.com/posts/post/c674a8f1-bc03-4f17-b5cc-b3acc8d3f16d</guid>
 <pubDate>Sat, 26 Dec 2026 06:12:47 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="http://images-assets.nasa.gov/image/NHQ20261106_admin_0008/NHQ20261106_admin_0008~large.jpg" type="image/jpeg" />
 </item>
 <item>
 <title>Nigeria supera los 15.400 muertos anuales en violencia, según ACLED</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/010855c5-6f6d-4be7-b0b0-e0d6964cab48</guid>
 <pubDate>Sat, 26 Dec 2026 04:14:22 +0100</pubDate>
 <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/2018_Front_ch%C5%82odny_w_Kotlinie_K%C5%82odzkiej_2.jpg/1280px-2018_Front_ch%C5%82odny_w_Kotlinie_K%C5%82odzkiej_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>NASA publica imagen de la Nebulosa del Árbol de Navidad, a 2,500 años luz de la Tierra</title>
-<description>La NASA compartió una imagen de la Nebulosa del Árbol de Navidad, una estructura cósmica ubicada a aproximadamente 2,500 años luz de la Tierra. La imagen combina datos de rayos X obtenidos por el tele...</description>
-<category>Astronomía</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/8d256b2e-dfa4-499d-9429-781e2e19eac2</link>
-<guid>https://killbait.com/posts/post/8d256b2e-dfa4-499d-9429-781e2e19eac2</guid>
-<pubDate>Sat, 26 Dec 2026 03:50:26 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/QMHY6BLNUJETZEM6MYVUQISVMY.jpeg?smart=true&amp;auth=e1032ce70987511ec2bf22a208902a1c6975416d0fb31f334fd6cb6c5b6e670c&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
