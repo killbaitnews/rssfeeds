@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Guerra de Titanes AAA se presenta en vivo este sábado 26 de diciembre en Arena Guadalajara</title>
+<description>La segunda noche de Guerra de Titanes, evento organizado por AAA, se llevará a cabo este sábado 26 de diciembre en la Arena Guadalajara. El evento contará con dos combates destacados: Psycho Clown enf...</description>
+<category>Espectáculos</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/45ddca4d-9371-45e4-a37b-94252b001dab</link>
+<guid>https://killbait.com/posts/post/45ddca4d-9371-45e4-a37b-94252b001dab</guid>
+<pubDate>Sat, 26 Dec 2026 19:32:28 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/26/psycho-clown-luchara-desventaja-carnicero.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Tribunal Electoral confirma que López Beltrán podrá continuar recorridos en Tabasco con restricciones</title>
 <description>El Tribunal Electoral del Poder Judicial de la Federación (TEPJF) rechazó suspender los recorridos de Andrés Manuel López Beltrán en Tabasco, hijo del expresidente Andrés Manuel López Obrador. La Sala...</description>
 <category>Política</category>
@@ -23,7 +33,7 @@
 <link>https://killbait.com/posts/post/422671e4-b79f-495e-94eb-e1fcd8583317</link>
 <guid>https://killbait.com/posts/post/422671e4-b79f-495e-94eb-e1fcd8583317</guid>
 <pubDate>Sat, 26 Dec 2026 19:13:55 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://upload.wikimedia.org/wikipedia/commons/7/7b/%28Cayetana_%C3%81lvarez_de_Toledo%29_Presentaci%C3%B3n_de_los_n%C3%BAmero_1_al_congreso_por_cada_provincia._%2846489997335%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
 </item>
 <item>
 <title>Commanders y Vikings se enfrentan en duelo clave por clasificación a Playoffs de la NFL</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/1a15b8a2-53d7-4e30-94f2-6e5f573b538f</guid>
 <pubDate>Sat, 26 Dec 2026 16:50:31 +0100</pubDate>
 <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/PHL-Chiapas-01.jpg/1280px-PHL-Chiapas-01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>Prisión de Brooklyn alberga a narcotraficantes mexicanos y otros delincuentes famosos</title>
-<description>El Centro de Detención Metropolitano (MDC) de Brooklyn, en Nueva York, es conocido como &apos;el infierno en la Tierra&apos; por abogados estadounidenses debido a sus condiciones de hacinamiento, insalubridad, ...</description>
-<category>Criminalidad</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/7da5625c-557d-4c0f-89bd-ece63918bdae</link>
-<guid>https://killbait.com/posts/post/7da5625c-557d-4c0f-89bd-ece63918bdae</guid>
-<pubDate>Sat, 26 Dec 2026 16:32:35 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/U7NSL3MEUBEHDCVPWWIOWD6UKU.jpeg?smart=true&amp;auth=36f407419421d28457f1800deb33e15df67ed0d24f39b7c803086466184c4731&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
