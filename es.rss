@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>México: Primer ciudadano mexicano identificado como prisionero de guerra en conflicto Rusia-Ucrania</title>
+<description>Osvaldo Ponce Casillas, un mexicano de 29 años originario de Tijuana, Baja California, fue capturado por fuerzas ucranianas mientras combatía en el Ejército ruso. Su caso fue divulgado por el proyecto...</description>
+<category>Conflicto</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/0eba358a-6824-41d7-9766-6fe3c7bdf914</link>
+<guid>https://killbait.com/posts/post/0eba358a-6824-41d7-9766-6fe3c7bdf914</guid>
+<pubDate>Sun, 27 Dec 2026 03:05:07 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/LBQJRNEBZBHUNDF72BBQ7ZARRA.jpg?smart=true&amp;auth=242b7960033a8b3d3c71d4db07bf8ff8610754147fcbf19eec91ba3d1bb400d3&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>FCE inaugura librería en homenaje a Emilio Carballido en Córdoba, Veracruz</title>
 <description>El Fondo de Cultura Económica (FCE) y el gobierno municipal de Córdoba, Veracruz, inaugurarán el 29 de diciembre una librería en el Museo del Café, con un acervo inicial de 19 mil ejemplares y más de ...</description>
 <category>Cultura</category>
@@ -13,7 +23,7 @@
 <link>https://killbait.com/posts/post/8b8a24ac-f706-47c0-b7cd-6ab73601a97c</link>
 <guid>https://killbait.com/posts/post/8b8a24ac-f706-47c0-b7cd-6ab73601a97c</guid>
 <pubDate>Sun, 27 Dec 2026 02:29:09 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/EDIFICIO_LIBRER%C3%8DA_PAR%C3%8DS_N.-1.jpg/1280px-EDIFICIO_LIBRER%C3%8DA_PAR%C3%8DS_N.-1.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 <item>
 <title>Anna&apos;s Archive y la batalla por las bibliotecas digitales que no desaparecen</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/2da570af-8b57-4784-a7de-0b3bade52e49</guid>
 <pubDate>Sun, 27 Dec 2026 00:15:35 +0100</pubDate>
 <enclosure url="https://img.youtube.com/vi/53VbXt9-AGg/hqdefault.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El editor, no el autor, define el libro en la industria editorial</title>
-<description>El artículo analiza la estructura de la industria editorial, destacando que el editor, más que el autor, es quien define el producto final del libro. Según datos de la Federación de Gremios de Editore...</description>
-<category>Literatura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/7e04cdca-769e-49dd-b6d7-bb97e866ba43</link>
-<guid>https://killbait.com/posts/post/7e04cdca-769e-49dd-b6d7-bb97e866ba43</guid>
-<pubDate>Sun, 27 Dec 2026 00:03:32 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!YgCk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff261ae89-b6a2-4658-9462-ff87116cdab2_1536x1024.png" type="image/jpeg" />
 </item>
 </channel>
 </rss>
