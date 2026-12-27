@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Monterrey confirma fichaje de Julián Araujo para reforzar defensa en Clausura 2027</title>
+<description>El club Rayados de Monterrey anunció oficialmente la contratación del defensor mexicoamericano Julián Araujo, quien se unirá al equipo para el torneo Clausura 2027. Araujo, quien ha jugado en las prin...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/bd86e6a5-8e27-4c7a-bbf5-83fea28dc578</link>
+<guid>https://killbait.com/posts/post/bd86e6a5-8e27-4c7a-bbf5-83fea28dc578</guid>
+<pubDate>Sun, 27 Dec 2026 20:50:02 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/27/julian-araujo-futbolista-rayados-foto.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Ramón Sáez, candidato a presidir el Constitucional, asegura usar voto de calidad para favorecer al PSOE</title>
+<description>El magistrado Ramón Sáez, propuesto por el PSOE para presidir el Tribunal Constitucional, ha anunciado que utilizará su voto de calidad en caso de empate en el Pleno del tribunal. Fuentes del propio C...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/d85a88ee-33a8-492d-928c-93d1e1062e0d</link>
+<guid>https://killbait.com/posts/post/d85a88ee-33a8-492d-928c-93d1e1062e0d</guid>
+<pubDate>Sun, 27 Dec 2026 20:49:49 +0100</pubDate>
+<enclosure url="https://okdiario.com/img/2026/12/27/ramon-saez.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Presencia de buque estadounidense frente a Cuba no confirma intervención militar inminente</title>
 <description>El USS Hershel &apos;Woody&apos; Williams, buque de guerra estadounidense, fue avistado frente a la costa cubana el 24 de diciembre durante un crucero, a unos 12 kilómetros de Playa Covarrubias. Las imágenes fu...</description>
 <category>Conflicto</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/ca7e6415-d020-472b-8edf-784ef32d8881</guid>
 <pubDate>Sun, 27 Dec 2026 18:10:05 +0100</pubDate>
 <enclosure url="https://upload.wikimedia.org/wikipedia/commons/a/aa/Copa-Africana-Camer%C3%BAn-1972.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
-</item>
-<item>
-<title>NeuralCIM, medicamento cubano para Alzheimer, recibe registro sanitario definitivo en Cuba</title>
-<description>El medicamento cubano NeuralCIM, desarrollado por el Centro de Inmunología Molecular (CIM), ha obtenido el registro sanitario definitivo del Centro para el Control Estatal de Medicamentos, Equipos y D...</description>
-<category>Medicina</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/09dda879-5a37-4808-9abc-e602757c19da</link>
-<guid>https://killbait.com/posts/post/09dda879-5a37-4808-9abc-e602757c19da</guid>
-<pubDate>Sun, 27 Dec 2026 18:10:00 +0100</pubDate>
-<enclosure url="https://www.swissinfo.ch/spa/wp-content/uploads/swissinfo-theme/swi-fallback-featured-image.jpg?ver=1796738220" type="image/jpeg" />
-</item>
-<item>
-<title>La radicalización de la derecha política, no la polarización, explica la crisis democrática actual</title>
-<description>El artículo publicado en Perspectives on Politics analiza que la crisis democrática contemporánea no se debe a la polarización política, sino a la radicalización de la derecha política. Los autores ar...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ee811aa9-3c91-4748-b20a-fb5d1a6c68f9</link>
-<guid>https://killbait.com/posts/post/ee811aa9-3c91-4748-b20a-fb5d1a6c68f9</guid>
-<pubDate>Sun, 27 Dec 2026 18:03:59 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Alperen_Ocaklar%C4%B1_%C4%B0l_Ba%C5%9Fkanl%C4%B1klar%C4%B1.png/1280px-Alperen_Ocaklar%C4%B1_%C4%B0l_Ba%C5%9Fkanl%C4%B1klar%C4%B1.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
