@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Mujer de 39 años detenida tras apuñalar a su pareja en una bajera de Pamplona durante la Navidad</title>
+<description>El suceso ocurrió el día de Navidad en una bajera del barrio de San Jorge en Pamplona. Una mujer de 39 años apuñaló a su pareja mientras dormía, según informa la Policía Municipal de Pamplona. La agre...</description>
+<category>Sucesos</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/5b03cb1f-8647-4057-ad24-42e198c0994a</link>
+<guid>https://killbait.com/posts/post/5b03cb1f-8647-4057-ad24-42e198c0994a</guid>
+<pubDate>Sun, 27 Dec 2026 16:34:03 +0100</pubDate>
+<enclosure url="https://navarra.okdiario.com/media/navarra/images/2026/12/26/2026122613590791602.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Descubre los vuelos misteriosos: un nuevo trend de viajes con destino desconocido</title>
 <description>Los vuelos misteriosos, también conocidos como &apos;mystery flights&apos;, son paquetes de viaje que incluyen un vuelo redondo hacia un destino que se revela apenas al llegar. Los viajeros seleccionan las fech...</description>
 <category>Viajes</category>
@@ -195,16 +205,6 @@
 <guid>https://killbait.com/posts/post/7d468852-6d22-4e6c-884d-d10f880bd533</guid>
 <pubDate>Sun, 27 Dec 2026 13:57:58 +0100</pubDate>
 <enclosure url="https://mlq.ai/media/news_images/open-source-engine-runs-552b-deepseek-model-on-a-12gb-rtx-3060.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Agresión racista en el Metro de Madrid: hombre roció gas pimienta a menor y gritó insultos racistas en estación de Sol</title>
-<description>En un incidente ocurrido este sábado en la estación de Sol del Metro de Madrid, un hombre de entre 50 y 60 años, identificado como español, atacó a una menor de origen latino y a su padre con gas pimi...</description>
-<category>Criminalidad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/33960138-5e29-43fa-9f60-960a912fa98c</link>
-<guid>https://killbait.com/posts/post/33960138-5e29-43fa-9f60-960a912fa98c</guid>
-<pubDate>Sun, 27 Dec 2026 13:57:40 +0100</pubDate>
-<enclosure url="https://fotografias.lasexta.com/clipping/cmsimages01/2026/12/27/2D70B5BC-9C7C-4EB3-AD4E-04799CCFF973/imagen-recurso-metro-madrid_98.jpg?crop=191:100&amp;width=1600&amp;height=838&amp;optimize=low&amp;format=webply" type="image/jpeg" />
 </item>
 </channel>
 </rss>
