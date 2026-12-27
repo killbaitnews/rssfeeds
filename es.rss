@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Cuba enfrenta un endurecimiento histórico del bloqueo estadounidense tras corte petrolero y sanciones</title>
+<description>La República de Cuba lleva 66 años enfrentando políticas de presión económica, diplomática y militar por parte de Estados Unidos, desde que en 1960 el presidente Dwight D. Eisenhower aprobó un program...</description>
+<category>Política</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/124dfe9c-b140-4ea9-a843-a0456c8dba58</link>
+<guid>https://killbait.com/posts/post/124dfe9c-b140-4ea9-a843-a0456c8dba58</guid>
+<pubDate>Sun, 27 Dec 2026 20:10:38 +0100</pubDate>
+<enclosure url="https://diariosocialista.net/content/images/2026/12/embargo-cuba.webp" type="image/jpeg" />
+</item>
+<item>
 <title>Jugador del Real Madrid es protegido por seguridad tras aglomeración en concierto en Costa de Marfil</title>
 <description>El delantero del Real Madrid, Yan Diomande, vivió un momento de tensión durante un concierto del rapero Himra en Costa de Marfil, su país natal. El futbolista, quien asistió como invitado especial a u...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/8416e9dc-39ae-400c-b45f-36c162c31ac7</guid>
 <pubDate>Sun, 27 Dec 2026 17:58:00 +0100</pubDate>
 <enclosure url="http://images-assets.nasa.gov/image/iss071e414058/iss071e414058~large.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Crystal Palace enfrenta al Arsenal en partido clave de la Premier League 2026/27</title>
-<description>El partido entre Crystal Palace y Arsenal, correspondiente a la Jornada 17 de la Premier League 2026/27, se disputará el domingo 27 de diciembre a las 13:00 horas (hora central de México) en el estadi...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/bbf1244f-4759-433b-a7e4-99e2ff2ba35d</link>
-<guid>https://killbait.com/posts/post/bbf1244f-4759-433b-a7e4-99e2ff2ba35d</guid>
-<pubDate>Sun, 27 Dec 2026 17:52:04 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/27/crystal-palace-vs-arsenal-horario.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
