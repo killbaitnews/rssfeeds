@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Mujer de 93 años fallece tras ser asaltada y caer al suelo en Vilassar de Mar</title>
+<description>Una mujer de 93 años falleció en el Hospital de Sant Pau de Barcelona tras sufrir graves heridas tras ser asaltada por dos desconocidos en Vilassar de Mar el día de Navidad. Los hechos ocurrieron alre...</description>
+<category>Sucesos</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/4a3fcb53-71e6-4528-a71c-420a96b35872</link>
+<guid>https://killbait.com/posts/post/4a3fcb53-71e6-4528-a71c-420a96b35872</guid>
+<pubDate>Sun, 27 Dec 2026 15:21:51 +0100</pubDate>
+<enclosure url="https://elcaso.elnacional.cat/uploads/s1/61/21/17/87/lladres-rosa-capilla_33_1258x630.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Santiago Giménez mantiene su futuro en duda tras irregularidad en el Porto y rumores de regreso al Milan</title>
 <description>El delantero mexicano Santiago Giménez, actualmente en el FC Porto, enfrenta incertidumbre sobre su futuro tras una temporada marcada por lesiones y escasa regularidad. Hasta ahora, ha anotado solo un...</description>
 <category>Deportes</category>
@@ -43,7 +53,7 @@
 <link>https://killbait.com/posts/post/10b4c97c-e3b7-4482-8e79-ed0ce95ab87d</link>
 <guid>https://killbait.com/posts/post/10b4c97c-e3b7-4482-8e79-ed0ce95ab87d</guid>
 <pubDate>Sun, 27 Dec 2026 14:36:38 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://upload.wikimedia.org/wikipedia/commons/d/d7/Dette_US_longue_periode.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
 </item>
 <item>
 <title>La buena vida no se consigue a solas: Jean-Philippe Kindler y la necesidad de recuperar la lucha de clases</title>
@@ -74,7 +84,7 @@
 <link>https://killbait.com/posts/post/ccb3f3e7-18ce-4f50-9bbe-5f5bfd467ebd</link>
 <guid>https://killbait.com/posts/post/ccb3f3e7-18ce-4f50-9bbe-5f5bfd467ebd</guid>
 <pubDate>Sun, 27 Dec 2026 14:09:46 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://live.staticflickr.com/8001/7351267016_a15f5f563f_b.jpg" type="image/jpeg" />
 </item>
 <item>
 <title>Motor de código abierto permite ejecutar modelo DeepSeek de 552 mil millones de parámetros en tarjeta gráfica de gama media</title>
@@ -195,16 +205,6 @@
 <guid>https://killbait.com/posts/post/a96cae45-897e-43ca-a241-b5c990e428d5</guid>
 <pubDate>Sun, 27 Dec 2026 12:09:33 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/frio-cdmx-092009.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Un recuerdo de juventud: el verano en que trabajé con un imitador de Clint Eastwood</title>
-<description>El autor relata una experiencia personal de su adolescencia en el año 2026, cuando tenía quince años y trabajaba en un mercadillo ambulante de calzado en la provincia de Toledo. Junto a un chico que i...</description>
-<category>Literatura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/32bff445-237c-44f3-acce-dcadeac4766d</link>
-<guid>https://killbait.com/posts/post/32bff445-237c-44f3-acce-dcadeac4766d</guid>
-<pubDate>Sun, 27 Dec 2026 11:57:33 +0100</pubDate>
-<enclosure url="https://storage.ghost.io/c/b1/23/b1235aae-8e4f-442a-a524-2c7dc63791f4/content/images/2026/12/X_CLINT_261226_o.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
