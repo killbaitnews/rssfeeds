@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Barcelona registra temperatura récord en Navidad con 22,6 ºC, superando el anterior récord de 2022</title>
+<description>Barcelona ha vivido la noche de Navidad más calurosa en los últimos 113 años, según el Observatori Fabra de Barcelona. A las 22:24 horas del 25 de diciembre, se registraron 22,6 ºC, superando el anter...</description>
+<category>Clima</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/fa9a2885-07e8-4258-a55b-38f4c6ad714d</link>
+<guid>https://killbait.com/posts/post/fa9a2885-07e8-4258-a55b-38f4c6ad714d</guid>
+<pubDate>Sun, 27 Dec 2026 00:57:20 +0100</pubDate>
+<enclosure url="https://www.lavanguardia.com/files/image_1920_1080/files/fp/uploads/2026/12/26/6b2fe690ad145.r_d.2067-1378-4644.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Maresca cuestiona la titularidad de Donnarumma tras error que derivó en gol ante Newcastle</title>
 <description>El entrenador del Manchester City, Enzo Maresca, expresó su preocupación por los errores defensivos del portero Gianluigi Donnarumma, quien cometió un error que propició un gol en la victoria por 2-1 ...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/d9a41e16-2051-4b4b-90df-fa9a28fb3679</guid>
 <pubDate>Sat, 26 Dec 2026 22:50:09 +0100</pubDate>
 <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Julia_Teves_2.jpg/1280px-Julia_Teves_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>Volvo y Profeco emiten alerta por falla en batería de híbridos enchufables que podría provocar incendio</title>
-<description>La Procuraduría Federal del Consumidor (Profeco) y Volvo Car México han emitido una alerta sobre una falla en 253 vehículos híbridos enchufables XC40 de los años 2021 y 2022. La compañía informó que e...</description>
-<category>Automóviles</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/d485b663-f112-43ab-beb0-938e40c3327c</link>
-<guid>https://killbait.com/posts/post/d485b663-f112-43ab-beb0-938e40c3327c</guid>
-<pubDate>Sat, 26 Dec 2026 22:32:18 +0100</pubDate>
-<enclosure url="http://images-assets.nasa.gov/image/ACD24-0161-070/ACD24-0161-070~large.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
