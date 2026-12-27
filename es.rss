@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Servicio de Aduanas de Corea del Sur confirma ciberataque que expone datos de 860 mil viajeros</title>
+<description>El Servicio de Aduanas de Corea del Sur (KCS) confirmó un ciberataque asistido por inteligencia artificial en su portal de declaraciones aduaneras para viajeros, que podría haber expuesto datos person...</description>
+<category>Ciberseguridad</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/857c8e92-aa6a-4838-b742-ec59c33fbfae</link>
+<guid>https://killbait.com/posts/post/857c8e92-aa6a-4838-b742-ec59c33fbfae</guid>
+<pubDate>Sun, 27 Dec 2026 01:35:08 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
+<title>Grace Hopper, pionera de la programación, defiende la innovación con un reloj que gira al revés</title>
+<description>Grace Hopper, matemática y pionera de la informática, creadora del primer compilador de programación, utilizaba un reloj que giraba en sentido antihorario para cuestionar la resistencia al cambio en l...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/0d76af69-f8f1-4e2f-a817-c8acf3ab925a</link>
+<guid>https://killbait.com/posts/post/0d76af69-f8f1-4e2f-a817-c8acf3ab925a</guid>
+<pubDate>Sun, 27 Dec 2026 01:34:53 +0100</pubDate>
+<enclosure url="https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/17/6b24250f547163-71351297.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Israel inaugurará embajada en Marruecos y consulado en Dajla en 2027, reconociendo soberanía marroquí sobre el Sáhara Occidental</title>
 <description>Israel anunció la apertura de su primera embajada en Marruecos y un consulado en Dajla, en el Sáhara Occidental, para agosto de 2027. El ministro de Asuntos Exteriores israelí, Yair Lapid, confirmó el...</description>
 <category>Geopolítica</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/b8fc56bc-5462-4440-91ed-746407b3be34</guid>
 <pubDate>Sat, 26 Dec 2026 23:22:13 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/R3B36FPDCBGWXAYXKUUQHBIMDM.jpg?smart=true&amp;auth=e586fac024b49cc435fe25ea2452d7aee70442a919b59001e39ad9118e8f8b08&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>NASA reprograma segunda caminata espacial para reparar sistema de refrigeración en EEI</title>
-<description>La NASA reprogramó la segunda caminata espacial de los astronautas Joshua Kutryk y Anil Menon para continuar con la reparación de una bomba de refrigeración averiada en la Estación Espacial Internacio...</description>
-<category>Astronomía</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/a384e099-4904-4af9-af4e-c064958069a9</link>
-<guid>https://killbait.com/posts/post/a384e099-4904-4af9-af4e-c064958069a9</guid>
-<pubDate>Sat, 26 Dec 2026 23:02:12 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/nasa-reprograma-segunda-caminata-espacial-para-reparar-falla-en-la-eei-151525.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Padre escribe poema de agradecimiento a cirujano antes de operación de su hija</title>
-<description>El autor relata cómo, tras ser diagnosticada su hija con craneosinostosis metópica, un tipo de malformación craneal, buscó un especialista en neurocirugía pediátrica. Tras encontrar al doctor Javier E...</description>
-<category>Literatura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/046f80ea-b859-48a0-bf67-01c6f7027da9</link>
-<guid>https://killbait.com/posts/post/046f80ea-b859-48a0-bf67-01c6f7027da9</guid>
-<pubDate>Sat, 26 Dec 2026 23:02:01 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!BTyE!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fjacobobergareche.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D436302500%26version%3D9" type="image/jpeg" />
 </item>
 </channel>
 </rss>
