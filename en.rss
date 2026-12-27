@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Israeli military claims to have eliminated Hezbollah&apos;s chief of staff in Lebanon strike</title>
+<description>The Israeli military announced it had &apos;struck and eliminated&apos; Hezbollah&apos;s chief of staff, Bilal Abu Issa, in an attack near Beirut, marking the closest Israeli strike to the Lebanese capital in months...</description>
+<category>Conflict</category>
+<killbait:country>GB</killbait:country>
+<link>https://killbait.com/posts/post/f7146bb2-87cb-4fa2-8a52-ee0abcb5a120</link>
+<guid>https://killbait.com/posts/post/f7146bb2-87cb-4fa2-8a52-ee0abcb5a120</guid>
+<pubDate>Sun, 27 Dec 2026 05:52:28 +0100</pubDate>
+<enclosure url="https://static.independent.co.uk/2026/12/26/21/2310824326..?trim=167,0,167,0&amp;width=1200&amp;height=800&amp;crop=1200:800" type="image/jpeg" />
+</item>
+<item>
+<title>North Korean Hackers Leverage AI and Social Engineering in Crypto Theft Campaign</title>
+<description>According to a Wall Street Journal report, North Korean hackers have been using AI tools and social engineering tactics to compromise cryptocurrency exchanges and steal over $400 million in digital as...</description>
+<category>Cybersecurity</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/472e41eb-c2f1-4820-94b0-438bb1a127e0</link>
+<guid>https://killbait.com/posts/post/472e41eb-c2f1-4820-94b0-438bb1a127e0</guid>
+<pubDate>Sun, 27 Dec 2026 05:51:51 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>Violent protests erupt in Tel Aviv as former military chief warns against government incitement</title>
 <description>Thousands of protesters gathered in Tel Aviv to demonstrate against the newly elected government led by Prime Minister Gadi Eisenkot. The protests turned violent as clashes erupted between demonstrato...</description>
 <category>Politics</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/de3f9686-2432-4773-a46d-3834fcdfcdcd</guid>
 <pubDate>Sun, 27 Dec 2026 04:50:01 +0100</pubDate>
 <enclosure url="https://i.dailymail.com/1s/2026/12/27/01/113291475-0-image-m-71_1798335133050.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Singapore Police and CSA Warn of AI-Powered Cyberattacks Using Agentic Frameworks</title>
-<description>Singapore&apos;s police and the Cyber Security Agency (CSA) have reported that recent data breaches targeting organizations in Singapore utilized AI-enabled agentic offensive frameworks (AOFs), particularl...</description>
-<category>Technology</category>
-<killbait:country>SG</killbait:country>
-<link>https://killbait.com/posts/post/c3ba4aeb-338e-4c72-8a7e-05f2e54a0b36</link>
-<guid>https://killbait.com/posts/post/c3ba4aeb-338e-4c72-8a7e-05f2e54a0b36</guid>
-<pubDate>Sun, 27 Dec 2026 04:36:15 +0100</pubDate>
-<enclosure url="https://cassette.sphdigital.com.sg/image/businesstimes/1feaad88566360ef993839f73383f1482c6d1393a7afe4f80cf16a41972e4fdd?t=og&amp;f=webp&amp;w=240" type="image/jpeg" />
-</item>
-<item>
-<title>BBC Health Expert Links Nighttime Teeth Grinding to Persistent Headaches</title>
-<description>A BBC health expert, Dr. Ranj Singh, has warned that nighttime teeth grinding, often unnoticed by sufferers, may be a common cause of persistent headaches. Speaking on BBC Morning Live, he noted that ...</description>
-<category>Health</category>
-<killbait:country>IE</killbait:country>
-<link>https://killbait.com/posts/post/4c2218f1-49f9-4f0f-aaa1-9d949e8aac73</link>
-<guid>https://killbait.com/posts/post/4c2218f1-49f9-4f0f-aaa1-9d949e8aac73</guid>
-<pubDate>Sun, 27 Dec 2026 04:36:04 +0100</pubDate>
-<enclosure url="https://i2-prod.irishmirror.ie/article37779169.ece/ALTERNATES/s1200f/0_Dr-Ranj-appeared-on-BBC-Morning-Live-today-October-16.png" type="image/jpeg" />
 </item>
 </channel>
 </rss>
