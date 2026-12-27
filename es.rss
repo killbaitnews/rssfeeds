@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>La SCJN enfrenta conflicto constitucional en la elección de su nuevo presidente</title>
+<description>La presidencia de Hugo Aguilar en la Suprema Corte de Justicia de la Nación (SCJN) entra en su etapa final, y este año se debe definir a su sucesor. Sin embargo, la Constitución presenta dos reglas co...</description>
+<category>Justicia</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/9e0e1320-a7c1-4b72-bd9e-2649125da16e</link>
+<guid>https://killbait.com/posts/post/9e0e1320-a7c1-4b72-bd9e-2649125da16e</guid>
+<pubDate>Sun, 27 Dec 2026 16:52:05 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/PAVOBXJDTZHN7CPD6CSOGI2ZPA.jpeg?smart=true&amp;auth=3736fc273a4ab245a37feb120f3906cba7c641c8c70b9061e389b7823294b5aa&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>Mujer de 39 años detenida tras apuñalar a su pareja en una bajera de Pamplona durante la Navidad</title>
 <description>El suceso ocurrió el día de Navidad en una bajera del barrio de San Jorge en Pamplona. Una mujer de 39 años apuñaló a su pareja mientras dormía, según informa la Policía Municipal de Pamplona. La agre...</description>
 <category>Sucesos</category>
@@ -195,16 +205,6 @@
 <guid>https://killbait.com/posts/post/ccb3f3e7-18ce-4f50-9bbe-5f5bfd467ebd</guid>
 <pubDate>Sun, 27 Dec 2026 14:09:46 +0100</pubDate>
 <enclosure url="https://live.staticflickr.com/8001/7351267016_a15f5f563f_b.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Motor de código abierto permite ejecutar modelo DeepSeek de 552 mil millones de parámetros en tarjeta gráfica de gama media</title>
-<description>Un motor de inferencia de código abierto llamado Magnitude ha logrado ejecutar el modelo DeepSeek V4.1 Flash, con 552 mil millones de parámetros, en una tarjeta gráfica NVIDIA RTX 3060 de 12GB de VRAM...</description>
-<category>Inteligencia artificial</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/7d468852-6d22-4e6c-884d-d10f880bd533</link>
-<guid>https://killbait.com/posts/post/7d468852-6d22-4e6c-884d-d10f880bd533</guid>
-<pubDate>Sun, 27 Dec 2026 13:57:58 +0100</pubDate>
-<enclosure url="https://mlq.ai/media/news_images/open-source-engine-runs-552b-deepseek-model-on-a-12gb-rtx-3060.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
