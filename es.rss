@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Tráiler con 50 toneladas de cerveza volca en Eje 6 Sur, tres personas resultan heridas</title>
+<description>Un tráiler que transportaba aproximadamente 50 toneladas de cerveza volcó en el Eje 6 Sur, a la altura de Isabel la Católica, en la alcaldía Benito Juárez, Ciudad de México. El accidente dejó tres per...</description>
+<category>Sucesos</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/149a6566-2c2b-4fa8-9d08-fe07671d885e</link>
+<guid>https://killbait.com/posts/post/149a6566-2c2b-4fa8-9d08-fe07671d885e</guid>
+<pubDate>Tue, 29 Dec 2026 00:35:09 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/07/accidente-trailer-mexico-pachuca-133304.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Calentamiento estratosférico podría alterar el clima en España en enero de 2027</title>
 <description>Según modelos meteorológicos, entre el 5 y el 12 de enero de 2027, la estratosfera sobre el Ártico experimentará un brusco aumento de temperatura, con posibles temperaturas cercanas a 0 °C. Este fenóm...</description>
 <category>Clima</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/e92640ab-574c-410c-8522-5925e0590cc8</guid>
 <pubDate>Mon, 28 Dec 2026 21:56:16 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/28/ataque-cuba-dirigido-donald-trump.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Análisis de las esferas de influencia en la geopolítica global</title>
-<description>El artículo analiza la discusión entre dos teóricos de las relaciones internacionales, John Mearsheimer y Jeffrey Sachs, sobre el concepto de &apos;esferas&apos; en el contexto geopolítico. Mearsheimer defiende...</description>
-<category>Geopolítica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/3772eab6-3493-4b0d-9e56-e90cd29f3bdf</link>
-<guid>https://killbait.com/posts/post/3772eab6-3493-4b0d-9e56-e90cd29f3bdf</guid>
-<pubDate>Mon, 28 Dec 2026 21:20:00 +0100</pubDate>
-<enclosure url="https://upload.wikimedia.org/wikipedia/commons/f/f5/Pivot_area.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
 </item>
 </channel>
 </rss>
