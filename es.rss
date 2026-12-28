@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Abascal respalda medidas para limitar capacidad ofensiva de Cuba tras ataque estadounidense</title>
+<description>El presidente de Vox, Santiago Abascal, ha expresado su apoyo a &apos;cualquier acción&apos; que limite la capacidad ofensiva del régimen cubano &apos;contra otras naciones y contra su propio pueblo&apos;, y que ayude a ...</description>
+<category>Política</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/2e096c34-7455-4a5d-8d2f-6e09121fc9aa</link>
+<guid>https://killbait.com/posts/post/2e096c34-7455-4a5d-8d2f-6e09121fc9aa</guid>
+<pubDate>Mon, 28 Dec 2026 18:01:52 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261228123917_1200.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>La Comunidad de Madrid ignora a los sindicatos educativos en huelga tras 70 días de paro</title>
 <description>La Comunidad de Madrid, gobernada por Isabel Díaz-Ayuso, mantiene una postura inflexible ante los docentes en huelga desde hace 70 días, rechazando reunirse con sus representantes sindicales para reso...</description>
 <category>Educación</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/8cbaf95c-90be-46ac-8236-a234a60206b4</guid>
 <pubDate>Mon, 28 Dec 2026 16:32:02 +0100</pubDate>
 <enclosure url="https://static.eldiario.es/clip/605b7a26-71f5-41dc-9c1a-290f37d102e4_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Las hijas de Zapatero justifican ingresos con contratos caducados y marcas ficticias</title>
-<description>Las hijas de José Luis Rodríguez Zapatero, Laura y Alba Rodríguez Espinosa, han presentado contratos y facturas ante la Audiencia Nacional para justificar el cobro de 842.160 euros de los hermanos Ama...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/b2499861-2f03-4120-8cd6-1d62026f7bbc</link>
-<guid>https://killbait.com/posts/post/b2499861-2f03-4120-8cd6-1d62026f7bbc</guid>
-<pubDate>Mon, 28 Dec 2026 16:26:05 +0100</pubDate>
-<enclosure url="https://images.ecestaticos.com/GQURL2cE-Nbswbbx8XLoYtLqKy8=/0x0:1800x1013/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/e99/55e/196/e9955e1966ea08ee7c92a778ffbbc5d8.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
