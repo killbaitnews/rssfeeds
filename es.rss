@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>EE.UU. lleva a cabo ataque militar contra Cuba, Cuba rompe relaciones diplomáticas</title>
+<description>El 28 de diciembre de 2026, Estados Unidos realizó un ataque militar contra Cuba, denominado como una operación &apos;de precisión&apos; para eliminar un programa de drones y misiles. El presidente Donald Trump...</description>
+<category>Conflicto</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/e92640ab-574c-410c-8522-5925e0590cc8</link>
+<guid>https://killbait.com/posts/post/e92640ab-574c-410c-8522-5925e0590cc8</guid>
+<pubDate>Mon, 28 Dec 2026 21:56:16 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/28/ataque-cuba-dirigido-donald-trump.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Análisis de las esferas de influencia en la geopolítica global</title>
 <description>El artículo analiza la discusión entre dos teóricos de las relaciones internacionales, John Mearsheimer y Jeffrey Sachs, sobre el concepto de &apos;esferas&apos; en el contexto geopolítico. Mearsheimer defiende...</description>
 <category>Geopolítica</category>
@@ -198,16 +208,6 @@
 <guid>https://killbait.com/posts/post/91f6fe64-ac19-4a93-8f38-5d4dc9b588cd</guid>
 <pubDate>Mon, 28 Dec 2026 18:26:23 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/11/proyecto-nuevo-2026-11-29t122108.987-122117.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Marine Le Pen rechaza el ataque estadounidense a Cuba y exige acción diplomática ante el conflicto</title>
-<description>Marine Le Pen, candidata ultraderechista a la presidencia de Francia, ha condenado el ataque estadounidense a Cuba y ha pedido al Gobierno francés que denuncie la ofensiva y garantice la seguridad de ...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/18a6a205-26e1-482f-8db7-c3390ef08780</link>
-<guid>https://killbait.com/posts/post/18a6a205-26e1-482f-8db7-c3390ef08780</guid>
-<pubDate>Mon, 28 Dec 2026 18:26:08 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/A_95_year_old_woman_with_her_pet_rooster%2C_Havana%2C_Cuba.jpg/1280px-A_95_year_old_woman_with_her_pet_rooster%2C_Havana%2C_Cuba.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
