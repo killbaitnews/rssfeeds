@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>EE.UU. realiza operación militar en instalaciones cubanas tras tensiones</title>
+<description>El presidente Donald Trump anunció que Estados Unidos llevó a cabo una operación militar contra Cuba el 28 de diciembre de 2026, dañando instalaciones militares en La Habana. Según Trump, el ataque bu...</description>
+<category>Conflicto</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/22dd2a50-cf81-4ec2-9be2-f9747ce2e1dc</link>
+<guid>https://killbait.com/posts/post/22dd2a50-cf81-4ec2-9be2-f9747ce2e1dc</guid>
+<pubDate>Mon, 28 Dec 2026 15:40:01 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/02/ataque-estados-unidos-iran-042019.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>China avanza en su estrategia industrial para lograr autosuficiencia tecnológica y liderazgo global</title>
 <description>El análisis explora las políticas industriales de China desde los años 70, destacando su evolución desde la producción de bienes de bajo valor agregado hasta el dominio en sectores emergentes como la ...</description>
 <category>Economía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ed52b339-c162-457d-b391-425d1565f2e4</guid>
 <pubDate>Mon, 28 Dec 2026 12:17:40 +0100</pubDate>
 <enclosure url="https://substackcdn.com/image/fetch/$s_!jDrj!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F580a4617-3093-4a42-b0fb-e4b8d638cb26_1536x1024.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>EEUU lanza ataque militar contra instalaciones cubanas para eliminar programa de drones y misiles</title>
-<description>Estados Unidos ha realizado un ataque militar contra Cuba, según anunció Donald Trump en su red social Truth Social. El presidente estadounidense afirmó que el ejército de EEUU lanzó un ataque de prec...</description>
-<category>Conflicto</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/290896fe-2339-4037-bc7c-df61b6361bf7</link>
-<guid>https://killbait.com/posts/post/290896fe-2339-4037-bc7c-df61b6361bf7</guid>
-<pubDate>Mon, 28 Dec 2026 12:05:54 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/cffd56d8-8731-4428-bfac-6a648e1d9a46_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
