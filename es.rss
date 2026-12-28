@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>NASA coordina con museos para recuperar piezas del avión SR-71 Blackbird</title>
+<description>La NASA ha confirmado su búsqueda de piezas del avión SR-71 Blackbird en museos, tras la desaparición de un ejemplar expuesto en el Centro Armstrong de Investigaciones de Vuelo en mayo de 2026. Según ...</description>
+<category>Astronáutica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/b60ab895-d892-465a-ba4a-9e7945846dd1</link>
+<guid>https://killbait.com/posts/post/b60ab895-d892-465a-ba4a-9e7945846dd1</guid>
+<pubDate>Mon, 28 Dec 2026 08:11:19 +0100</pubDate>
+<enclosure url="https://img.microsiervos.com/images2026/SR71NASABis.webp" type="image/jpeg" />
+</item>
+<item>
+<title>El papel del agente literario: aliado estratégico o intermediario innecesario en la carrera de un escritor</title>
+<description>La noticia explora la relación entre escritores y agentes literarios, destacando que un buen agente negocia contratos, identifica oportunidades editoriales y ayuda a ampliar el alcance internacional d...</description>
+<category>Literatura</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/b16a83a2-cafb-4b45-af70-3c338a6d032a</link>
+<guid>https://killbait.com/posts/post/b16a83a2-cafb-4b45-af70-3c338a6d032a</guid>
+<pubDate>Mon, 28 Dec 2026 08:05:11 +0100</pubDate>
+<enclosure url="https://cdn.zendalibros.com/wp-content/uploads/2026/12/bartonfink.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Chivas Femenil confirma salida de Viridiana Salazar antes del Clausura 2027</title>
 <description>Chivas Femenil anunció la salida de Viridiana Salazar, quien se desempeñó como jugadora durante dos años y medio en el equipo. Salazar, proveniente del Pachuca Femenil, disputó seis campeonatos en la ...</description>
 <category>Deportes</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/cdc3f195-f353-4f3d-94e9-60269973f9bc</guid>
 <pubDate>Mon, 28 Dec 2026 05:25:00 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/27/lupillo-rivera-hospitalizado-emergencia-monterrey.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>AMLO advierte a Trump contra invasión a Cuba: &apos;Sería un triunfo pírrico&apos;</title>
-<description>El expresidente Andrés Manuel López Obrador, en un mensaje dirigido al presidente estadunidense Donald Trump, alertó que una posible invasión a Cuba sería un &apos;triunfo pírrico&apos; que mancharía la histori...</description>
-<category>Política</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/edf6b08a-fb1f-44f8-957a-0bacc07efdde</link>
-<guid>https://killbait.com/posts/post/edf6b08a-fb1f-44f8-957a-0bacc07efdde</guid>
-<pubDate>Mon, 28 Dec 2026 05:20:01 +0100</pubDate>
-<enclosure url="https://upload.wikimedia.org/wikipedia/commons/2/2c/Brazil_Tariff_Letter_page_1_-_July_2025.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
-</item>
-<item>
-<title>Tamaulipas lidera inversión turística nacional con 79 proyectos por 917 millones de dólares</title>
-<description>El Gobierno de México reconoció a Tamaulipas como la entidad con mayor número de proyectos de inversión turística en el país, con 79 iniciativas que representan 917 millones de dólares. Durante el Enc...</description>
-<category>Turismo</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/11d629d5-4db4-4492-9063-a5984bceb8b4</link>
-<guid>https://killbait.com/posts/post/11d629d5-4db4-4492-9063-a5984bceb8b4</guid>
-<pubDate>Mon, 28 Dec 2026 05:15:01 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Beijing%2C_Administraci%C3%B3n_Nacional_de_Turismo_%2810945512214%29.jpg/1280px-Beijing%2C_Administraci%C3%B3n_Nacional_de_Turismo_%2810945512214%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
