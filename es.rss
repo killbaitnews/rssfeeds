@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Madrid preserva joyas industriales: antiguas fábricas reutilizadas como centros culturales</title>
+<description>La arquitectura industrial de Madrid, históricamente menos valorada que otros estilos, ha sido objeto de derribos masivos para dar paso a viviendas, especialmente en el siglo XX. Sin embargo, algunos ...</description>
+<category>Arquitectura</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/a7dbc25f-22a4-4d79-8524-75102093428b</link>
+<guid>https://killbait.com/posts/post/a7dbc25f-22a4-4d79-8524-75102093428b</guid>
+<pubDate>Mon, 28 Dec 2026 23:14:02 +0100</pubDate>
+<enclosure url="https://content.arquitecturaydiseno.es/medio/2026/12/15/matadero-madrid_89a83378_261215164536_1200x630.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Morelos se consolida como referente del turismo de romance en México</title>
 <description>Morelos, con una temperatura promedio anual de 23 grados centígrados, se ha posicionado como un destino destacado para el turismo de romance, acogiendo más de 5 mil bodas al año. La entidad ofrece una...</description>
 <category>Turismo</category>
@@ -198,16 +208,6 @@
 <guid>https://killbait.com/posts/post/bd22a51f-5f5c-45a0-ae5b-2be038dba61f</guid>
 <pubDate>Mon, 28 Dec 2026 20:49:56 +0100</pubDate>
 <enclosure url="https://pbs.twimg.com/ext_tw_video_thumb/2137580602031263744/pu/img/2nA4QQajxVYvNstZ.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Países europeos condenan ataque estadounidense a Cuba y exigen respeto al Derecho Internacional</title>
-<description>Varios países europeos han criticado el ataque militar realizado por Estados Unidos contra instalaciones en La Habana, Cuba, el 28 de diciembre de 2026, calificándolo como una grave violación del Dere...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/30a91cd6-c3b7-4556-b10b-1879aebe2f99</link>
-<guid>https://killbait.com/posts/post/30a91cd6-c3b7-4556-b10b-1879aebe2f99</guid>
-<pubDate>Mon, 28 Dec 2026 20:32:09 +0100</pubDate>
-<enclosure url="https://live.staticflickr.com/8226/8424941030_98ee9382ac_b.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
