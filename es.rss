@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Freenet lanza su versión 1.0, un sistema descentralizado para aplicaciones sin servidores</title>
+<description>Freenet ha lanzado oficialmente su versión 1.0, presentando un sistema descentralizado que actúa como alternativa al World Wide Web. Según Ian Clarke, fundador de Freenet, la plataforma permite a los ...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/2e92cd4b-e87b-4815-82d0-a888528c26f6</link>
+<guid>https://killbait.com/posts/post/2e92cd4b-e87b-4815-82d0-a888528c26f6</guid>
+<pubDate>Mon, 28 Dec 2026 19:57:27 +0100</pubDate>
+<enclosure url="https://freenet.org/images/og-card.png" type="image/jpeg" />
+</item>
+<item>
+<title>El SMN pronostica temperaturas bajo cero en zonas serranas de Edomex y heladas en CDMX este lunes</title>
+<description>El Servicio Meteorológico Nacional (SMN) informó que este lunes 28 de diciembre se prevén temperaturas de hasta -5 grados Celsius en zonas serranas del Estado de México (Edomex), mientras que en las z...</description>
+<category>Clima</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/264cf82c-3914-4e0a-97f7-64d565a0d0f6</link>
+<guid>https://killbait.com/posts/post/264cf82c-3914-4e0a-97f7-64d565a0d0f6</guid>
+<pubDate>Mon, 28 Dec 2026 19:51:39 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/imagen-014444.png" type="image/jpeg" />
+</item>
+<item>
 <title>Exatlón México 2026: Sin eliminación este domingo, atletas buscan beneficios en circuitos grupales</title>
 <description>La décima temporada de Exatlón México no registró una nueva eliminación el domingo 27 de diciembre, ya que se canceló la competencia por medallas. En su lugar, los atletas de los equipos Rojo y Azul s...</description>
 <category>Televisión</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/15135b42-c37c-497a-86a8-c41c7c590efd</guid>
 <pubDate>Mon, 28 Dec 2026 17:35:00 +0100</pubDate>
 <enclosure url="https://cerebrodigital.net/wp-content/uploads/2026/12/portada-16.webp" type="image/jpeg" />
-</item>
-<item>
-<title>NACEX confirma incidente de ciberseguridad que afecta a datos personales de clientes</title>
-<description>La empresa de mensajería NACEX ha confirmado un incidente de ciberseguridad que ha comprometido temporalmente su web de gestión de envíos, pudiendo exponer información personal de clientes y colaborad...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/9e59f9c1-0f94-4a9b-b34f-2e4374af3898</link>
-<guid>https://killbait.com/posts/post/9e59f9c1-0f94-4a9b-b34f-2e4374af3898</guid>
-<pubDate>Mon, 28 Dec 2026 17:32:03 +0100</pubDate>
-<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/28/6b320f5a9bdb96-74097263.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Ciberataque a la DGT paraliza matriculaciones y retrasa entrega de coches en época de fin de año</title>
-<description>La Dirección General de Tráfico (DGT) sufre un ciberataque que ha paralizado sus servicios telemáticos, afectando a matriculaciones y transferencias de vehículos. El incidente, detectado el 21 de dici...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/e513ed5a-e12f-4a32-a7d4-41436bc93f9c</link>
-<guid>https://killbait.com/posts/post/e513ed5a-e12f-4a32-a7d4-41436bc93f9c</guid>
-<pubDate>Mon, 28 Dec 2026 17:30:00 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/e4fc0af0-5a2c-4a81-a8dc-92b876ef56ab_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
