@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Chivas Femenil confirma salida de Viridiana Salazar antes del Clausura 2027</title>
+<description>Chivas Femenil anunció la salida de Viridiana Salazar, quien se desempeñó como jugadora durante dos años y medio en el equipo. Salazar, proveniente del Pachuca Femenil, disputó seis campeonatos en la ...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/d337ea88-b0ca-455c-8dad-3ca522ed2aad</link>
+<guid>https://killbait.com/posts/post/d337ea88-b0ca-455c-8dad-3ca522ed2aad</guid>
+<pubDate>Mon, 28 Dec 2026 07:59:26 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/27/viridiana-salazar-formara-chivas-femenil.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Creciente preocupación por la seguridad digital tras aumento de ciberataques con IA</title>
 <description>La noticia aborda el creciente problema de la ciberseguridad en el contexto de la adopción acelerada de tecnologías digitales. Según datos de la Agencia Española de Protección de Datos, en octubre de ...</description>
 <category>Ciberseguridad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/11d629d5-4db4-4492-9063-a5984bceb8b4</guid>
 <pubDate>Mon, 28 Dec 2026 05:15:01 +0100</pubDate>
 <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Beijing%2C_Administraci%C3%B3n_Nacional_de_Turismo_%2810945512214%29.jpg/1280px-Beijing%2C_Administraci%C3%B3n_Nacional_de_Turismo_%2810945512214%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>Ciberataque afecta a datos personales de 138.769 periodistas franceses, con riesgo para quienes usan seudónimos</title>
-<description>Un ciberataque contra la Comisión para la Cédula Profesional de Identidad Periodística (CCIJP) en Francia ha expuesto información personal de 138.769 periodistas, incluyendo direcciones postales, telé...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/45da4ea0-3ca3-493b-b520-9d96ad30bf5a</link>
-<guid>https://killbait.com/posts/post/45da4ea0-3ca3-493b-b520-9d96ad30bf5a</guid>
-<pubDate>Mon, 28 Dec 2026 05:11:05 +0100</pubDate>
-<enclosure url="https://laboratoriodeperiodismo.org/wp-content/uploads/2026/12/ccijp.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
