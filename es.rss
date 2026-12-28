@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Fotografías históricas revelan la campaña británica que transformó Palestina durante la Primera Guerra Mundial</title>
+<description>La noticia presenta una colección de fotografías históricas que documentan la campaña británica en Palestina durante la Primera Guerra Mundial, un conflicto que marcó el fin de cuatro siglos de domini...</description>
+<category>Historia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/39fe280e-d190-410f-9694-f383ff421fdc</link>
+<guid>https://killbait.com/posts/post/39fe280e-d190-410f-9694-f383ff421fdc</guid>
+<pubDate>Mon, 28 Dec 2026 06:40:00 +0100</pubDate>
+<enclosure url="https://rarehistoricalphotos.com/wp-content/uploads/2026/12/british-campaign-in-palestine.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>México podrá observar dos eclipses lunares en 2027, según calendario de la NASA</title>
 <description>El año 2027 presentará cinco eclipses astronómicos, dos solares y tres lunares, según un recuento realizado por Quadratin. Entre ellos se incluyen fenómenos como el &apos;anillo de fuego&apos; y un eclipse tota...</description>
 <category>Astronomía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ae1a95e7-ed58-4156-b88a-89d747aea595</guid>
 <pubDate>Mon, 28 Dec 2026 03:23:05 +0100</pubDate>
 <enclosure url="https://efe.com/wp-content/uploads/2026/09/GR02-ESPANA-ALHAMBRA-PATRIMONIO-1024x683.webp" type="image/jpeg" />
-</item>
-<item>
-<title>Feijóo pide a partidos independentistas reconsiderar su postura en consultas con el rey</title>
-<description>El líder del Partido Popular, Alberto Núñez Feijóo, ha pedido a los grupos parlamentarios que han anunciado no asistir a la ronda de consultas iniciada por el rey Felipe VI que reconsideren su decisió...</description>
-<category>Política</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/d7e580bc-94c5-4560-ac27-d84287077a75</link>
-<guid>https://killbait.com/posts/post/d7e580bc-94c5-4560-ac27-d84287077a75</guid>
-<pubDate>Mon, 28 Dec 2026 03:11:12 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/a4a33699-2c99-4477-b397-4a2e44b50b1d_facebook-aspect-ratio-1200-675_default_0_x887y421.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
