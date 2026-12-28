@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Memo Vázquez, campeón con Pumas, expresa interés en regresar como entrenador del equipo</title>
+<description>Guillermo Vázquez, entrenador que llevó a Pumas de la UNAM a su último título de liga en 2011, ha expresado su deseo de regresar al club. Tras el mal desempeño del equipo en el Clausura 2026, donde no...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/73a616c5-32b8-4d69-8923-755019425d38</link>
+<guid>https://killbait.com/posts/post/73a616c5-32b8-4d69-8923-755019425d38</guid>
+<pubDate>Mon, 28 Dec 2026 20:15:43 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/27/memo-vazquez-volver-dirigir-pumas.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Freenet lanza su versión 1.0, un sistema descentralizado para aplicaciones sin servidores</title>
 <description>Freenet ha lanzado oficialmente su versión 1.0, presentando un sistema descentralizado que actúa como alternativa al World Wide Web. Según Ian Clarke, fundador de Freenet, la plataforma permite a los ...</description>
 <category>Tecnología</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/87316fd7-b078-420c-8033-54f7e50f04a3</guid>
 <pubDate>Mon, 28 Dec 2026 17:37:26 +0100</pubDate>
 <enclosure url="https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/01/22/68e755d2caa42.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Astrónomos identifican por primera vez señales de radio de un exoplaneta en el sistema Beta Pictoris</title>
-<description>Un equipo de investigadores de Harvard y la Universidad de Oregon ha detectado señales de radio provenientes directamente de Beta Pictoris b, un gigante gaseoso situado a 63 años luz de la Tierra. El ...</description>
-<category>Astronomía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/15135b42-c37c-497a-86a8-c41c7c590efd</link>
-<guid>https://killbait.com/posts/post/15135b42-c37c-497a-86a8-c41c7c590efd</guid>
-<pubDate>Mon, 28 Dec 2026 17:35:00 +0100</pubDate>
-<enclosure url="https://cerebrodigital.net/wp-content/uploads/2026/12/portada-16.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
