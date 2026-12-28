@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Un viajero comparte sus estadísticas de viajes en 2026: 13 países visitados y más de 30.000 kilómetros en avión</title>
+<description>El autor de la noticia presenta un resumen anual de sus viajes realizados en 2026, destacando que visitó 13 países (sin contar España), cuatro de ellos nuevos: Chipre, Chipre del Norte, Malta y Ucrani...</description>
+<category>Turismo</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/63fc75fa-dbb3-473f-bb3d-13d3f787f526</link>
+<guid>https://killbait.com/posts/post/63fc75fa-dbb3-473f-bb3d-13d3f787f526</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:18 +0100</pubDate>
+<enclosure url="https://fronterasblog.com/wp-content/uploads/2026/12/travel1.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Tamaulipas registra 79 proyectos turísticos en 2026, lidera inversión en México</title>
+<description>El estado de Tamaulipas cerrará el año 2026 con un récord de 79 proyectos de inversión turística, valorados en 917 millones de dólares, lo que lo posiciona como la entidad con mayor número de iniciati...</description>
+<category>Turismo</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/5280b338-97a0-4fcb-9e65-41498fdd41a6</link>
+<guid>https://killbait.com/posts/post/5280b338-97a0-4fcb-9e65-41498fdd41a6</guid>
+<pubDate>Mon, 28 Dec 2026 09:53:30 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/imagen-211805.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Trump afirma que EE.UU. tiene la oportunidad de liberar a Cuba y aumentan rumores de intervención militar</title>
 <description>El presidente de Estados Unidos, Donald Trump, declaró en una entrevista con Fox News que su país tiene &apos;la oportunidad de liberar a Cuba&apos;, acusando al gobierno cubano de fabricar misiles y drones. Lo...</description>
 <category>Política</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/39fe280e-d190-410f-9694-f383ff421fdc</guid>
 <pubDate>Mon, 28 Dec 2026 06:40:00 +0100</pubDate>
 <enclosure url="https://rarehistoricalphotos.com/wp-content/uploads/2026/12/british-campaign-in-palestine.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>México podrá observar dos eclipses lunares en 2027, según calendario de la NASA</title>
-<description>El año 2027 presentará cinco eclipses astronómicos, dos solares y tres lunares, según un recuento realizado por Quadratin. Entre ellos se incluyen fenómenos como el &apos;anillo de fuego&apos; y un eclipse tota...</description>
-<category>Astronomía</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/a091aa27-0fcb-4214-b672-2a0eeb789fbe</link>
-<guid>https://killbait.com/posts/post/a091aa27-0fcb-4214-b672-2a0eeb789fbe</guid>
-<pubDate>Mon, 28 Dec 2026 06:25:01 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/6ZXU4E3LMZAZVM4GMUBHE2OIAU.jpeg?smart=true&amp;auth=ac94f7133e3c66b3b7be75f2e56a6419fe3cfb91fcb5b76cb891e544029ee7c7&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>AMLO advierte a Trump que una invasión a Cuba sería un &apos;triunfo pírrico&apos; y exhorta al diálogo</title>
-<description>El expresidente Andrés Manuel López Obrador (AMLO) utilizó sus redes sociales para dirigirse al presidente Donald Trump, instándolo a no ordenar una invasión a Cuba. En su mensaje, AMLO señaló que, au...</description>
-<category>Política</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/5fae216b-d81d-40ed-aa33-58e8f75a98dc</link>
-<guid>https://killbait.com/posts/post/5fae216b-d81d-40ed-aa33-58e8f75a98dc</guid>
-<pubDate>Mon, 28 Dec 2026 06:20:01 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/DMWMP2VD6NDELDDCWRTDPAMJBI.jpeg?smart=true&amp;auth=d0f95e390c92b1734a60434f9bdb9bc05e4eab4029ffdd1c12c4bc9cd6292c08&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
