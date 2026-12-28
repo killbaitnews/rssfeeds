@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>US Officials Push for Direct Talks with Iran Amid Escalating Tensions</title>
+<description>Vice President JD Vance and Treasury Secretary Scott Bessent sent a letter to Iran&apos;s leadership on December 5, urging direct negotiations to move beyond the current stalemate of &apos;neither peace nor war...</description>
+<category>Geopolitics</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/a75ede55-e295-429d-8625-ef8137bec17f</link>
+<guid>https://killbait.com/posts/post/a75ede55-e295-429d-8625-ef8137bec17f</guid>
+<pubDate>Mon, 28 Dec 2026 02:17:42 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
+<title>Six-Year-Old Girl Dies After Fall from Fairground Ride in France</title>
+<description>A six-year-old girl has died following a fall from a ride at La Forêt Magique (Magic Forest) funfair in La Grande-Motte, southern France. The incident occurred on December 27 during a visit with her g...</description>
+<category>Incidents</category>
+<killbait:country>AU</killbait:country>
+<link>https://killbait.com/posts/post/dfb0ef40-ff59-4442-9a61-36ae2f8ff6ba</link>
+<guid>https://killbait.com/posts/post/dfb0ef40-ff59-4442-9a61-36ae2f8ff6ba</guid>
+<pubDate>Mon, 28 Dec 2026 02:15:02 +0100</pubDate>
+<enclosure url="https://images.thenightly.com.au/publication/C-23345355/fe350f02ce7b1335b723c74f2437afda79197583-16x9-x1y0w2446h1376.webp?imwidth=1200" type="image/jpeg" />
+</item>
+<item>
 <title>Senior Citizens&apos; Growing Interest in AI-Generated Micro-Dramas Sparks Concerns Over Screen Time and Well-being</title>
 <description>The article discusses a Singaporean writer&apos;s concern about his father&apos;s habit of watching AI-generated micro-dramas on his smartphone for hours daily. These short, fast-paced dramas, often in Mandarin...</description>
 <category>Technology</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/05b78d1b-3781-49dc-95fe-8135a20a9c4a</guid>
 <pubDate>Mon, 28 Dec 2026 01:15:18 +0100</pubDate>
 <enclosure url="https://static.ffx.io/images/$zoom_0.3737%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_28/t_crop_custom/q_86%2Cf_auto/703b7d65881e3ed100d2c90ce295f68587a87ed5" type="image/jpeg" />
-</item>
-<item>
-<title>Harvard Researchers Challenge Anthropic&apos;s AI-Generated Biological Hypotheses</title>
-<description>Harvard PhD candidate Haoxuan Tang and a team of researchers have identified significant flaws in Anthropic&apos;s &apos;Claude Conjectures,&apos; a catalog of 270 AI-generated biological hypotheses. The team, inclu...</description>
-<category>Artificial intelligence</category>
-<killbait:country>US</killbait:country>
-<link>https://killbait.com/posts/post/c1b17795-4ea7-4533-ad4d-43d7473da06e</link>
-<guid>https://killbait.com/posts/post/c1b17795-4ea7-4533-ad4d-43d7473da06e</guid>
-<pubDate>Mon, 28 Dec 2026 01:13:47 +0100</pubDate>
-<enclosure url="https://futurism.com/wp-content/uploads/2026/12/harvard-scientist-scientific-findings.jpg?quality=85&amp;w=1200" type="image/jpeg" />
-</item>
-<item>
-<title>Modern Cinematography Trends: The Shift to Subdued and Realistic Visual Styles</title>
-<description>The article explores why modern films and TV shows appear increasingly washed out, gloomy, and less vibrant compared to earlier productions. Industry experts, including cinematographers and colourists...</description>
-<category>Media &amp; entertainment</category>
-<killbait:country>AU</killbait:country>
-<link>https://killbait.com/posts/post/c83a60e1-b378-4427-89d8-4b49a20d5249</link>
-<guid>https://killbait.com/posts/post/c83a60e1-b378-4427-89d8-4b49a20d5249</guid>
-<pubDate>Mon, 28 Dec 2026 01:10:01 +0100</pubDate>
-<enclosure url="https://i.guim.co.uk/img/media/041b69c324e01a7d2b0c15d416c95057c3f54200/361_0_3593_2875/master/3593.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=7664a6ec65d5321d77a5552f8b528d0e" type="image/jpeg" />
 </item>
 </channel>
 </rss>
