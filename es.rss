@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Calentamiento estratosférico podría alterar el clima en España en enero de 2027</title>
+<description>Según modelos meteorológicos, entre el 5 y el 12 de enero de 2027, la estratosfera sobre el Ártico experimentará un brusco aumento de temperatura, con posibles temperaturas cercanas a 0 °C. Este fenóm...</description>
+<category>Clima</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/045a0a05-c2a1-4d1a-9685-2102f76b7307</link>
+<guid>https://killbait.com/posts/post/045a0a05-c2a1-4d1a-9685-2102f76b7307</guid>
+<pubDate>Tue, 29 Dec 2026 00:13:49 +0100</pubDate>
+<enclosure url="https://content.nationalgeographic.com.es/medio/2026/12/28/europa-durante-el-extraordinario-invierno-de-2018_98227ed5_2018_261228091333_1200x630.webp" type="image/jpeg" />
+</item>
+<item>
 <title>Al-Qadisiya y FMF expresan condolencias por fallecimiento de Ana Gabriela, esposa de Julián Quiñones</title>
 <description>El futbolista mexicano Julián Quiñones, jugador del equipo saudita Al-Qadisiya, atraviesa un momento de duelo tras confirmarse el fallecimiento de su esposa, Ana Gabriela Amato. El club Al-Qadisiya ex...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/3772eab6-3493-4b0d-9e56-e90cd29f3bdf</guid>
 <pubDate>Mon, 28 Dec 2026 21:20:00 +0100</pubDate>
 <enclosure url="https://upload.wikimedia.org/wikipedia/commons/f/f5/Pivot_area.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
-</item>
-<item>
-<title>Trump anuncia ataque militar a instalaciones cubanas, elevando tensiones con la isla</title>
-<description>El presidente Donald Trump anunció un ataque militar contra instalaciones en La Habana, Cuba, con el objetivo de destruir un supuesto programa de drones y misiles ofensivos. Según Trump, las instalaci...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/7a417fd0-aa69-44ec-9398-2aebd07c5a75</link>
-<guid>https://killbait.com/posts/post/7a417fd0-aa69-44ec-9398-2aebd07c5a75</guid>
-<pubDate>Mon, 28 Dec 2026 21:15:22 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/OZUHXLVII5C4TESKT2RUB7ILAQ.png?auth=9b6d2d6c2c5b56f2a35fb6fc1fc3f2d937be134235060f81d7645318461220f7" type="image/jpeg" />
 </item>
 </channel>
 </rss>
