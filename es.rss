@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Las derechas en España utilizan la &apos;libertad de elección&apos; para privatizar la educación y profundizar en la segregación social</title>
+<description>El artículo analiza cómo las fuerzas políticas de derecha en España, como PP, VOX y Alianza Catalana, promueven la &apos;libertad de elección&apos; en educación como un mecanismo para privatizar el sistema educ...</description>
+<category>Educación</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/1110846b-1773-46cd-9e59-981f327e8839</link>
+<guid>https://killbait.com/posts/post/1110846b-1773-46cd-9e59-981f327e8839</guid>
+<pubDate>Tue, 29 Dec 2026 22:34:01 +0100</pubDate>
+<enclosure url="https://eldiariodelaeducacion.com/porotrapoliticaeducativa/wp-content/uploads/sites/21/2026/12/imgi_59_484371830_18491593528031647_6283890987273025065_n.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>El director de IA de Meta advierte sobre los riesgos de la superinteligencia sin garantías de control humano</title>
 <description>Alexandr Wang, director de IA en Meta, ha expresado preocupación ante la posibilidad de que la superinteligencia artificial llegue sin garantías de seguridad y escape al control humano. Sus declaracio...</description>
 <category>Inteligencia artificial</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/7a1e6f38-c95d-4802-8533-1640e9283935</guid>
 <pubDate>Tue, 29 Dec 2026 20:41:51 +0100</pubDate>
 <enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/39/Metanfetamina_NMR.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
-</item>
-<item>
-<title>Estudiantes de Viena descubren vulnerabilidad crítica en Starlink y reciben 100.000 dólares por su hallazgo</title>
-<description>Dos estudiantes de la Universidad Técnica de Viena, Georg Felber y Johannes Berndorfer, encontraron una vulnerabilidad en las antenas de Starlink que les permitía obtener el control total del disposit...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/dc19ce10-b329-4d45-bd44-e7d3938dde64</link>
-<guid>https://killbait.com/posts/post/dc19ce10-b329-4d45-bd44-e7d3938dde64</guid>
-<pubDate>Tue, 29 Dec 2026 20:35:44 +0100</pubDate>
-<enclosure url="https://images.ecestaticos.com/WbqBvzjCjSZxfzb1Mt0OgmKgqao=/0x0:800x530/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/026/2ea/c7b/0262eac7b1e33b58993386891f27f63d.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
