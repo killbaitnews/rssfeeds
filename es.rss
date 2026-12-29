@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Comunidad cubana en Houston celebra operación militar estadounidense contra Cuba, aunque expertos cuestionan su alcance</title>
+<description>La comunidad cubana en Houston, Texas, celebró el ataque militar de Estados Unidos contra La Habana, reportado en la madrugada del 28 de diciembre de 2026. Grupos se reunieron en un estacionamiento de...</description>
+<category>Política</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/135205d6-b433-4706-8b5a-34c2d647d643</link>
+<guid>https://killbait.com/posts/post/135205d6-b433-4706-8b5a-34c2d647d643</guid>
+<pubDate>Tue, 29 Dec 2026 08:40:02 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/cubanos-en-houston-celebran-ataque-de-estados-unidos-contra-la-habana-212921.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>181.384 españoles en Cuba enfrentan crisis tras bombardeo estadounidense</title>
 <description>El 1 de enero de 2026, 181.384 personas con nacionalidad española residían en Cuba. Esta madrugada, Estados Unidos bombardeó el puerto de La Habana, con amenazas de Trump de un ataque más fuerte si Cu...</description>
 <category>Conflicto</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/a4ed7622-9691-47e5-bdc5-6f656ee95f3d</guid>
 <pubDate>Tue, 29 Dec 2026 05:10:11 +0100</pubDate>
 <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2008_Republican_Primaries_%282024_update%29.png/1280px-2008_Republican_Primaries_%282024_update%29.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>Chessman: De la humildad a la leyenda en la lucha libre mexicana</title>
-<description>Chessman, luchador mexicano, relata en el podcast &apos;Lucha Leyenda&apos; cómo superó una infancia de pobreza y un rechazo inicial por parte de Antonio Peña, figura clave en la lucha libre mexicana. Tras debu...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/880c6a3f-e7c5-4344-8a1b-b449cf74b468</link>
-<guid>https://killbait.com/posts/post/880c6a3f-e7c5-4344-8a1b-b449cf74b468</guid>
-<pubDate>Tue, 29 Dec 2026 05:08:13 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/28/chessman-luchador-vino-abajo-sufrio.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
