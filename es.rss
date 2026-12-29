@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Las rapadas del franquismo: una represión contra mujeres que persiste en la memoria oral</title>
+<description>La práctica del rapado de pelo como forma de represión ejercida por las fuerzas franquistas contra mujeres durante la Guerra Civil española sigue sin ser cuantificada, según un análisis de la Secretar...</description>
+<category>Historia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/8c7def95-5f06-43ce-adbe-ec7ea485d8f6</link>
+<guid>https://killbait.com/posts/post/8c7def95-5f06-43ce-adbe-ec7ea485d8f6</guid>
+<pubDate>Tue, 29 Dec 2026 13:26:27 +0100</pubDate>
+<enclosure url="https://i0.wp.com/efe.com/wp-content/uploads/2026/12/rapadas-franquismo.webp?fit=900%2C557&amp;ssl=1" type="image/jpeg" />
+</item>
+<item>
 <title>El País acusa a Cuba de desear ser invadida por Estados Unidos, según análisis crítico</title>
 <description>El artículo critica la cobertura periodística del diario El País sobre la supuesta amenaza de invasión estadounidense a Cuba. El autor señala que el periódico, al referirse a que los cubanos &apos;están de...</description>
 <category>Periodismo</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/8bc7afab-d110-421e-b983-7c8dd70aa76b</guid>
 <pubDate>Tue, 29 Dec 2026 10:55:03 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/COY4DPVAIRCVRM5DWL3EW6J5UU.jpeg?smart=true&amp;auth=6f185955e36007b45c87966299d973135a3ce12b329329e4f2369096054248fb&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Detención de dos menores por el asesinato de la pianista Rosa Capilla en Vilassar</title>
-<description>Los Mossos d&apos;Esquadra han detenido a dos menores de edad, uno de 17 años y otro aún menor, por el asalto que acabó con la vida de Rosa Capilla, una pianista de 93 años, ocurrido el día de Navidad en V...</description>
-<category>Sucesos</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/690c5b88-ec53-4e7c-b52f-5304694797d4</link>
-<guid>https://killbait.com/posts/post/690c5b88-ec53-4e7c-b52f-5304694797d4</guid>
-<pubDate>Tue, 29 Dec 2026 10:51:22 +0100</pubDate>
-<enclosure url="https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/12/28/6b32dab1e7ac9.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
