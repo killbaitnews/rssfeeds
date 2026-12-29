@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Frente frío traerá temperaturas de -15°C y lluvias en 12 estados este martes</title>
+<description>El Servicio Meteorológico Nacional pronostica temperaturas extremas de hasta -15°C en dos entidades y lluvias en 12 estados de México para este martes 29 de diciembre. Las zonas serranas de Chihuahua ...</description>
+<category>Clima</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/678dab18-8658-42ef-b891-80dd95f2529a</link>
+<guid>https://killbait.com/posts/post/678dab18-8658-42ef-b891-80dd95f2529a</guid>
+<pubDate>Tue, 29 Dec 2026 17:30:01 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/imagen-2026-12-29t004234.626-004242.png" type="image/jpeg" />
+</item>
+<item>
 <title>Óscar Puente comparte vídeo con insultos contra Sánchez para cuestionar la postura de la derecha en favor de la concordia</title>
 <description>El periodista Óscar Puente ha compartido un vídeo en redes sociales que recopila diversas expresiones ofensivas dirigidas al presidente del Gobierno, Pedro Sánchez, por parte de figuras políticas y te...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/692d5179-2a03-4a0a-925d-19dbb1e6295f</guid>
 <pubDate>Tue, 29 Dec 2026 14:50:28 +0100</pubDate>
 <enclosure url="https://documentalismomemorialistayrepublicano.wordpress.com/wp-content/uploads/2019/10/antonio-blas-canales-gonzalez-word-press-2.png" type="image/jpeg" />
-</item>
-<item>
-<title>Mamdani condena ataque militar estadounidense a Cuba y exige cesar operaciones</title>
-<description>El alcalde de Nueva York, Zohran Mamdani, ha condenado el ataque militar de Estados Unidos contra Cuba, calificándolo como un acto de guerra y violación del derecho internacional. Tras reunirse con el...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/58a019dc-197f-41e2-ac8c-f3aec6b4d881</link>
-<guid>https://killbait.com/posts/post/58a019dc-197f-41e2-ac8c-f3aec6b4d881</guid>
-<pubDate>Tue, 29 Dec 2026 14:44:37 +0100</pubDate>
-<enclosure url="https://eldiariony.com/wp-content/uploads/sites/2/2026/12/Mamdani-condena-el-ataque-de-EE.UU_.-contra-Cuba-y-exige-a-Trump-frenar-la-ofensiva-AP26343052307409.jpg?w=1200" type="image/jpeg" />
 </item>
 </channel>
 </rss>
