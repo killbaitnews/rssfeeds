@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Trump critica a Macron por intervenir en el ataque estadounidense a Cuba, afirmando que no es asunto de Francia</title>
+<description>El presidente de Estados Unidos, Donald Trump, ha respondido duramente al presidente francés Emmanuel Macron, quien criticó la legalidad del ataque norteamericano contra Cuba. Trump, en redes sociales...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/eb5b05ff-d0ef-4f20-a861-01e18f6eaf91</link>
+<guid>https://killbait.com/posts/post/eb5b05ff-d0ef-4f20-a861-01e18f6eaf91</guid>
+<pubDate>Tue, 29 Dec 2026 06:37:49 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261228200542_1200.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Sony actualiza política de privacidad de PlayStation para entrenar IA con datos de usuarios sin opción de desactivación</title>
 <description>Sony ha actualizado su política de privacidad de PlayStation, permitiendo explícitamente el uso de datos personales de los jugadores para entrenar modelos de inteligencia artificial (IA). La empresa j...</description>
 <category>Inteligencia artificial</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/3374fbaa-2dcc-4ef9-8808-6761048fe52c</guid>
 <pubDate>Tue, 29 Dec 2026 03:32:15 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/RZHXEXTQNFBX5G4VE5XXLI2ZS4.jpg?smart=true&amp;auth=3b16e6cc056608a46cdcc5a7dc7863f21b81ea81e3d36cdf88b49274a6d4f154&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Claudia Sheinbaum comparte video corriendo con &apos;Oye, mi amor&apos; de Maná en redes sociales</title>
-<description>La presidenta de México, Claudia Sheinbaum, compartió un video en sus redes sociales el 26 de diciembre de 2026, en el que aparece corriendo mientras se escucha la canción &apos;Oye, mi amor&apos; de Maná. En e...</description>
-<category>Música</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/4716e2a4-eae0-42e4-8ec1-e1768bd97736</link>
-<guid>https://killbait.com/posts/post/4716e2a4-eae0-42e4-8ec1-e1768bd97736</guid>
-<pubDate>Tue, 29 Dec 2026 03:10:03 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/XKBDXDJD2FF2HGBEP2HDA3VNG4.jpg?smart=true&amp;auth=fdb5a58adea529ec663f804558826f90dc637fc23c444e9d86e29e553d12852e&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
