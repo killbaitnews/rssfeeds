@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Trump justifica ataque militar a Cuba con argumentos cuestionados</title>
+<description>El artículo analiza el ataque militar de Estados Unidos a Cuba el 28 de diciembre de 2026, ordenado por Donald Trump, quien lo justificó como una respuesta a una supuesta amenaza militar cubana. El au...</description>
+<category>Política</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/5587b49d-655d-4309-8918-e9b739e067d3</link>
+<guid>https://killbait.com/posts/post/5587b49d-655d-4309-8918-e9b739e067d3</guid>
+<pubDate>Tue, 29 Dec 2026 20:58:04 +0100</pubDate>
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Adela_Hern%C3%A1ndez.jpg/1280px-Adela_Hern%C3%A1ndez.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
+</item>
+<item>
 <title>Congreso de España regresa al uso generalizado del castellano tras polémica lingüística</title>
 <description>El artículo analiza la decisión de la presidenta del Congreso, Cayetana Álvarez de Toledo, de acabar con el uso de lenguas cooficiales en el Parlamento, lo que ha generado reacciones de partidos como ...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/005caa44-6a95-4729-ba1d-765b94eee062</guid>
 <pubDate>Tue, 29 Dec 2026 17:02:34 +0100</pubDate>
 <enclosure url="https://i.blogs.es/d5a26e/multitarea/840_560.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Ley protege cinco tradiciones mexicanas, incluida la tauromaquia, tras años de lucha</title>
-<description>La Ley General en Materia de Bienestar, Cuidado y Protección de los Animales ha reconocido cinco tradiciones mexicanas —tauromaquia, gallística, charrería, jaripeo y cabalgatas— como parte de la cultu...</description>
-<category>Cultura</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/4bf8f078-bfb5-4775-80e9-a60bc953b2ad</link>
-<guid>https://killbait.com/posts/post/4bf8f078-bfb5-4775-80e9-a60bc953b2ad</guid>
-<pubDate>Tue, 29 Dec 2026 16:50:51 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/BERBVL2CKBGDHM26LGONIFZB4M.jpg?smart=true&amp;auth=f5d37c39158cb9f444dc617d4480ff0dcced8e0e030b79d1216ff59cc4f8ce4c&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
