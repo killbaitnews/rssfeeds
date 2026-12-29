@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Software espía israelí Candiru se distribuye a través de anuncios digitales en España y afecta a instituciones internacionales</title>
+<description>Un software espía israelí llamado Candiru, utilizado previamente contra políticos catalanes, se ha propagado mediante anuncios &apos;online&apos; que alcanzan a España. Según investigaciones de Citizen Lab y Co...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/1c9ae617-cf48-47a7-87f3-1a953ffc1f1e</link>
+<guid>https://killbait.com/posts/post/1c9ae617-cf48-47a7-87f3-1a953ffc1f1e</guid>
+<pubDate>Tue, 29 Dec 2026 21:28:14 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+</item>
+<item>
 <title>Monterrey ofrece descuentos del 15% a 22.5% por pago anticipado del predial en 2027</title>
 <description>El Gobierno Municipal de Monterrey anunció descuentos para el pago anticipado del predial durante los primeros meses de 2027. Los contribuyentes que paguen entre el 1 y el 5 de febrero obtendrán un 15...</description>
 <category>Actualidad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/95fc4bf6-148c-49e1-91f9-8ff19a5e55b1</guid>
 <pubDate>Tue, 29 Dec 2026 19:10:39 +0100</pubDate>
 <enclosure url="https://live.staticflickr.com/8226/8424941030_98ee9382ac_b.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Tres activistas de Rebelión Científica absueltos tras protesta pacífica con zumo de remolacha frente a Delegación de Gobierno en Barcelona</title>
-<description>El juez ha absuelto a tres activistas de Rebelión Científica que fueron juzgados por arrojar zumo de remolacha en la fachada de la Delegación del Gobierno en Barcelona en abril de 2023. La Fiscalía ha...</description>
-<category>Cambio climático</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/53cbbe8e-35f7-463a-b84a-cbf5673c7440</link>
-<guid>https://killbait.com/posts/post/53cbbe8e-35f7-463a-b84a-cbf5673c7440</guid>
-<pubDate>Tue, 29 Dec 2026 18:47:05 +0100</pubDate>
-<enclosure url="https://www.elsaltodiario.com/uploads/fotos/rs600/631750f5/concentracionrebelion_general.jpg?v=63965760092" type="image/jpeg" />
 </item>
 </channel>
 </rss>
