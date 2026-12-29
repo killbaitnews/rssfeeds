@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Sheinbaum destaca avances en seguridad y salud durante su conferencia mañanera</title>
+<description>La presidenta Claudia Sheinbaum Pardo realizó su conferencia mañanera del 29 de diciembre de 2026 en el Salón de Tesorería del Palacio Nacional. Abordó temas clave como la cooperación en seguridad con...</description>
+<category>Politica</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/f8436875-543d-4ce0-a52d-133ec5c46be7</link>
+<guid>https://killbait.com/posts/post/f8436875-543d-4ce0-a52d-133ec5c46be7</guid>
+<pubDate>Tue, 29 Dec 2026 21:45:00 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/lunes-070018.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Software espía israelí Candiru se distribuye a través de anuncios digitales en España y afecta a instituciones internacionales</title>
 <description>Un software espía israelí llamado Candiru, utilizado previamente contra políticos catalanes, se ha propagado mediante anuncios &apos;online&apos; que alcanzan a España. Según investigaciones de Citizen Lab y Co...</description>
 <category>Ciberseguridad</category>
@@ -13,7 +23,7 @@
 <link>https://killbait.com/posts/post/1c9ae617-cf48-47a7-87f3-1a953ffc1f1e</link>
 <guid>https://killbait.com/posts/post/1c9ae617-cf48-47a7-87f3-1a953ffc1f1e</guid>
 <pubDate>Tue, 29 Dec 2026 21:28:14 +0100</pubDate>
-<enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Criptografos_01_by-dpc.jpg/1280px-Criptografos_01_by-dpc.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 <item>
 <title>Monterrey ofrece descuentos del 15% a 22.5% por pago anticipado del predial en 2027</title>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/2282b1ca-654b-4a4d-8753-7cd583907401</guid>
 <pubDate>Tue, 29 Dec 2026 19:13:02 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/proyecto-nuevo-2026-10-05t070042.122-070351.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Consejo de Seguridad de la ONU exige moderación tras ataque estadounidense a astillero militar en Cuba</title>
-<description>El secretario general de la ONU, António Guterres, instó a la moderación tras un ataque de Estados Unidos contra un astillero militar en La Habana, capital de Cuba, durante una reunión de emergencia d...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/95fc4bf6-148c-49e1-91f9-8ff19a5e55b1</link>
-<guid>https://killbait.com/posts/post/95fc4bf6-148c-49e1-91f9-8ff19a5e55b1</guid>
-<pubDate>Tue, 29 Dec 2026 19:10:39 +0100</pubDate>
-<enclosure url="https://live.staticflickr.com/8226/8424941030_98ee9382ac_b.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
