@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Eslovaquia condena ataque estadounidense a Cuba y exige que UE identifique a EEUU como responsable</title>
+<description>El Gobierno de Eslovaquia ha condenado de forma inequívoca los ataques de Estados Unidos contra Cuba, destacando que el comunicado de la Unión Europea no identificó a Washington como responsable de vi...</description>
+<category>Política</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c0ef492a-0bd0-4d0c-8cd0-3766be8293dd</link>
+<guid>https://killbait.com/posts/post/c0ef492a-0bd0-4d0c-8cd0-3766be8293dd</guid>
+<pubDate>Tue, 29 Dec 2026 20:07:23 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261229172431_1200.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Autoridades mexicanas detienen a estadunidense buscado por agresión sexual en Kentucky</title>
+<description>Elementos de la Secretaría de Seguridad y Protección Ciudadana (SSPC) y del Instituto Nacional de Migración (INM) detuvieron en Ecatepec, Estado de México, a un ciudadano estadunidense con una orden d...</description>
+<category>Criminalidad</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/cbd71ce1-70c4-4920-9c87-3e91575ee046</link>
+<guid>https://killbait.com/posts/post/cbd71ce1-70c4-4920-9c87-3e91575ee046</guid>
+<pubDate>Tue, 29 Dec 2026 19:54:04 +0100</pubDate>
+<enclosure url="http://images-assets.nasa.gov/image/SL3-88-0053/SL3-88-0053~large.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>OEA evita condenar ataque estadounidense a Cuba y exhorta a diálogo y moderación</title>
 <description>La Organización de los Estados Americanos (OEA) no condenó el ataque militar de Estados Unidos contra instalaciones cubanas en el puerto de La Habana, en lugar de usar el término &apos;ataque&apos;, el secretar...</description>
 <category>Política</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/2234136d-7296-4a8d-8123-afeb3db2ed05</guid>
 <pubDate>Tue, 29 Dec 2026 16:14:30 +0100</pubDate>
 <enclosure url="https://estaticos-cdn.prensaiberica.es/clip/2a22e881-1255-434b-9aab-7476f4761200_16-9-discover-aspect-ratio_default_1548644.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El principio de indeterminación de Heisenberg y su relación con el análisis de Fourier en la física cuántica</title>
-<description>El artículo explora la conexión entre el principio de indeterminación de Heisenberg y el análisis de Fourier, mostrando que la fórmula de Heisenberg es matemáticamente equivalente al límite de Fourier...</description>
-<category>Ciencia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/70c3df8d-008d-4242-be65-cae86e321bf2</link>
-<guid>https://killbait.com/posts/post/70c3df8d-008d-4242-be65-cae86e321bf2</guid>
-<pubDate>Tue, 29 Dec 2026 16:08:36 +0100</pubDate>
-<enclosure url="https://www.ciencia-explicada.com/images/og/heisenberg-fourier-y-el-ancho-de-banda-del-universo.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Estudio alerta de que los sistemas naturales que mitigaban el impacto humano en el planeta están colapsando</title>
-<description>Un estudio publicado en la revista Ambio por investigadores del Museo Nacional de Ciencias Naturales (MNCN-CSIC) y de la Universidad Nacional Autónoma de México (UNAM) advierte que los procesos natura...</description>
-<category>Cambio climático</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ef563525-11b5-48fd-993b-12a115c937c1</link>
-<guid>https://killbait.com/posts/post/ef563525-11b5-48fd-993b-12a115c937c1</guid>
-<pubDate>Tue, 29 Dec 2026 16:02:27 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Pasto_Marino_01.jpg/1280px-Pasto_Marino_01.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
