@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Ingenieros valencianos crean una plataforma digital para anticipar inundaciones y proteger infraestructuras</title>
+<description>La Universitat Politècnica de València ha desarrollado PGTEC, una plataforma digital que integra datos meteorológicos y modelos hidráulicos para simular el comportamiento del agua en caso de desbordam...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/06494d34-c3b7-4be6-992c-76b95a64510b</link>
+<guid>https://killbait.com/posts/post/06494d34-c3b7-4be6-992c-76b95a64510b</guid>
+<pubDate>Tue, 29 Dec 2026 23:02:36 +0100</pubDate>
+<enclosure url="https://ecoinventos.com/wp-content/uploads/2026/12/gemelo-digital-upv-prediccion-inundaciones-barrancos.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Muflones, lobos y desequilibrios ecológicos: el debate sobre la gestión de la fauna en Andalucía</title>
 <description>&lt;article&gt;&lt;p&gt;La introducción del muflón en España con fines cinegéticos y la desaparición del lobo en buena parte de determinados territorios centran una reflexión sobre los desequilibrios que pueden p...</description>
 <category>Medio ambiente</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/f8436875-543d-4ce0-a52d-133ec5c46be7</guid>
 <pubDate>Tue, 29 Dec 2026 21:45:00 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/lunes-070018.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Software espía israelí Candiru se distribuye a través de anuncios digitales en España y afecta a instituciones internacionales</title>
-<description>Un software espía israelí llamado Candiru, utilizado previamente contra políticos catalanes, se ha propagado mediante anuncios &apos;online&apos; que alcanzan a España. Según investigaciones de Citizen Lab y Co...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/1c9ae617-cf48-47a7-87f3-1a953ffc1f1e</link>
-<guid>https://killbait.com/posts/post/1c9ae617-cf48-47a7-87f3-1a953ffc1f1e</guid>
-<pubDate>Tue, 29 Dec 2026 21:28:14 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Criptografos_01_by-dpc.jpg/1280px-Criptografos_01_by-dpc.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
