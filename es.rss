@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Tres activistas de Rebelión Científica absueltos tras protesta pacífica con zumo de remolacha frente a Delegación de Gobierno en Barcelona</title>
+<description>El juez ha absuelto a tres activistas de Rebelión Científica que fueron juzgados por arrojar zumo de remolacha en la fachada de la Delegación del Gobierno en Barcelona en abril de 2023. La Fiscalía ha...</description>
+<category>Cambio climático</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/53cbbe8e-35f7-463a-b84a-cbf5673c7440</link>
+<guid>https://killbait.com/posts/post/53cbbe8e-35f7-463a-b84a-cbf5673c7440</guid>
+<pubDate>Tue, 29 Dec 2026 18:47:05 +0100</pubDate>
+<enclosure url="https://www.elsaltodiario.com/uploads/fotos/rs600/631750f5/concentracionrebelion_general.jpg?v=63965760092" type="image/jpeg" />
+</item>
+<item>
 <title>El placer de la lectura: un viaje a través de los siglos con los grandes pensadores</title>
 <description>El artículo, firmado por Luis Artigue, conocido como &apos;El Bibliópata&apos;, reflexiona sobre la importancia de la lectura como medio para conectar con figuras históricas y filosóficas. El autor, que se desc...</description>
 <category>Literatura</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/8b49851b-1fa6-4358-853b-fd05c316aff8</guid>
 <pubDate>Tue, 29 Dec 2026 14:50:56 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/28/stephen-curry-abandona-cancha-cojeando.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Miles de cubanos se concentran en La Habana tras bombardeo estadounidense en base militar</title>
-<description>Miles de cubanos se manifestaron en La Habana en respuesta al ataque aéreo realizado por Estados Unidos en una base militar de las fuerzas armadas cubanas en la bahía habanera, ocurrido en la madrugad...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/6d3a7d66-f078-4eea-8cf1-12c405c5cc11</link>
-<guid>https://killbait.com/posts/post/6d3a7d66-f078-4eea-8cf1-12c405c5cc11</guid>
-<pubDate>Tue, 29 Dec 2026 14:50:43 +0100</pubDate>
-<enclosure url="https://imagenes.elpais.com/resizer/v2/RGU47D5WJFPOBIZ4LBDI5ESQNA.jpg?auth=8c6fe88f04de000b5cb743c2fcd8ea6144c5b7cecd69c97d120c5215a898006f&amp;width=1200" type="image/jpeg" />
 </item>
 </channel>
 </rss>
