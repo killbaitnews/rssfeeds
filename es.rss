@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Netanyahu se niega a dejar la residencia del primer ministro de Israel hasta finalizar las obras en su vivienda particular</title>
+<description>El ex primer ministro israelí Benjamin Netanyahu se niega a abandonar la residencia oficial en Jerusalén, donde vive con su esposa Sara, según informó i24NEWS. Según un acuerdo con el primer ministro ...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/e0a4f764-9214-44c9-afef-22059562caaf</link>
+<guid>https://killbait.com/posts/post/e0a4f764-9214-44c9-afef-22059562caaf</guid>
+<pubDate>Tue, 29 Dec 2026 10:03:29 +0100</pubDate>
+<enclosure url="https://cdn.i24news.tv/uploads/00/6f/7d/4d/b9/bf/2a/74/c2/e8/30/6b/f6/3b/6e/a3/006f7d4db9bf2a74c2e8306bf63b6ea3.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>México se suma a las protestas internacionales contra los bombardeos estadounidenses en Cuba</title>
+<description>Cientos de manifestantes se reunieron frente a la Embajada de Estados Unidos en Ciudad de México para protestar contra los ataques militares de Washington en Cuba. Los participantes, entre ellos activ...</description>
+<category>Politica</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/55e99db8-9076-42e9-b392-66bca3ced071</link>
+<guid>https://killbait.com/posts/post/55e99db8-9076-42e9-b392-66bca3ced071</guid>
+<pubDate>Tue, 29 Dec 2026 10:00:07 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/28/personas-participan-manifestacion-intervencion-militar.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Manifestaciones globales rechazan ataque militar estadounidense a Cuba</title>
 <description>Organizaciones sociales, sindicatos y estudiantes realizaron manifestaciones masivas en ciudades de América, Europa y Estados Unidos para rechazar las acciones militares estadounidenses contra Cuba. L...</description>
 <category>Política</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/6f681478-7f36-4815-b1b4-19f5c53c759f</guid>
 <pubDate>Tue, 29 Dec 2026 07:02:07 +0100</pubDate>
 <enclosure url="https://e01-phantom-elmundo.uecdn.es/9b1aeaa6106d78eb4b52ec947c4a275d/crop/20x0/938x612/f/webp/assets/multimedia/imagenes/2026/11/03/17937004351905.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El &apos;Señor de las Nieves&apos; y su influencia en la moda edo de los cristales de nieve</title>
-<description>La revista niponica No.17 explora la fascinación histórica por los cristales de nieve en el Japón del periodo Edo (1603-1868), centrándose en Doi Toshitsura, quien estudió los cristales bajo microscop...</description>
-<category>Historia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/9eec8d4c-40f7-47ba-a98e-57e7653a6a46</link>
-<guid>https://killbait.com/posts/post/9eec8d4c-40f7-47ba-a98e-57e7653a6a46</guid>
-<pubDate>Tue, 29 Dec 2026 07:01:55 +0100</pubDate>
-<enclosure url="http://images-assets.nasa.gov/image/NHQ20260327_admin_0009/NHQ20260327_admin_0009~large.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El Día de los Santos Inocentes: Origen bíblico y evolución de la tradición de bromas</title>
-<description>El Día de los Santos Inocentes, celebrado cada 28 de diciembre, tiene un origen bíblico ligado a la persecución ordenada por el rey Herodes contra los niños menores de dos años en Belén, con el objeti...</description>
-<category>Religión</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/f6b6ece3-9965-4e60-be5b-5d15f53323c2</link>
-<guid>https://killbait.com/posts/post/f6b6ece3-9965-4e60-be5b-5d15f53323c2</guid>
-<pubDate>Tue, 29 Dec 2026 07:00:00 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/IO5UK23LLRBENFXBO7JFK4NQ5A.png?auth=a476e88c731f4f68b606b3eb5ed38778b00eecc8a529b12f0e31eafbd738a717" type="image/jpeg" />
 </item>
 </channel>
 </rss>
