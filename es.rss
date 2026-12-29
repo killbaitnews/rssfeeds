@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Japón ejecuta a Satoshi Uematsu, autor de la matanza en Sagamihara de 2016, y a otro reo</title>
+<description>Japón ejecutó el 28 de diciembre de 2026 a dos reos, entre ellos Satoshi Uematsu, responsable de la matanza de 19 personas con discapacidad en una residencia de Sagamihara en 2016. Uematsu, de 36 años...</description>
+<category>Criminalidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/a5035560-7ebf-42f3-8a62-a45e34cb8fe2</link>
+<guid>https://killbait.com/posts/post/a5035560-7ebf-42f3-8a62-a45e34cb8fe2</guid>
+<pubDate>Tue, 29 Dec 2026 08:57:31 +0100</pubDate>
+<enclosure url="https://static.dw.com/image/19429704_6.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Comunidad cubana en Houston celebra operación militar estadounidense contra Cuba, aunque expertos cuestionan su alcance</title>
 <description>La comunidad cubana en Houston, Texas, celebró el ataque militar de Estados Unidos contra La Habana, reportado en la madrugada del 28 de diciembre de 2026. Grupos se reunieron en un estacionamiento de...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/dc2b10e4-da3e-499d-aef8-c88978373b2c</guid>
 <pubDate>Tue, 29 Dec 2026 05:55:06 +0100</pubDate>
 <enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/jorge-ortiz-de-pinedo-180943.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Unión Europea expresa preocupación por ataque estadounidense a Cuba sin condenar a Washington</title>
-<description>La Unión Europea emitió un comunicado conjunto en el que expresa su &apos;preocupación por la acción militar contra Cuba&apos; pero evita condenar explícitamente a Estados Unidos, con la excepción de Eslovaquia...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/a4ed7622-9691-47e5-bdc5-6f656ee95f3d</link>
-<guid>https://killbait.com/posts/post/a4ed7622-9691-47e5-bdc5-6f656ee95f3d</guid>
-<pubDate>Tue, 29 Dec 2026 05:10:11 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/2008_Republican_Primaries_%282024_update%29.png/1280px-2008_Republican_Primaries_%282024_update%29.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
