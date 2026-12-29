@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Winter Storm Leaves Over 100,000 Quebec Homes Without Power, Public Transit Affected</title>
+<description>A severe winter storm has left more than 100,000 households in Quebec without power, according to recent reports. The storm has also disrupted the REM (Réseau express métropolitain) public transit ser...</description>
+<category>Weather</category>
+<killbait:country>CA</killbait:country>
+<link>https://killbait.com/posts/post/2ea0d860-363a-4f6b-be54-0abf829e9b87</link>
+<guid>https://killbait.com/posts/post/2ea0d860-363a-4f6b-be54-0abf829e9b87</guid>
+<pubDate>Tue, 29 Dec 2026 15:27:43 +0100</pubDate>
+<enclosure url="https://www.ctvnews.ca/resizer/v2/GRQD2RC7JNEQXPJ2YR5IVLKOTQ.jpg?smart=true&amp;auth=afd9b890185fdd1b316bd2bb27f6b2155806d5ba53b49576ab5e12f51bef49a9&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
+<title>Multiple Singapore Entities Targeted in Series of Cyberattacks Involving Data Breaches and Unauthorized Transfers</title>
+<description>Singapore has experienced a surge in cyberattacks, including data breaches and unauthorized fund transfers, affecting multiple organizations. Singapore Pools reported nearly half a million customer re...</description>
+<category>Technology</category>
+<killbait:country>SG</killbait:country>
+<link>https://killbait.com/posts/post/6fcddade-cdcc-474e-a1b4-21a3d8de2eea</link>
+<guid>https://killbait.com/posts/post/6fcddade-cdcc-474e-a1b4-21a3d8de2eea</guid>
+<pubDate>Tue, 29 Dec 2026 15:22:57 +0100</pubDate>
+<enclosure url="https://cassette.sphdigital.com.sg/image/businesstimes/58faea7bc8e563091096c3d2bc804e77a3a03efc325daebce63fc91fd417e301?t=og&amp;f=webp&amp;w=240" type="image/jpeg" />
+</item>
+<item>
 <title>Housing Completion Surge Hides Future Supply Challenges in Ireland</title>
 <description>Ireland&apos;s housing sector has seen a rise in completions, with 36,284 homes built in 2024, exceeding forecasts. However, concerns persist about future supply as the government abandoned annual targets,...</description>
 <category>Government &amp; policy</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/ace0ea06-65b1-470a-9793-29abbb94271b</guid>
 <pubDate>Tue, 29 Dec 2026 14:14:51 +0100</pubDate>
 <enclosure url="https://www.rawstory.com/media-library/image.jpg?id=69030332&amp;width=1200&amp;height=600&amp;coordinates=0%2C67%2C0%2C68" type="image/jpeg" />
-</item>
-<item>
-<title>Ireland Faces Increasing Climate Extremes, Scientists Warn</title>
-<description>Scientists from Maynooth University, through the WASITUS project, warn that Ireland must prepare for more frequent and severe extreme weather events, including heatwaves, heavy rainfall, and summer dr...</description>
-<category>Environment</category>
-<killbait:country>IE</killbait:country>
-<link>https://killbait.com/posts/post/cd73d8f3-7624-403f-91f1-df67ee388cf0</link>
-<guid>https://killbait.com/posts/post/cd73d8f3-7624-403f-91f1-df67ee388cf0</guid>
-<pubDate>Tue, 29 Dec 2026 13:58:31 +0100</pubDate>
-<enclosure url="https://www.siliconrepublic.com/wp-content/uploads/2025/11/winter_storm_dublin_bay.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>New Stratus Energy Gains Majority Control in Venezuelan Oil Assets</title>
-<description>Canadian oil and gas producer New Stratus Energy has secured majority stakes in two upstream oil contracts in Venezuela, operating brownfield assets in the Eastern Basin with a Venezuelan operator und...</description>
-<category>Business</category>
-<killbait:country>CA</killbait:country>
-<link>https://killbait.com/posts/post/234050b8-ba01-4766-87b7-0d81f4787548</link>
-<guid>https://killbait.com/posts/post/234050b8-ba01-4766-87b7-0d81f4787548</guid>
-<pubDate>Tue, 29 Dec 2026 13:57:45 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Deepwater_Horizon_oil_spill_-_May_24%2C_2010.jpg/1280px-Deepwater_Horizon_oil_spill_-_May_24%2C_2010.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
