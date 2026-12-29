@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Exembajador mexicano analiza ataque estadounidense a Cuba como estrategia política</title>
+<description>El exembajador de México en Cuba, Ricardo Pascoe, considera que el ataque aéreo realizado por Estados Unidos contra la isla caribeña no constituye una invasión, sino una acción para presionar a Cuba a...</description>
+<category>Política</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/f1acb95b-099c-4478-aa24-49187e1359b6</link>
+<guid>https://killbait.com/posts/post/f1acb95b-099c-4478-aa24-49187e1359b6</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/imagen-024135.png" type="image/jpeg" />
+</item>
+<item>
 <title>Ataque estadounidense a Cuba genera cierre de espacio aéreo y cancelaciones masivas en región</title>
 <description>El ataque armado de Estados Unidos contra un astillero naval cubano provocó el cierre del espacio aéreo controlado por Cuba, lo que generó cancelaciones masivas de vuelos hacia y desde la isla, así co...</description>
 <category>Conflicto</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/3541da16-58c9-45fe-8857-3088ac578950</guid>
 <pubDate>Tue, 29 Dec 2026 09:27:30 +0100</pubDate>
 <enclosure url="https://pbs.twimg.com/amplify_video_thumb/2137267586685636608/img/JzIbZdGMAd6vn_Te.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Ataque estadounidense a instalaciones cubanas desata críticas y memes en redes sociales</title>
-<description>El ataque militar de Estados Unidos contra instalaciones militares y un astillero naval en La Habana, realizado durante la madrugada del 28 de diciembre, generó una crisis diplomática y una ola de rea...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/07e811a4-6165-4a80-b710-466bb89a3b0f</link>
-<guid>https://killbait.com/posts/post/07e811a4-6165-4a80-b710-466bb89a3b0f</guid>
-<pubDate>Tue, 29 Dec 2026 09:10:04 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/F2Y2W45LOJA2BIW3AFW5562OBY.jpg?auth=904c3a1aaff2c16d3dbff03309a50d89687812515a80aee33e33227b12aef4b5" type="image/jpeg" />
 </item>
 </channel>
 </rss>
