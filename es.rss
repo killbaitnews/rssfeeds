@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Alex Karp y Palantir: La visión de un filósofo que busca sustituir la democracia por un Estado militar algorítmico</title>
+<description>El artículo analiza la figura de Alex Karp, CEO de Palantir, y su libro &apos;La república tecnológica&apos;, en el que propone fusionar Silicon Valley con el Pentágono para crear un Estado militar algorítmico....</description>
+<category>Filosofía</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/2d8dcd35-610b-43b1-845a-0677c11520d8</link>
+<guid>https://killbait.com/posts/post/2d8dcd35-610b-43b1-845a-0677c11520d8</guid>
+<pubDate>Thu, 31 Dec 2026 00:33:15 +0100</pubDate>
+<enclosure url="https://revistapacto.com/wp-content/uploads/2026/12/images-17.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Grupo especial &apos;Los Murciélagos&apos; refuerza seguridad en Mazatlán tras 26 homicidios en 72 horas</title>
 <description>Mazatlán enfrenta una grave crisis de seguridad tras registrar 26 homicidios en las últimas 72 horas, incluyendo 11 mujeres, 2 niñas y una adolescente. El gobierno federal despliegó 3 mil elementos de...</description>
 <category>Criminalidad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/60ec190d-9548-450b-a83b-5e8de244a735</guid>
 <pubDate>Wed, 30 Dec 2026 22:40:08 +0100</pubDate>
 <enclosure url="https://static.eldiario.es/clip/97c6dc20-17e9-4154-bae2-e4811ab00a90_facebook-aspect-ratio-1200-675_default_0_x623y115.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Cibercriminalidad alcanza el 20,2% de los delitos registrados en España en los primeros nueve meses de 2026</title>
-<description>Según el Balance de Criminalidad del Ministerio del Interior, la cibercriminalidad representó el 20,2% de las infracciones penales registradas en España entre enero y septiembre de 2026, lo que equiva...</description>
-<category>Criminalidad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/9cbb66f8-1b60-4f5b-8e95-38f5bfcf58f2</link>
-<guid>https://killbait.com/posts/post/9cbb66f8-1b60-4f5b-8e95-38f5bfcf58f2</guid>
-<pubDate>Wed, 30 Dec 2026 22:33:23 +0100</pubDate>
-<enclosure url="https://electomania.es/wp-content/uploads/2026/12/ciberdelincuencia-espana-portales-movil-candado-datamania-1200x630.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
