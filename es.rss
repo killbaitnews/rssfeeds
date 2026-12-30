@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Trump reúne a líderes latinoamericanos para defender bombardeo de La Habana ante amenaza castrista</title>
+<description>Donald Trump se reunió en Mar-a-Lago con representantes de catorce países de América Latina y el Caribe, donde defendió la necesidad de bombardear el puerto de La Habana, argumentando que el régimen c...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/19d96eef-3fd6-44d2-9f9f-f670d554dd14</link>
+<guid>https://killbait.com/posts/post/19d96eef-3fd6-44d2-9f9f-f670d554dd14</guid>
+<pubDate>Wed, 30 Dec 2026 06:57:26 +0100</pubDate>
+<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/28/1522179873-klVH--1200x630@diario_abc.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Trump vincula la intervención en Cuba con el caso Epstein, según análisis de medios</title>
 <description>El artículo analiza las declaraciones del expresidente Donald Trump sobre Cuba, sugiriendo que su interés en la isla podría estar relacionado con el caso del multimillonario Jeffrey Epstein. El texto ...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ca37179d-d9e2-4e2b-9fe2-a5b8cf4674e9</guid>
 <pubDate>Wed, 30 Dec 2026 04:33:27 +0100</pubDate>
 <enclosure url="https://efe.com/wp-content/uploads/2026/12/lenguas-cooficiales-congreso.webp" type="image/jpeg" />
-</item>
-<item>
-<title>Fiscalía busca a conductor de InDrive desaparecido en CDMX tras última comunicación en Zumpango</title>
-<description>La Fiscalía General de Justicia de la Ciudad de México (FGJCDMX) busca a Luis Santiago Cortés Guzmán, de 35 años, quien fue reportado como desaparecido después de que se le viera por última vez en la ...</description>
-<category>Sucesos</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/e3b85863-d5fa-405b-95cc-51382bdad379</link>
-<guid>https://killbait.com/posts/post/e3b85863-d5fa-405b-95cc-51382bdad379</guid>
-<pubDate>Wed, 30 Dec 2026 04:30:26 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/LGB4TFZQNVHZJGSZMXBSN3U35U.jpg?smart=true&amp;auth=d43ae78ced7603eb5cd0937c08a4010fe0550b259bfce284ccd51eeb7333d1ae&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
