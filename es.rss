@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El Tribunal Supremo archiva denuncia contra Sánchez por supuesta amnistía en relación con Puigdemont</title>
+<description>El Tribunal Supremo ha decidido archivar la denuncia presentada por el colectivo Manos Limpias contra el presidente del Gobierno en funciones Pedro Sánchez, relacionada con las revelaciones del expres...</description>
+<category>Justicia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/d150de0f-4e44-429c-a542-dd6d8b488e62</link>
+<guid>https://killbait.com/posts/post/d150de0f-4e44-429c-a542-dd6d8b488e62</guid>
+<pubDate>Wed, 30 Dec 2026 19:55:00 +0100</pubDate>
+<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/files/fp/uploads/imagenes/2026/12/30/6b351e74a9c247-18119947.r_d.1155-464-10003.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Cineteca Nacional presenta programación especial para el Día de Reyes con películas de Studio Ghibli y &apos;Look Back&apos;</title>
 <description>La Cineteca Nacional, organizada por la Secretaría de Cultura, anunció una programación especial para el 6 de enero de 2027, Día de Reyes. La iniciativa incluye siete películas en sus tres sedes en la...</description>
 <category>Cine</category>
@@ -195,16 +205,6 @@
 <guid>https://killbait.com/posts/post/b869fe30-fadb-41b5-becf-7bd98820cd2b</guid>
 <pubDate>Wed, 30 Dec 2026 17:59:00 +0100</pubDate>
 <enclosure url="https://estaticos-cdn.prensaiberica.es/clip/d83b6410-d1a6-4c1e-b5f5-e25ebc1b215e_16-9-discover-aspect-ratio_default_0_x600y225.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El director de IA de Meta reconoce que la inteligencia artificial superará a los humanos en generar beneficios</title>
-<description>Alexandr Wang, director de Inteligencia Artificial de Meta, ha sido objeto de críticas tras una grabación privada en la que calificó a los humanos de &apos;retrasados&apos; y &apos;muy estúpidos&apos;, afirmando que la I...</description>
-<category>Inteligencia artificial</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/b4573482-6a10-49d6-bdfa-fd4b0a2b1ceb</link>
-<guid>https://killbait.com/posts/post/b4573482-6a10-49d6-bdfa-fd4b0a2b1ceb</guid>
-<pubDate>Wed, 30 Dec 2026 17:50:40 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/22106ba3-e57d-49e3-a128-4f585b191025_facebook-aspect-ratio-1200-675_default_0_x409y179.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
