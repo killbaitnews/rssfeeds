@@ -6,6 +6,38 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>前 Google DeepMind 深度学习工程负责人 David Budden，刚刚用大约 10 行代码，成功让 Lean「证明」了 0 = 1。
+
+没有引入任何公理，没有跳过任何证明，甚至通过了 6 个验证器的检查。
+
+他的目的，是给当下火热的 AI 数学证明泼一盆冷水。
+
+现在，AI 动不动就生成上百万行人类根本读不完的形式化证明，只要 Lean 验证通过，大家就认为数学问题解决了。
+
+但这里有一个容易被忽略的问题：
+
+机器可以确保你的证明是正确的。
+
+可谁来确保，它证明的真的是你想证明的那个命题？</title>
+<description>&lt;p&gt;No se ha podido analizar el contenido del post. Presentamos la fuente original.&lt;/p&gt;</description>
+<category>Twitter</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/e7ff688d-d4d6-41c8-983b-64bed908f632</link>
+<guid>https://killbait.com/posts/post/e7ff688d-d4d6-41c8-983b-64bed908f632</guid>
+<pubDate>Wed, 30 Dec 2026 20:20:02 +0100</pubDate>
+<enclosure url="https://killbait.com/assets/sn_icons/twitterx.png" type="image/jpeg" />
+</item>
+<item>
+<title>Cuerpo del portero del Santos FC Diógenes Vinicius da Silva es hallado tras accidente marítimo en Búzios</title>
+<description>El cuerpo del futbolista brasileño Diógenes Vinicius da Silva, portero del club Santos, fue encontrado por los bomberos en una playa de Búzios, Brasil, tras un accidente marítimo ocurrido el martes. E...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/53d8eb3f-7bca-4862-aa84-0628615e185e</link>
+<guid>https://killbait.com/posts/post/53d8eb3f-7bca-4862-aa84-0628615e185e</guid>
+<pubDate>Wed, 30 Dec 2026 20:11:05 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/30/diogenes-vinicius-silva-portero-club.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>El Tribunal Supremo archiva denuncia contra Sánchez por supuesta amnistía en relación con Puigdemont</title>
 <description>El Tribunal Supremo ha decidido archivar la denuncia presentada por el colectivo Manos Limpias contra el presidente del Gobierno en funciones Pedro Sánchez, relacionada con las revelaciones del expres...</description>
 <category>Justicia</category>
@@ -185,26 +217,6 @@
 <guid>https://killbait.com/posts/post/cfda459b-9307-4703-a072-ce775883dfa6</guid>
 <pubDate>Wed, 30 Dec 2026 18:10:45 +0100</pubDate>
 <enclosure url="https://images.euronews.com/articles/stories/10/05/27/23/1200x675_cmsv2_f99cc92d-9020-573a-ae9a-4ab7db9920e7-10052723.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El arte de transformarse sin perderse: reflexiones sobre el cambio en la literatura y el arte</title>
-<description>El artículo explora la noción del cambio en la vida y en el arte, analizando ejemplos de literatura, cine y obras artísticas. A través de referencias a obras como &apos;El retrato de Dorian Gray&apos; de Oscar ...</description>
-<category>Literatura</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/6172ef1d-46bd-4aae-a8c4-59440aaa6953</link>
-<guid>https://killbait.com/posts/post/6172ef1d-46bd-4aae-a8c4-59440aaa6953</guid>
-<pubDate>Wed, 30 Dec 2026 17:59:07 +0100</pubDate>
-<enclosure url="https://www.jotdown.es/wp-content/uploads/2026/08/Nina-con-globo-de-Banksy-en-la-exposicion-Banksy.-The-Art-of-Protest-en-La-Termica-Malaga-2019.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Inteligencia artificial identifica anomalías en estudios científicos, incluyendo trabajos de premios Nobel</title>
-<description>Un escándalo científico ha surgido tras el uso de herramientas de inteligencia artificial para detectar anomalías en estudios científicos publicados en revistas prestigiosas. Plataformas como Blacklig...</description>
-<category>Ciencia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/b869fe30-fadb-41b5-becf-7bd98820cd2b</link>
-<guid>https://killbait.com/posts/post/b869fe30-fadb-41b5-becf-7bd98820cd2b</guid>
-<pubDate>Wed, 30 Dec 2026 17:59:00 +0100</pubDate>
-<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/d83b6410-d1a6-4c1e-b5f5-e25ebc1b215e_16-9-discover-aspect-ratio_default_0_x600y225.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
