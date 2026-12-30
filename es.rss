@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Brujo Mayor de Catemaco y su esposa asesinados en Veracruz durante ataque armado</title>
+<description>Edwin Jazziel Baxín Sánchez, conocido como el &apos;Brujo Unicornio Negro&apos; en redes sociales, fue asesinado junto con su esposa Loreny Mixel Flores Martínez en un ataque armado en Veracruz. La pareja circu...</description>
+<category>Sucesos</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/a25dd802-c82b-4d80-9000-4a5d91f56819</link>
+<guid>https://killbait.com/posts/post/a25dd802-c82b-4d80-9000-4a5d91f56819</guid>
+<pubDate>Wed, 30 Dec 2026 19:23:02 +0100</pubDate>
+<enclosure url="https://www.eluniversal.com.mx/resizer/v2/TXJH6USYL5DQJP4664QAFPRBYE.jpg?auth=fcef61674f0e8523234fd36ea066b973c4da7d10231cc50e6439a20d8644f640" type="image/jpeg" />
+</item>
+<item>
+<title>Sheinbaum cierra 2026 con conferencia &apos;mañanera&apos; y aborda postura ante la ONU y críticas de Trump</title>
+<description>La presidenta Claudia Sheinbaum encabezó su conferencia &apos;mañanera&apos; del miércoles 30 de diciembre de 2026 desde Palacio Nacional, siendo la última de este año debido a los festejos de Año Nuevo que sus...</description>
+<category>Política</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/d78dad22-5176-4ae7-be35-e4f86a894d61</link>
+<guid>https://killbait.com/posts/post/d78dad22-5176-4ae7-be35-e4f86a894d61</guid>
+<pubDate>Wed, 30 Dec 2026 19:20:00 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/74VF4SJDSBEHNONIOIONG5E6WE.jpg?smart=true&amp;auth=d1e3a36b83c50e6f0e2be7ce3dff7f5ec611ced50e79762ae212ce0fe4711a18&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>Ingeniero de Anthropic defiende que Claude podría tener capacidad para actuar en situaciones críticas</title>
 <description>Michael Graczyk, ingeniero técnico de Anthropic, generó polémica al afirmar en redes sociales que Claude, su modelo de inteligencia artificial, debería poder matar en determinadas circunstancias, comp...</description>
 <category>Inteligencia artificial</category>
@@ -185,26 +205,6 @@
 <guid>https://killbait.com/posts/post/1d8297b7-7584-48e0-8de3-0dc96f71f98b</guid>
 <pubDate>Wed, 30 Dec 2026 17:34:52 +0100</pubDate>
 <enclosure url="https://killbait.com/assets/images/logo/logo-360x360-white.png" type="image/jpeg" />
-</item>
-<item>
-<title>Guardia Nacional impone multas por cargar combustible con motor encendido en carreteras federales</title>
-<description>La Guardia Nacional podrá sancionar a conductores que carguen gasolina o diésel con el motor encendido en carreteras y puentes federales, según el Reglamento de Tránsito en Carreteras y Puentes de Jur...</description>
-<category>Transporte</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/58b015f4-e496-41c7-8aab-c13f03d63779</link>
-<guid>https://killbait.com/posts/post/58b015f4-e496-41c7-8aab-c13f03d63779</guid>
-<pubDate>Wed, 30 Dec 2026 17:30:02 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/1stLt_Lewis_B._Puller_with_members_of_the_Guardia_Nacional.tif/lossless-page1-1280px-1stLt_Lewis_B._Puller_with_members_of_the_Guardia_Nacional.tif.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>WhatsApp implementa cifrado poscuántico para proteger contra futuros ataques de ordenadores cuánticos</title>
-<description>WhatsApp está incorporando una nueva tecnología de cifrado poscuántico para proteger sus conversaciones frente a la posible amenaza de ordenadores cuánticos en el futuro. La actualización, que se está...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/a038867e-b04b-4910-ba30-4bf407ca20b8</link>
-<guid>https://killbait.com/posts/post/a038867e-b04b-4910-ba30-4bf407ca20b8</guid>
-<pubDate>Wed, 30 Dec 2026 17:30:01 +0100</pubDate>
-<enclosure url="https://images.ecestaticos.com/QV0mRPaG6VFIcwIugXJu-6nSfSA=/0x0:2272x1528/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/726/3ef/b95/7263efb95e860760a34191505edf4ce7.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
