@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Meteorólogos prevén un fuerte descenso térmico en España para Nochevieja</title>
+<description>Los meteorólogos advierten de un acusado descenso de las temperaturas en España durante los días 30 y 31 de diciembre, coincidiendo con la celebración de Nochevieja. Según el pronóstico de la Aemet, a...</description>
+<category>Clima</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/d170ca3a-9c10-4d4b-94b7-fa3bbd8d5a01</link>
+<guid>https://killbait.com/posts/post/d170ca3a-9c10-4d4b-94b7-fa3bbd8d5a01</guid>
+<pubDate>Wed, 30 Dec 2026 12:50:02 +0100</pubDate>
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Global_tropical_cyclone_tracks-edit2.jpg/1280px-Global_tropical_cyclone_tracks-edit2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
+</item>
+<item>
+<title>Samsung Galaxy Z Fold 9 podría reintegrar el soporte para S-Pen tras su eliminación en modelos anteriores</title>
+<description>Según información de 9to5Google, el Samsung Galaxy Z Fold 9 podría recuperar el soporte para el S-Pen, una característica eliminada en el Galaxy Z Fold 7 de 2025. El código de la aplicación de Notas d...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/e00735ac-0206-4f50-a158-ab7cfc9e142b</link>
+<guid>https://killbait.com/posts/post/e00735ac-0206-4f50-a158-ab7cfc9e142b</guid>
+<pubDate>Wed, 30 Dec 2026 12:42:25 +0100</pubDate>
+<enclosure url="https://imgs.hipertextual.com/wp-content/uploads/2026/12/fold-8.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>El rey Felipe VI nombra a Feijóo como candidato a presidente tras elecciones que terminan gobierno socialista</title>
 <description>El rey Felipe VI de España nombró al líder del Partido Popular, Alberto Núñez Feijóo, como candidato a presidente del Gobierno tras las elecciones del 29 de noviembre de 2026. La presidenta del Congre...</description>
 <category>Politica</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/ede11a76-dd56-485f-bd4e-487c4982450e</guid>
 <pubDate>Wed, 30 Dec 2026 10:49:35 +0100</pubDate>
 <enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261229200125_1200.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>PSOE-M critica la demora en la publicación de memorias sanitarias del gobierno de Ayuso</title>
-<description>El PSOE-M ha denunciado que el gobierno de Isabel Díaz Ayuso retrasa cada vez más la publicación de las memorias sanitarias, tanto la memoria general del SERMAS como las específicas de cada hospital. ...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/b11b788b-c7b9-4dc6-bb1b-1ccef13701e4</link>
-<guid>https://killbait.com/posts/post/b11b788b-c7b9-4dc6-bb1b-1ccef13701e4</guid>
-<pubDate>Wed, 30 Dec 2026 10:49:15 +0100</pubDate>
-<enclosure url="https://www.elplural.com/uploads/s1/52/07/40/3/la-presidenta-de-la-comunidad-de-madrid-isabel-diaz-ayuso-ep_17_1200x630.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Países de América Latina y el Caribe respaldan a Trump tras ataque aéreo estadounidense en Cuba</title>
-<description>Los 14 países latinoamericanos y caribeños reunidos en Mar-a-Lago (Florida) han expresado su apoyo al presidente de Estados Unidos, Donald Trump, tras el ataque aéreo estadounidense contra La Habana. ...</description>
-<category>Política</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f34cb40f-f0fb-4fb9-99af-f1ab369adfcb</link>
-<guid>https://killbait.com/posts/post/f34cb40f-f0fb-4fb9-99af-f1ab369adfcb</guid>
-<pubDate>Wed, 30 Dec 2026 10:30:03 +0100</pubDate>
-<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261230051245_1200.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
