@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El artículo analiza la crítica a la política exterior estadounidense y su enfoque en Cuba</title>
+<description>El artículo critica la política exterior de Estados Unidos, argumentando que el país, en su declive imperial, recurre a la violencia y la mentira para mantener su dominio. Se señala que Estados Unidos...</description>
+<category>Internacional</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/be6df294-5779-4ce9-8d73-df325c29aa47</link>
+<guid>https://killbait.com/posts/post/be6df294-5779-4ce9-8d73-df325c29aa47</guid>
+<pubDate>Wed, 30 Dec 2026 23:57:18 +0100</pubDate>
+<enclosure url="https://juantorreslopez.com/wp-content/uploads/Captura-de-pantalla-2026-12-30-a-las-11.41.10.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Creador de contenido Gusgri vinculado a investigación por asesinato de &apos;Brujo Unicornio Negro&apos; y su esposa en Veracruz</title>
 <description>Edwin Jazziel Baxín Sánchez, conocido como &apos;Brujo Unicornio Negro&apos;, y su esposa Loreny Mixel Flores Martínez fueron asesinados a balazos el 28 de diciembre en Los Tuxtlas, Veracruz. Los agresores inte...</description>
 <category>Sucesos</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/6c1c75f4-ac5a-4524-ae73-b22d0dc32eef</guid>
 <pubDate>Wed, 30 Dec 2026 21:45:06 +0100</pubDate>
 <enclosure url="https://estaticos-cdn.prensaiberica.es/clip/3872ade4-9372-4a0b-889a-68b08d89808d_16-9-discover-aspect-ratio_default_0_x960y360.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Alumbrado público de Castrogonzalo sincronizado con la vivienda del alcalde en horarios navideños</title>
-<description>La noticia presenta un video realizado por el GMS de Castrogonzalo que muestra cómo el encendido y apagado del alumbrado público coincide con la iluminación de la fachada y decoración navideña de la c...</description>
-<category>Sociedad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/4c12fd20-e521-4710-a182-a05dfa7c986c</link>
-<guid>https://killbait.com/posts/post/4c12fd20-e521-4710-a182-a05dfa7c986c</guid>
-<pubDate>Wed, 30 Dec 2026 21:39:20 +0100</pubDate>
-<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/30a3002c-1415-4795-bdcd-dff9cbb00afe_16-9-aspect-ratio_default_0_x600y224.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
