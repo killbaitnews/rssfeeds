@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>La UE implementará la cartera digital EUDI Wallet para 2027, permitiendo identificación y documentos oficiales en el móvil</title>
+<description>La Unión Europea ha oficializado la implementación de la EUDI Wallet, una aplicación móvil gratuita y voluntaria que permitirá a los ciudadanos almacenar y compartir documentos oficiales como DNI, car...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/28f6c629-ffb5-42de-b861-3b8ba45782da</link>
+<guid>https://killbait.com/posts/post/28f6c629-ffb5-42de-b861-3b8ba45782da</guid>
+<pubDate>Wed, 30 Dec 2026 09:21:51 +0100</pubDate>
+<enclosure url="https://s03.s3c.es/imag/_v0/1920x1080/9/d/a/1200x655_eudi-wallet.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Google confirma robo de código de modelos de IA Gemini tras vulnerabilidad en credenciales de empleado</title>
 <description>Google, empresa de Alphabet, anunció que un pirata informático accedió a un entorno de pruebas en la nube que albergaba sus modelos de inteligencia artificial Gemini, robando copias de su código. El i...</description>
 <category>Ciberseguridad</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/04f27c2f-f055-4dfd-adcc-9017e190ff0b</guid>
 <pubDate>Wed, 30 Dec 2026 07:15:16 +0100</pubDate>
 <enclosure url="https://img.rtve.es/imagenes/kim-jong-condena-ataque-cuba-destaca-relacion-trump/01798597437506.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Trump reúne a líderes latinoamericanos para defender bombardeo de La Habana ante amenaza castrista</title>
-<description>Donald Trump se reunió en Mar-a-Lago con representantes de catorce países de América Latina y el Caribe, donde defendió la necesidad de bombardear el puerto de La Habana, argumentando que el régimen c...</description>
-<category>Politica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/19d96eef-3fd6-44d2-9f9f-f670d554dd14</link>
-<guid>https://killbait.com/posts/post/19d96eef-3fd6-44d2-9f9f-f670d554dd14</guid>
-<pubDate>Wed, 30 Dec 2026 06:57:26 +0100</pubDate>
-<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/28/1522179873-klVH--1200x630@diario_abc.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
