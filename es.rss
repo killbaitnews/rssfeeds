@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Kim Jong-un rechaza el ataque estadounidense a Cuba y mantiene diálogo con Trump</title>
+<description>El líder norcoreano Kim Jong-un ha condenado el ataque militar de Estados Unidos contra Cuba, calificándolo de &apos;bárbaro&apos; y violación de la soberanía cubana. En un discurso ante la Asamblea Popular Sup...</description>
+<category>Política</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/04f27c2f-f055-4dfd-adcc-9017e190ff0b</link>
+<guid>https://killbait.com/posts/post/04f27c2f-f055-4dfd-adcc-9017e190ff0b</guid>
+<pubDate>Wed, 30 Dec 2026 07:15:16 +0100</pubDate>
+<enclosure url="https://img.rtve.es/imagenes/kim-jong-condena-ataque-cuba-destaca-relacion-trump/01798597437506.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Trump reúne a líderes latinoamericanos para defender bombardeo de La Habana ante amenaza castrista</title>
 <description>Donald Trump se reunió en Mar-a-Lago con representantes de catorce países de América Latina y el Caribe, donde defendió la necesidad de bombardear el puerto de La Habana, argumentando que el régimen c...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/3b0a9f0a-51bf-44e9-9a22-4226331f62dc</guid>
 <pubDate>Wed, 30 Dec 2026 04:33:34 +0100</pubDate>
 <enclosure url="https://img2.huffingtonpost.es/files/image_1200_800/uploads/2026/12/29/isabel-diaz-ayuso-y-emilio-delgado.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>Álvarez de Toledo propone eliminar lenguas cooficiales en el Congreso para favorecer el uso del castellano</title>
-<description>La presidenta del Congreso, Cayetana Álvarez de Toledo, ha confirmado que su propuesta de reforma del reglamento incluirá la supresión del uso de las lenguas cooficiales, argumentando que el castellan...</description>
-<category>Política</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ca37179d-d9e2-4e2b-9fe2-a5b8cf4674e9</link>
-<guid>https://killbait.com/posts/post/ca37179d-d9e2-4e2b-9fe2-a5b8cf4674e9</guid>
-<pubDate>Wed, 30 Dec 2026 04:33:27 +0100</pubDate>
-<enclosure url="https://efe.com/wp-content/uploads/2026/12/lenguas-cooficiales-congreso.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
