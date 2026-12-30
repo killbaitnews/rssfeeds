@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Cuba&apos;s nickel and cobalt reserves: A strategic resource at the heart of U.S. economic interests</title>
+<description>Cuba possesses vast reserves of nickel and cobalt, with approximately 5.5 million tons of nickel and 500,000 tons of cobalt, making it one of the top global reserves. These minerals are critical for e...</description>
+<category>Política</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/63f52ec5-a4da-4bad-b81b-822c60ada502</link>
+<guid>https://killbait.com/posts/post/63f52ec5-a4da-4bad-b81b-822c60ada502</guid>
+<pubDate>Wed, 30 Dec 2026 07:33:32 +0100</pubDate>
+<enclosure url="https://i.blogs.es/a38fc3/cuba-cobalto-niquel/840_560.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Cardenal Felipe Arizmendi Esquivel, defensor de los pueblos indígenas, fallece a los 86 años en Chiapas</title>
 <description>El cardenal Felipe Arizmendi Esquivel, obispo emérito de San Cristóbal de las Casas, Chiapas, falleció el 29 de diciembre a los 86 años tras permanecer hospitalizado por problemas respiratorios. Duran...</description>
 <category>Religión</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/012ec8b5-103d-4adc-811f-73a0c1177c98</guid>
 <pubDate>Wed, 30 Dec 2026 04:40:18 +0100</pubDate>
 <enclosure url="https://static.eldiario.es/clip/a03f1878-6f8c-4564-ae5c-e93f658e990e_facebook-aspect-ratio-1200-675_default_0_x433y14.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>SpaceX presenta Lunarlink: una constelación de 605 satélites para comunicaciones y navegación lunar</title>
-<description>SpaceX ha solicitado a la FCC el permiso para lanzar y operar Lunarlink, una constelación de hasta 605 satélites destinada a proporcionar servicios de comunicaciones y navegación en la Luna y en el es...</description>
-<category>Astronáutica</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/57116bd9-d717-4f7a-91bb-7041f9d2c44b</link>
-<guid>https://killbait.com/posts/post/57116bd9-d717-4f7a-91bb-7041f9d2c44b</guid>
-<pubDate>Wed, 30 Dec 2026 04:35:34 +0100</pubDate>
-<enclosure url="https://danielmarin.naukas.com/files/2026/12/06_satelite_Lunarlink.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
