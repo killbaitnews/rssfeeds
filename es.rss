@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El papa León XIV acepta la renuncia del cardenal español Cristóbal López Romero tras investigación por presuntos abusos</title>
+<description>El papa León XIV ha aceptado la renuncia del cardenal español Cristóbal López Romero como arzobispo de Rabat, quien ya se encontraba apartado de sus funciones tras una investigación abierta por denunc...</description>
+<category>Religión</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/76f89980-78e5-446e-a0d0-0c0be5a09108</link>
+<guid>https://killbait.com/posts/post/76f89980-78e5-446e-a0d0-0c0be5a09108</guid>
+<pubDate>Wed, 30 Dec 2026 21:00:03 +0100</pubDate>
+<enclosure url="https://img.rtve.es/imagenes/papa-acepta-renuncia-espanol-cristobal-lopez-romero-arzobispo-rabat-presuntos-abusos/01798639362626.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Atlas evalúa fichar a Matías Pellegrini, extremo argentino de Vélez Sarsfield con contrato vencido</title>
+<description>Atlas está interesado en incorporar a Matías Pellegrini, futbolista argentino de 26 años que juega en Vélez Sarsfield, para fortalecer su ataque en el Clausura 2027. El extremo, cuyo contrato con Véle...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/ecfd7c81-742f-460f-a6eb-607e3be95152</link>
+<guid>https://killbait.com/posts/post/ecfd7c81-742f-460f-a6eb-607e3be95152</guid>
+<pubDate>Wed, 30 Dec 2026 20:55:00 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/30/matias-pellegrini-velez-sarsfield-refuerzo.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Extremadura aprueba la creación de su segunda universidad privada online, impulsada por el Grupo Planeta</title>
 <description>La Junta de Extremadura ha aprobado el anteproyecto de ley para reconocer la Universidad Abierta de Extremadura, promovida por el Grupo Planeta, que tendrá su sede en Badajoz y ofrecerá enseñanzas exc...</description>
 <category>Educación</category>
@@ -197,26 +217,6 @@
 <guid>https://killbait.com/posts/post/a7dc4f63-1fc0-4bc9-a150-93b03c9351a5</guid>
 <pubDate>Wed, 30 Dec 2026 18:58:54 +0100</pubDate>
 <enclosure url="https://pbs.twimg.com/amplify_video_thumb/2138239146879508480/img/B6isWhvsjmTTiUVI.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>AEMPS advierte sobre riesgos térmicos en gafas inteligentes de Meta con lentes graduadas</title>
-<description>La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) ha alertado sobre un problema de seguridad en determinados modelos de gafas inteligentes META con lentes graduadas, relacionado con l...</description>
-<category>Tecnología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/056cdc2d-466f-45cd-bd34-79f45027f6a2</link>
-<guid>https://killbait.com/posts/post/056cdc2d-466f-45cd-bd34-79f45027f6a2</guid>
-<pubDate>Wed, 30 Dec 2026 18:55:01 +0100</pubDate>
-<enclosure url="https://s03.s3c.es/imag/_v0/1200x655/0/c/c/gafas-camara-meta.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>El Tribunal Supremo desestima la denuncia contra jueces por no imputar a Mazón en caso de la dana</title>
-<description>El Tribunal Supremo ha rechazado investigar a los jueces del Tribunal Superior de Justicia de la Comunidad Valenciana (TSJCV) que no imputaron al expresidente de la Generalitat Valenciana Carlos Mazón...</description>
-<category>Justicia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/78e21d58-cc46-4a78-b08f-f60347ec477a</link>
-<guid>https://killbait.com/posts/post/78e21d58-cc46-4a78-b08f-f60347ec477a</guid>
-<pubDate>Wed, 30 Dec 2026 18:46:57 +0100</pubDate>
-<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/30/carlos-mazon-corts-U24481018758Ryg-1200x630@diario_abc.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
