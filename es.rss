@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Descubren una escalera secreta en la Casa Aliaga, emblemática construcción renacentista de La Iglesuela del Cid</title>
+<description>La Iglesuela del Cid, un pequeño pueblo de 350 habitantes en la comarca del Maestrazgo (Teruel), alberga una casa señorial del siglo XVI conocida como Casa Aliaga o Casa Grande. Este edificio, conside...</description>
+<category>Turismo</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/26954b70-1784-4d79-96e2-19bfdd996f26</link>
+<guid>https://killbait.com/posts/post/26954b70-1784-4d79-96e2-19bfdd996f26</guid>
+<pubDate>Wed, 30 Dec 2026 23:35:08 +0100</pubDate>
+<enclosure url="https://e01-phantom-elmundo.uecdn.es/6e0e79d7e7e79a341afc29dde232c242/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/29/17985355319258.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>SpaceX cortó el acceso a Anthropic tras descubrir uso indebido para entrenar Grok</title>
+<description>Según The New York Times, ingenieros de SpaceX utilizaron en secreto los modelos de inteligencia artificial de Anthropic durante más de un año para entrenar a Grok, el chatbot de Elon Musk. Cuando Ant...</description>
+<category>Inteligencia artificial</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/eaf80ea5-6253-44a8-85a4-c356e234718e</link>
+<guid>https://killbait.com/posts/post/eaf80ea5-6253-44a8-85a4-c356e234718e</guid>
+<pubDate>Wed, 30 Dec 2026 23:27:13 +0100</pubDate>
+<enclosure url="https://static.eldiario.es/clip/9a75f33d-b5d5-4a6a-ae93-413d305d431e_facebook-aspect-ratio-1200-675_default_0_x1000y573.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Actores de &apos;The Wire&apos; interrumpidos por una vecina que denuncia su presencia en Harlem</title>
 <description>Cuatro actores de la serie &apos;The Wire&apos; —Maestro Harrell, Jermaine Crawford, Tristan Wilds y Julito McCullum— celebraron los 20 años de la serie en un reencuentro en Harlem, Nueva York, el 3 de noviembr...</description>
 <category>Series</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/085435c4-465a-44a5-b16f-f06d5a307355</guid>
 <pubDate>Wed, 30 Dec 2026 21:25:01 +0100</pubDate>
 <enclosure url="http://images-assets.nasa.gov/image/s31-151-008/s31-151-008~large.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Díaz-Canel reitera resistencia ante presión estadounidense y acusa a Trump de liderar avance del fascismo</title>
-<description>El presidente cubano Miguel Díaz-Canel ha reiterado la disposición de Cuba a resistir la presión militar de Estados Unidos tras el ataque del pasado lunes, afirmando que no se arrodillará ante el &apos;imp...</description>
-<category>Internacional</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/247063e7-5893-4a96-9fbf-bf2079d28a05</link>
-<guid>https://killbait.com/posts/post/247063e7-5893-4a96-9fbf-bf2079d28a05</guid>
-<pubDate>Wed, 30 Dec 2026 21:25:00 +0100</pubDate>
-<enclosure url="https://img.rtve.es/imagenes/miguel-diaz-canel-no-estamos-dispuestos-rendirnos-arrodillarnos-ante-imperio/01798648610180.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Sánchez rinde homenaje a Manuel Azaña en el cementerio de Montauban, Francia</title>
-<description>El presidente en funciones de España, Pedro Sánchez, se desplazó a Francia para rendir homenaje al presidente de la II República española, Manuel Azaña, en el cementerio de Montauban. La ceremonia tuv...</description>
-<category>Política</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/aeb75667-f123-476d-8fd6-c8b96ebeb697</link>
-<guid>https://killbait.com/posts/post/aeb75667-f123-476d-8fd6-c8b96ebeb697</guid>
-<pubDate>Wed, 30 Dec 2026 21:21:22 +0100</pubDate>
-<enclosure url="https://images.euronews.com/articles/stories/10/05/32/15/1200x675_cmsv2_5e3c1b22-f073-5769-843a-49a172ca1f5f-10053215.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
