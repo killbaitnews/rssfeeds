@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>China realiza primer vuelo completo de avión de carga autónomo con 1,5 toneladas de carga</title>
+<description>China ha realizado con éxito su primer vuelo completo de avión de carga autónomo, el HH-200, que recorrió 507,2 kilómetros con 1,5 toneladas de carga. El avión transportó cordero desde Mongolia Interi...</description>
+<category>Transporte y logística</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/b001eab1-eb19-47bc-9ada-b1d9d8f94bf8</link>
+<guid>https://killbait.com/posts/post/b001eab1-eb19-47bc-9ada-b1d9d8f94bf8</guid>
+<pubDate>Thu, 31 Dec 2026 02:35:00 +0100</pubDate>
+<enclosure url="https://images.ecestaticos.com/s03EgB3_d7BAetW-Z3RCNeMmrZ4=/0x0:1080x720/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/318/76f/3c8/31876f3c875f00e5d45dede057f45743.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>La Granja La Catalana cierra en el centro de Barcelona tras 126 años, sustituida por Tapa Loca en plena Navidad</title>
 <description>La histórica Granja La Catalana, establecimiento de la calle Rambla Catalunya número 40 en Barcelona, ha cerrado sus puertas tras 126 años de actividad, dejando paso a Tapa Loca, un local de tapas y p...</description>
 <category>Gastronomía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/21accb67-e722-4787-9f21-35a47174c75e</guid>
 <pubDate>Wed, 30 Dec 2026 23:40:08 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/Q464MJRK7NGE5GGC4G3HUO32R4.jpg?auth=d96b284f18a681fb307ea7222d32a19fec2fc8de75cd067f7d1a889b6f8ff2cd" type="image/jpeg" />
-</item>
-<item>
-<title>Sheinbaum rechaza propuesta de Trump sobre &apos;Escudo de las Américas&apos; y defiende diálogo bilateral con EU</title>
-<description>La presidenta Claudia Sheinbaum declaró que México no requiere del &apos;Escudo de las Américas&apos;, propuesta por el presidente Donald Trump, ya que mantiene un diálogo directo y fluido con Estados Unidos en...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/8dcfd6be-c749-4f8c-a4ba-bf9ace71c046</link>
-<guid>https://killbait.com/posts/post/8dcfd6be-c749-4f8c-a4ba-bf9ace71c046</guid>
-<pubDate>Wed, 30 Dec 2026 23:39:32 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Claudia_Sheinbaum_%2849544839282%29.jpg/1280px-Claudia_Sheinbaum_%2849544839282%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
