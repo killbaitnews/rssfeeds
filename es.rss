@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Joven marroquí en libertad provisional tras incendio intencional de 22 vehículos en Lorca</title>
+<description>El Tribunal de Instancia de Lorca ha concedido la libertad provisional al joven de 23 años, de nacionalidad marroquí, investigado por el incendio intencional de 22 vehículos en la madrugada del lunes....</description>
+<category>Criminalidad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/4d54cb09-e014-4688-969a-aec1c2c1973d</link>
+<guid>https://killbait.com/posts/post/4d54cb09-e014-4688-969a-aec1c2c1973d</guid>
+<pubDate>Thu, 31 Dec 2026 04:15:21 +0100</pubDate>
+<enclosure url="https://s2.ppllstatics.com/laverdad/www/multimedia/local/2026/12/30/1522130404-kyyD-U401116849402EDC-1200x840@La%20Verdad.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Emma Ocampo responde a quien grabó su caída en Ushuaia durante viaje en Argentina</title>
 <description>Emma Ocampo, pareja del senador Gerardo Fernández Noroña, publicó un video en redes sociales para responder al ciudadano que grabó su caída en Ushuaia, Argentina, durante un viaje de vacaciones. En el...</description>
 <category>Politica</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/85f6a3f4-3821-4c98-8f0e-0c993842955c</guid>
 <pubDate>Thu, 31 Dec 2026 01:40:07 +0100</pubDate>
 <enclosure url="http://images-assets.nasa.gov/image/PIA26009/PIA26009~medium.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Anna&apos;s Archive regresa con The Last Shelf, una plataforma P2P para compartir 157 millones de libros</title>
-<description>Anna&apos;s Archive, una plataforma conocida por ofrecer acceso a libros digitales de forma gratuita, ha regresado con una nueva herramienta llamada The Last Shelf. Esta aplicación P2P permite a los usuari...</description>
-<category>Tecnología</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/671e90fe-c0ac-4520-bbdc-52631ada7f3b</link>
-<guid>https://killbait.com/posts/post/671e90fe-c0ac-4520-bbdc-52631ada7f3b</guid>
-<pubDate>Thu, 31 Dec 2026 01:39:16 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Libro_Sexismo_digital_-_IMG_20250430_122102.jpg/1280px-Libro_Sexismo_digital_-_IMG_20250430_122102.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
