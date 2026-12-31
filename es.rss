@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Estudiante chino de 21 años arrestado por ciberataque a la DGT con ayuda de inteligencia artificial</title>
+<description>La Guardia Civil arrestó a un estudiante chino de 21 años en Barcelona por el ciberataque que paralizó durante una semana la Dirección General de Tráfico (DGT). El joven, con conocimientos básicos de ...</description>
+<category>Ciberseguridad</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/464a6def-d53d-4370-8ba4-4f834b5e2b53</link>
+<guid>https://killbait.com/posts/post/464a6def-d53d-4370-8ba4-4f834b5e2b53</guid>
+<pubDate>Thu, 31 Dec 2026 01:03:14 +0100</pubDate>
+<enclosure url="https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/12/30/6b34bac5b83c7.jpeg" type="image/jpeg" />
+</item>
+<item>
+<title>SSA recomienda vacunación contra influenza H1N1 tras aumento de casos y fallecimientos</title>
+<description>El secretario de Salud, David Kershenobich, informó que en la temporada invernal se han registrado 52 fallecimientos por influenza, principalmente por la variante H1N1, de los cuales solo tres víctima...</description>
+<category>Salud</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/10c3e1aa-6228-48c3-bfa1-4dae28d47737</link>
+<guid>https://killbait.com/posts/post/10c3e1aa-6228-48c3-bfa1-4dae28d47737</guid>
+<pubDate>Thu, 31 Dec 2026 00:55:00 +0100</pubDate>
+<enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/3b/3D_Influenza_virus.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
+</item>
+<item>
 <title>Alex Karp y Palantir: La visión de un filósofo que busca sustituir la democracia por un Estado militar algorítmico</title>
 <description>El artículo analiza la figura de Alex Karp, CEO de Palantir, y su libro &apos;La república tecnológica&apos;, en el que propone fusionar Silicon Valley con el Pentágono para crear un Estado militar algorítmico....</description>
 <category>Filosofía</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/dc7ebcc1-63d6-469f-ad7a-6b1ddf787666</guid>
 <pubDate>Wed, 30 Dec 2026 22:51:13 +0100</pubDate>
 <enclosure url="https://ctxt.es/images/cms-image-000040981.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Kevin Álvarez podría fichar por Atlas o Tigres tras no ser considerado por el América</title>
-<description>El defensa Kevin Álvarez, quien llegó al Club América a mediados de 2023 como refuerzo estelar, no entra en los planes del técnico Guillermo Almada, lo que podría significar su salida del club azulcre...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/17c9e7d7-6331-454b-9249-4f66f67c89a7</link>
-<guid>https://killbait.com/posts/post/17c9e7d7-6331-454b-9249-4f66f67c89a7</guid>
-<pubDate>Wed, 30 Dec 2026 22:40:09 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/30/kevin-alvarez-interesa-atlas-tigres.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Un físico mexicano sugiere que el universo primitivo pudo generar máquinas del tiempo que desaparecieron sin dejar rastro</title>
-<description>El físico Jaime Mendoza Hernández de la Universidad de Guadalajara propone que el universo primitivo pudo haber creado estructuras capaces de permitir viajes al pasado, como cilindros giratorios de al...</description>
-<category>Astronomía</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/60ec190d-9548-450b-a83b-5e8de244a735</link>
-<guid>https://killbait.com/posts/post/60ec190d-9548-450b-a83b-5e8de244a735</guid>
-<pubDate>Wed, 30 Dec 2026 22:40:08 +0100</pubDate>
-<enclosure url="https://static.eldiario.es/clip/97c6dc20-17e9-4154-bae2-e4811ab00a90_facebook-aspect-ratio-1200-675_default_0_x623y115.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
