@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El Apalpador: Tradición gallega de Navidad que celebra la salud y la abundancia en lugar del consumo</title>
+<description>La tradición del Apalpador, figura del imaginario popular gallego, ha sido recuperada gracias a la memoria oral y a la investigación etnográfica. Este personaje, un carboeiro que visitaba las casas du...</description>
+<category>Cultura</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/ca486356-d49c-4810-99d5-d8a4b1c7096e</link>
+<guid>https://killbait.com/posts/post/ca486356-d49c-4810-99d5-d8a4b1c7096e</guid>
+<pubDate>Fri, 1 Jan 2027 00:52:46 +0100</pubDate>
+<enclosure url="https://www.galiciaconfidencial.com/images/showid/7707341" type="image/jpeg" />
+</item>
+<item>
+<title>El ajedrez, un aliado para el desarrollo cognitivo y la prevención de demencia según estudios científicos</title>
+<description>Según estudios científicos revisados, el ajedrez mejora la memoria, fortalece las funciones ejecutivas y reduce el riesgo de demencia. La práctica regular del juego activa la memoria de trabajo, mejor...</description>
+<category>Salud</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/70a8e2b2-8fd6-46d1-b617-0c33523b6425</link>
+<guid>https://killbait.com/posts/post/70a8e2b2-8fd6-46d1-b617-0c33523b6425</guid>
+<pubDate>Fri, 1 Jan 2027 00:46:42 +0100</pubDate>
+<enclosure url="https://www.infobae.com/resizer/v2/L7ZC2DIMLNCIFF7TWPUUPPW52U.png?auth=4fe1657477c661ffba6dc032e7fa4d2a7a5c242349c8f93a1f66a12e49941c1c&amp;smart=true&amp;width=1200&amp;height=630&amp;quality=85" type="image/jpeg" />
+</item>
+<item>
 <title>Tres adolescentes desaparecidos en Guadalajara son localizados, falta Tadeo Gabriel Calderón Sánchez</title>
 <description>En Guadalajara, tres de los cuatro adolescentes de entre 14 y 15 años reportados como desaparecidos en la colonia del Sur han sido localizados o se tiene contacto con ellos. Johan, de 14 años, fue enc...</description>
 <category>Sucesos</category>
@@ -185,26 +205,6 @@
 <guid>https://killbait.com/posts/post/298f5e55-1a7f-41fd-aa03-a3f1cf428ff1</guid>
 <pubDate>Thu, 31 Dec 2026 22:25:01 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/IOMEZUMNCVCLXMDFYIJXCYWVNA.jpg?smart=true&amp;auth=922b8d2d08c6e6917ab1a347ed399cf853a07dbeed736d413b3f91e6c499b726&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Familia belga busca a su perro Eyko tras accidente en AP-7 de Benicàssim</title>
-<description>Una familia belga que viajaba en la autopista AP-7 a la altura de Benicàssim sufrió un grave accidente de tráfico, tras el cual su perro de dos años, Eyko, desapareció asustado. El animal, de pequeño ...</description>
-<category>Sucesos</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/c5b35899-806c-4a8d-b585-5915f5235202</link>
-<guid>https://killbait.com/posts/post/c5b35899-806c-4a8d-b585-5915f5235202</guid>
-<pubDate>Thu, 31 Dec 2026 22:21:21 +0100</pubDate>
-<enclosure url="https://estaticos-cdn.prensaiberica.es/clip/2256763c-3d15-4d74-bfc6-b63026f3d3d7_16-9-discover-aspect-ratio_default_0_x800y299.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Odeon Multicines confirma exposición de datos de clientes tras ciberataque en nueve cines</title>
-<description>Odeon Multicines ha notificado a la Agencia Española de Protección de Datos un acceso no autorizado a su sistema de venta de entradas, ocurrido entre el 19 y el 20 de diciembre. La cadena informa que ...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/1b14ad2c-ef3e-4f8f-a6d3-4548a53beeca</link>
-<guid>https://killbait.com/posts/post/1b14ad2c-ef3e-4f8f-a6d3-4548a53beeca</guid>
-<pubDate>Thu, 31 Dec 2026 22:05:07 +0100</pubDate>
-<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b3671e977f9f1-68365015.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
