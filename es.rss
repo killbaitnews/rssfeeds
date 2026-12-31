@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Sarampión en EU: 23 fallecidos y 9,934 casos confirmados en 2026, mayor brote en 35 años</title>
+<description>Estados Unidos registra un brote de sarampión sin precedentes en tres décadas, con 23 muertes y 9,934 casos confirmados hasta el 28 de diciembre de 2026, según el último reporte de los CDC. Este númer...</description>
+<category>Salud</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/e2632679-9219-44df-8ef4-5b12d22b2347</link>
+<guid>https://killbait.com/posts/post/e2632679-9219-44df-8ef4-5b12d22b2347</guid>
+<pubDate>Thu, 31 Dec 2026 03:40:06 +0100</pubDate>
+<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/EMOSU6WICNB3TCHM7F6QR26DXQ.png?smart=true&amp;auth=62395aecaaa7d50a23f39d6a502f59f09bd60f64824b6e96cfdaeece2b1cf468&amp;width=1200&amp;height=630" type="image/jpeg" />
+</item>
+<item>
 <title>Cuba&apos;s participatory democracy model challenges U.S. political narratives</title>
 <description>La columna de Anjuli Tostes, abogada brasileña y licenciada en Relaciones Internacionales, analiza cómo Cuba, a pesar de ser etiquetada como dictadura, desarrolla un sistema de participación popular e...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/464a6def-d53d-4370-8ba4-4f834b5e2b53</guid>
 <pubDate>Thu, 31 Dec 2026 01:03:14 +0100</pubDate>
 <enclosure url="https://www.lavanguardia.com/files/article_main_microformat/uploads/2026/12/30/6b34bac5b83c7.jpeg" type="image/jpeg" />
-</item>
-<item>
-<title>SSA recomienda vacunación contra influenza H1N1 tras aumento de casos y fallecimientos</title>
-<description>El secretario de Salud, David Kershenobich, informó que en la temporada invernal se han registrado 52 fallecimientos por influenza, principalmente por la variante H1N1, de los cuales solo tres víctima...</description>
-<category>Salud</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/10c3e1aa-6228-48c3-bfa1-4dae28d47737</link>
-<guid>https://killbait.com/posts/post/10c3e1aa-6228-48c3-bfa1-4dae28d47737</guid>
-<pubDate>Thu, 31 Dec 2026 00:55:00 +0100</pubDate>
-<enclosure url="https://upload.wikimedia.org/wikipedia/commons/3/3b/3D_Influenza_virus.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" type="image/jpeg" />
 </item>
 </channel>
 </rss>
