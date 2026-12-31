@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Tormenta invernal provoca inundaciones y evacuaciones en norte de California</title>
+<description>Una intensa tormenta invernal azotó el norte de California, generando condiciones de ventisca en las zonas montañosas y inundaciones en la costa norte. Se emitieron órdenes de evacuación en Santa Cruz...</description>
+<category>Clima</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/00da5fa3-29dd-473c-bac6-dceccf4398ba</link>
+<guid>https://killbait.com/posts/post/00da5fa3-29dd-473c-bac6-dceccf4398ba</guid>
+<pubDate>Thu, 31 Dec 2026 07:09:46 +0100</pubDate>
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Cloud_cumulonimbus_at_baltic_sea%281%29.jpg/1280px-Cloud_cumulonimbus_at_baltic_sea%281%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
+</item>
+<item>
 <title>BYD enfrenta costes elevados al trasladar su producción de coches eléctricos a Europa</title>
 <description>BYD, el fabricante chino de vehículos eléctricos, enfrenta dificultades al intentar trasladar su modelo de producción a Europa. Aunque busca reforzar su presencia en el continente, descubre que los co...</description>
 <category>Automóviles</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/8cb867c1-85f2-486c-8cc9-de368f8d72f9</guid>
 <pubDate>Thu, 31 Dec 2026 05:05:00 +0100</pubDate>
 <enclosure url="https://danielmarin.naukas.com/files/2026/12/16_Artemisa_II_puesta_de_la_Tierra.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Fiscalía alemana investiga derrumbe en Leverkusen como feminicidio tras denuncias previas por violencia de género</title>
-<description>La fiscalía de Alemania investiga el derrumbe de un edificio en Leverkusen, ocurrido el 28 de diciembre de 2026, como un feminicidio. Ocho personas fallecieron, incluida una niña de siete años, y una ...</description>
-<category>Criminalidad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/485174a2-a0f1-4f9f-a82c-ae6455d128a3</link>
-<guid>https://killbait.com/posts/post/485174a2-a0f1-4f9f-a82c-ae6455d128a3</guid>
-<pubDate>Thu, 31 Dec 2026 04:33:12 +0100</pubDate>
-<enclosure url="https://imagenes.elpais.com/resizer/v2/PVF5QL37IVO7BBQOLQ6OWEQVY4.jpg?auth=c350b45cfa69585b07009f9f3f16a80cb1d526397aa88930a65894a3d86b3e9b&amp;width=1200" type="image/jpeg" />
 </item>
 </channel>
 </rss>
