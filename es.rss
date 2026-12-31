@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Ciudades europeas implementan proyectos innovadores para enfrentar el cambio climático</title>
+<description>En 2026, las ciudades europeas están adoptando medidas innovadoras para adaptarse al cambio climático, superando la inacción de gobiernos nacionales. Barcelona está transformando 22 hectáreas de su co...</description>
+<category>Cambio climático</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/b4e9e2f2-4c1e-4b8b-adf8-0991ad3ee3e1</link>
+<guid>https://killbait.com/posts/post/b4e9e2f2-4c1e-4b8b-adf8-0991ad3ee3e1</guid>
+<pubDate>Thu, 31 Dec 2026 10:27:16 +0100</pubDate>
+<enclosure url="https://images.euronews.com/articles/stories/10/03/88/51/1200x675_cmsv2_c5ad17b3-6cb7-5635-a69f-af5d9b597aff-10038851.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>La Mola, en Menorca, será el primer lugar de España donde se verá el amanecer del año 2027</title>
 <description>El pueblo de La Mola, en Menorca, ubicado en el extremo oriental de España, será el primer lugar del país donde se verá el amanecer del año 2027. Este punto, conocido como Punta de s&apos;Esperó, se encuen...</description>
 <category>Turismo</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/558580ae-b0b1-486d-b83d-73e912ec6f2d</guid>
 <pubDate>Thu, 31 Dec 2026 07:57:12 +0100</pubDate>
 <enclosure url="https://www.diariodeburgos.es/media/IMG/2026/26DAF437-0133-4963-86615E9097AC0B3F.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Coudet confunde el nombre de su equipo durante presentación como técnico del Elche</title>
-<description>El entrenador argentino Eduardo Coudet, quien recientemente asumió el cargo de técnico del Elche en La Liga, cometió un error durante su primera conferencia de prensa al mencionar el nombre del Deport...</description>
-<category>Deportes</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/8781f419-2b02-4c1b-a9a8-a5c13b9fdc78</link>
-<guid>https://killbait.com/posts/post/8781f419-2b02-4c1b-a9a8-a5c13b9fdc78</guid>
-<pubDate>Thu, 31 Dec 2026 07:40:01 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/30/entrenador-argentino-elche-eduardo-coudet.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
