@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Deltha, plataforma sin algoritmos ni rastreo, alcanza 700.000 vistas en su primer trimestre</title>
+<description>Deltha, una plataforma web sin financiación pública, sin cookies de seguimiento ni indexación en motores de búsqueda, ha cerrado su primer trimestre con 700.000 páginas vistas, 200.000 visitantes y ce...</description>
+<category>Periodismo</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/67fa1a5a-588f-4aca-ac7a-8fd5be072290</link>
+<guid>https://killbait.com/posts/post/67fa1a5a-588f-4aca-ac7a-8fd5be072290</guid>
+<pubDate>Thu, 31 Dec 2026 20:39:23 +0100</pubDate>
+<enclosure url="https://substackcdn.com/image/fetch/$s_!jiDs!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33d9756c-9528-416d-b0a0-e99cc45f62fb_1186x968.png" type="image/jpeg" />
+</item>
+<item>
 <title>Peso mexicano cierra el año con depreciación del 11.8% y tipo de cambio en 20.02 pesos por dólar</title>
 <description>El peso mexicano cerró el año 2023 con una depreciación anual del 11.8%, su mayor retroceso desde 2024, mientras el tipo de cambio se mantiene por encima de las 20 unidades. Al inicio de la última jor...</description>
 <category>Economía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/2fb19383-53c8-44ef-8c22-6cd06db9115d</guid>
 <pubDate>Thu, 31 Dec 2026 18:45:00 +0100</pubDate>
 <enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261231134247_1200.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>La química detrás de los colores de los fuegos artificiales: un equilibrio entre ciencia y espectáculo</title>
-<description>Los fuegos artificiales son el resultado de reacciones químicas controladas que producen colores y formas en el cielo. Según la profesora Jackie Akhavan, la química involucrada depende de metales y sa...</description>
-<category>Ciencia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f47844dc-0bce-4c7b-9c99-cb73b6192956</link>
-<guid>https://killbait.com/posts/post/f47844dc-0bce-4c7b-9c99-cb73b6192956</guid>
-<pubDate>Thu, 31 Dec 2026 18:40:45 +0100</pubDate>
-<enclosure url="https://ichef.bbci.co.uk/news/1200/branded_mundo/769f/live/8aa705d0-feba-11f1-b629-6b90790b66f4.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
