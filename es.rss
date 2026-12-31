@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Trump firma ley que limita importación de vehículos conectados vinculados a China y otros países durante 15 años</title>
+<description>El presidente estadounidense Donald Trump ha firmado una ley que restringe durante quince años la importación, fabricación y venta de vehículos conectados vinculados con China, Rusia, Irán y Corea del...</description>
+<category>Economía</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/43f4ed3c-1758-4357-b56e-174e5d4aa8f5</link>
+<guid>https://killbait.com/posts/post/43f4ed3c-1758-4357-b56e-174e5d4aa8f5</guid>
+<pubDate>Thu, 31 Dec 2026 14:45:13 +0100</pubDate>
+<enclosure url="https://img.rtve.es/imagenes/trump-arancel-cobre-refinado-2027-restricciones-vehiculos-conectados/01798695345996.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>México debe reafirmar su postura en seguridad regional ante crisis cubana</title>
 <description>El artículo analiza la posición histórica de México durante la crisis de los misiles en 1962, cuando el país votó en la OEA por el retiro de misiles soviéticos en Cuba sin respaldar un ataque militar....</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/873e8e5d-c3cf-4105-9f95-01d898f4013b</guid>
 <pubDate>Thu, 31 Dec 2026 12:57:22 +0100</pubDate>
 <enclosure url="https://fotografias-2.larazon.es/v27/clipping/cmsimages01/2026/11/20/1A71D2B8-3D3B-47DA-960E-9A97C6228561/hacienda-aclara-cuando-puede-embargar-todo-dinero-que-tienes-banco_default.jpg?width=1920&amp;height=1080&amp;optimize=high&amp;format=jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Aeropuertos europeos ofrecen refugio a mascotas asustadas por fuegos artificiales en Nochevieja</title>
-<description>Los aeropuertos europeos están adoptando medidas para acoger a mascotas que temen los fuegos artificiales durante la celebración de Nochevieja. En Alemania, el Aeropuerto Internacional de Münster-Osna...</description>
-<category>Turismo</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/68ee0001-2262-41f0-9dfc-4b13cd55f3dc</link>
-<guid>https://killbait.com/posts/post/68ee0001-2262-41f0-9dfc-4b13cd55f3dc</guid>
-<pubDate>Thu, 31 Dec 2026 12:55:06 +0100</pubDate>
-<enclosure url="https://images.euronews.com/articles/stories/10/05/25/40/1200x675_cmsv2_f23500e0-c54c-5035-8d9d-3cea4875c7d5-10052540.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
