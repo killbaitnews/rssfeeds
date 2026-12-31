@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>Singapore Police Force Reports Data Breach Affecting Two E-Services, Compromising Personal Information of Over 200 Individuals</title>
+<description>The Singapore Police Force (SPF) has confirmed a data breach affecting two e-services: the Electronic Driver Data Information and Enquiry System (EDDIES) and the Suspicious Transaction Reporting Offic...</description>
+<category>Incidents</category>
+<killbait:country>SG</killbait:country>
+<link>https://killbait.com/posts/post/ec9f8a8b-9fa2-4580-ba0c-fbbc48187b3d</link>
+<guid>https://killbait.com/posts/post/ec9f8a8b-9fa2-4580-ba0c-fbbc48187b3d</guid>
+<pubDate>Thu, 31 Dec 2026 02:22:29 +0100</pubDate>
+<enclosure url="https://mustsharenews.com/wp-content/uploads/2026/12/2-police-e-services-affected-by-data-breach-personal-info-of-over-200-people-accessed.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Rare On-Set Images Reveal Sophia Loren&apos;s Early Stardom in &apos;It Started in Naples&apos; (1960)</title>
 <description>The article presents 30 vintage on-set photographs capturing Sophia Loren during the filming of the 1960 romantic comedy &apos;It Started in Naples,&apos; starring opposite Clark Gable. Set against the backdrop...</description>
 <category>Photography</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/a6f07747-f4ad-477d-b742-51f3c5bf33ef</guid>
 <pubDate>Thu, 31 Dec 2026 01:00:01 +0100</pubDate>
 <enclosure url="https://i.dailymail.com/1s/2026/12/30/15/113347993-0-image-a-18_1798646071998.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Postwar UK Generation Faces Criticism Over Legacy of Privilege and Environmental Impact</title>
-<description>The Guardian columnist Polly Toynbee has sparked debate by reflecting on her postwar generation&apos;s advantages, including free healthcare, affordable housing, and job opportunities, while acknowledging ...</description>
-<category>Opinion</category>
-<killbait:country>GB</killbait:country>
-<link>https://killbait.com/posts/post/92797f2d-e9ac-4d09-bb8c-af538e88e5c7</link>
-<guid>https://killbait.com/posts/post/92797f2d-e9ac-4d09-bb8c-af538e88e5c7</guid>
-<pubDate>Thu, 31 Dec 2026 00:57:45 +0100</pubDate>
-<enclosure url="https://i.guim.co.uk/img/media/7af420c3f56722b130d69a5f73620086a8eb19ff/864_0_4320_3456/master/4320.jpg?width=1200&amp;height=630&amp;quality=85&amp;auto=format&amp;fit=crop&amp;precrop=40:21,offset-x50,offset-y0&amp;overlay-align=bottom%2Cleft&amp;overlay-width=100p&amp;overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&amp;enable=upscale&amp;s=bcf47884794d69b36f8ed801adf2a6ac" type="image/jpeg" />
 </item>
 </channel>
 </rss>
