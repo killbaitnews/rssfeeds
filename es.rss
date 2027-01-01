@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Feijóo inicia diálogo con grupos parlamentarios para buscar consenso antes de investidura</title>
+<description>El presidente del PP, Alberto Núñez Feijóo, anuncia que iniciará una ronda de contactos el 7 de enero con todos los grupos parlamentarios, excepto Bildu, que no será contactado por no condenar el terr...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/506a0e78-6b7d-4db0-a990-03e1e7504375</link>
+<guid>https://killbait.com/posts/post/506a0e78-6b7d-4db0-a990-03e1e7504375</guid>
+<pubDate>Fri, 1 Jan 2027 01:00:00 +0100</pubDate>
+<enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/29/6b33ca562696c7-58838212.jpeg" type="image/jpeg" />
+</item>
+<item>
+<title>Dos mexicanas integran el primer equipo femenil profesional de Miami en la Liga LOVB</title>
+<description>Argentina Ung y Uxue Guereca, jugadoras de la Selección Nacional de Voleibol de México, forman parte del nuevo equipo LOVB Miami, primera franquicia deportiva femenil profesional en la historia de Mia...</description>
+<category>Deportes</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/fff235a7-2f25-483b-90b0-1c3d2f4b07b0</link>
+<guid>https://killbait.com/posts/post/fff235a7-2f25-483b-90b0-1c3d2f4b07b0</guid>
+<pubDate>Fri, 1 Jan 2027 00:55:00 +0100</pubDate>
+<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2026/12/31/mexicanas-argentina-ung-uxue-guereca.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>El Apalpador: Tradición gallega de Navidad que celebra la salud y la abundancia en lugar del consumo</title>
 <description>La tradición del Apalpador, figura del imaginario popular gallego, ha sido recuperada gracias a la memoria oral y a la investigación etnográfica. Este personaje, un carboeiro que visitaba las casas du...</description>
 <category>Cultura</category>
@@ -185,26 +205,6 @@
 <guid>https://killbait.com/posts/post/71399d56-29d8-436c-a8d9-6ec16add8525</guid>
 <pubDate>Thu, 31 Dec 2026 22:39:39 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/WUKYDORUGBDK5BQWST2CSISIDY.png?auth=539ed4a14a946a41b797f8cf6e3d12f7d6d2f62ea55ed574892cbbfa3875e77f" type="image/jpeg" />
-</item>
-<item>
-<title>Adif reduce velocidad en 23 kilómetros de la línea Madrid-Sevilla por deterioro de la vía</title>
-<description>Adif, el administrador de infraestructuras ferroviarias, ha establecido una limitación de velocidad de 120 km/h en 23 kilómetros de la línea Madrid-Sevilla, concretamente entre Malagón y Calatrava en ...</description>
-<category>Ferrocarriles</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/4268dda0-d846-4281-a196-4e41c8354d31</link>
-<guid>https://killbait.com/posts/post/4268dda0-d846-4281-a196-4e41c8354d31</guid>
-<pubDate>Thu, 31 Dec 2026 22:39:23 +0100</pubDate>
-<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/1521775284-kqJD--1200x630@diario_abc.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Niurka Marcos expresa preocupación por crisis social en Cuba tras ataques de Trump</title>
-<description>La actriz y vedette Niurka Marcos mostró su preocupación por la situación social en Cuba durante una entrevista posterior a los ataques militares ordenados por Donald Trump. La artista, visiblemente a...</description>
-<category>Politica</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/298f5e55-1a7f-41fd-aa03-a3f1cf428ff1</link>
-<guid>https://killbait.com/posts/post/298f5e55-1a7f-41fd-aa03-a3f1cf428ff1</guid>
-<pubDate>Thu, 31 Dec 2026 22:25:01 +0100</pubDate>
-<enclosure url="https://www.elfinanciero.com.mx/resizer/v2/IOMEZUMNCVCLXMDFYIJXCYWVNA.jpg?smart=true&amp;auth=922b8d2d08c6e6917ab1a347ed399cf853a07dbeed736d413b3f91e6c499b726&amp;width=1200&amp;height=630" type="image/jpeg" />
 </item>
 </channel>
 </rss>
