@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Corte Suprema de California rechaza conmutación de penas de muerte propuesta por Newsom</title>
+<description>La Corte Suprema de California rechazó la solicitud del gobernador Gavin Newsom para conmutar las sentencias de muerte de 548 presos a cadena perpetua sin libertad condicional. La decisión representa ...</description>
+<category>Justicia</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/d6403e00-c0c7-4546-b896-9a613f9ae528</link>
+<guid>https://killbait.com/posts/post/d6403e00-c0c7-4546-b896-9a613f9ae528</guid>
+<pubDate>Fri, 1 Jan 2027 08:51:47 +0100</pubDate>
+<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Corte_Suprema_de_Justicia_2015_-_LMM_%282%29.JPG/1280px-Corte_Suprema_de_Justicia_2015_-_LMM_%282%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
+</item>
+<item>
 <title>Doce avances científicos destacados en 2026: IA resuelve hipótesis matemática, nuevos tratamientos contra cáncer y descubrimientos astronómicos</title>
 <description>La revista Science ha seleccionado doce descubrimientos científicos clave de 2026, destacando la demostración de la hipótesis de Riemann gracias a la IA, un fármaco contra el cáncer de páncreas con un...</description>
 <category>Ciencia</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/48eb53a1-6839-460a-a72c-e6b0b1b34e63</guid>
 <pubDate>Fri, 1 Jan 2027 05:55:01 +0100</pubDate>
 <enclosure url="https://images.euronews.com/articles/stories/10/05/29/90/1200x675_cmsv2_38e658f6-9bf1-572c-90bc-ee29ef7db5ed-10052990.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Ricardo Salinas Pliego expresa deseos para México en 2027 y critica a Morena y a Andy López Beltrán</title>
-<description>El empresario Ricardo Salinas Pliego, fundador de Grupo Salinas, compartió en redes sociales un mensaje de Año Nuevo dirigido a sus seguidores. A través de la plataforma X, deseó que el 2027 esté &apos;lle...</description>
-<category>Política</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/a78c2209-e179-46ee-8207-f0ca4fcf41b3</link>
-<guid>https://killbait.com/posts/post/a78c2209-e179-46ee-8207-f0ca4fcf41b3</guid>
-<pubDate>Fri, 1 Jan 2027 05:45:01 +0100</pubDate>
-<enclosure url="https://www.eluniversal.com.mx/resizer/v2/WHGD6WZ3J5AQ7APZR3GAS7724Y.jpg?auth=f55f2a33f528912b4a5b4348e08ddf9f38c721709374a9c59f4a8fe0b72db7fe" type="image/jpeg" />
 </item>
 </channel>
 </rss>
