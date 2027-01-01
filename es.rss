@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Chris Duarte se corona MVP del mes de diciembre en la Liga ACB tras destacar con 21,8 puntos y 24,8 valoración</title>
+<description>Chris Duarte, jugador dominicano del Kosner Baskonia, ha sido galardonado como MVP del mes de diciembre en la Liga ACB. Durante el mes, el equipo logró cinco victorias sin derrotas, con Duarte destaca...</description>
+<category>Deportes</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/8342dfed-78a7-4878-aa9a-31a9865bbee4</link>
+<guid>https://killbait.com/posts/post/8342dfed-78a7-4878-aa9a-31a9865bbee4</guid>
+<pubDate>Fri, 1 Jan 2027 20:55:54 +0100</pubDate>
+<enclosure url="https://i0.wp.com/www.baskonistas.com/wp-content/uploads/2027/01/RS957157_J10-BKN-UCM-Firmar-acb-Photo-Aitor-Bouzo_01.webp" type="image/jpeg" />
+</item>
+<item>
 <title>Chile enfrenta pérdida de 200 GWh de energía renovable por falta de infraestructura eléctrica</title>
 <description>Chile ha desperdiciado 200 GWh de energía solar y eólica en una sola semana de noviembre, principalmente entre el sábado y domingo, debido a la incapacidad de la red eléctrica para transportar la ener...</description>
 <category>Energía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/92cf6dce-0afd-422b-86ce-33571d1e357b</guid>
 <pubDate>Fri, 1 Jan 2027 19:32:05 +0100</pubDate>
 <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>Reconociendo el legado de las mujeres en el movimiento prerrafaelita</title>
-<description>La noticia explora el papel de las mujeres en el movimiento prerrafaelita, destacando que no eran meras musas sino creadoras en su propio derecho. El artículo, titulado &apos;VIII · Las Artistas Prerrafael...</description>
-<category>Arte</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/ce514592-dec4-4bf8-a38a-24fabdcd2d82</link>
-<guid>https://killbait.com/posts/post/ce514592-dec4-4bf8-a38a-24fabdcd2d82</guid>
-<pubDate>Fri, 1 Jan 2027 19:25:59 +0100</pubDate>
-<enclosure url="https://substackcdn.com/image/fetch/$s_!Dn68!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F36e483e8-a8d6-4bbb-b1ef-a121018886d5_700x460.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
