@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El frío incrementa el riesgo cardiovascular: cómo las bajas temperaturas afectan al corazón</title>
+<description>El frío invernal incrementa el riesgo de infarto agudo de miocardio (IAM) debido a varios factores fisiológicos. Según la doctora María Anguita, vocal de la Asociación de Cardiología Clínica de la Soc...</description>
+<category>Salud</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/5a6aee1a-567f-4d11-a755-8ee68dcb1e62</link>
+<guid>https://killbait.com/posts/post/5a6aee1a-567f-4d11-a755-8ee68dcb1e62</guid>
+<pubDate>Fri, 1 Jan 2027 08:15:14 +0100</pubDate>
+<enclosure url="https://img.europapress.es/fotoweb/fotonoticia_20261231075948_1200.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Raúl Castro mantiene firmeza ante bombardeo estadounidense: &apos;Saldremos adelante y venceremos obstáculos&apos;</title>
 <description>El expresidente cubano Raúl Castro emitió un mensaje a la población cubana en Nochevieja, en sus primeras palabras tras el ataque de Estados Unidos a La Habana. En la misiva, leída en televisión estat...</description>
 <category>Política</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/361ad2ea-a26b-4734-9bf5-0580635f7d4f</guid>
 <pubDate>Fri, 1 Jan 2027 05:21:14 +0100</pubDate>
 <enclosure url="https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2027/01/01/6b36ef37df8521-76987499.png" type="image/jpeg" />
-</item>
-<item>
-<title>Joven reportado como desaparecido es detenido por agresión a policía y vinculado a ataque contra músicos</title>
-<description>Cristian Romero Zamora, de 18 años, reportado como desaparecido el 23 de noviembre en Sonora, fue localizado con vida en Zacatecas el 31 de diciembre de 2026. Las autoridades lo detuvieron por agredir...</description>
-<category>Criminalidad</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/10fe4135-cd64-4024-b5ee-701c0ace715c</link>
-<guid>https://killbait.com/posts/post/10fe4135-cd64-4024-b5ee-701c0ace715c</guid>
-<pubDate>Fri, 1 Jan 2027 05:20:10 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/reportado-como-desaparecido-enfrenta-cargos-por-agresion-192113.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
