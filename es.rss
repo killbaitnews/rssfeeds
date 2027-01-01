@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>El ailanto, especie invasora que amenaza los bosques españoles</title>
+<description>El ailanto (Ailanthus altissima), conocido como árbol del cielo, se ha convertido en una seria amenaza para los ecosistemas españoles tras ser introducido desde China para decorar jardines. Este árbol...</description>
+<category>Medio ambiente</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/2a58e6c6-0c55-4ad5-b66b-7e265d8111ce</link>
+<guid>https://killbait.com/posts/post/2a58e6c6-0c55-4ad5-b66b-7e265d8111ce</guid>
+<pubDate>Sat, 2 Jan 2027 00:26:01 +0100</pubDate>
+<enclosure url="https://www.eldebate.com/files/article_social/uploads/2026/12/29/6b33d9e3cdae8.jpeg" type="image/jpeg" />
+</item>
+<item>
 <title>Woody Allen reconoce su error en relación con Soon-Yi Previn: &quot;Soy una persona despreciable, no tengo excusa&quot;</title>
 <description>El cineasta Woody Allen ha sido entrevistado en el programa The Moynihan Report, donde abordó su relación con Soon-Yi Previn, hija adoptiva de su exmujer Mia Farrow. Allen calificó de &apos;tontería&apos; que s...</description>
 <category>Cine</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/998c1d9c-3117-48b9-a256-73e2073f3cf8</guid>
 <pubDate>Fri, 1 Jan 2027 22:32:15 +0100</pubDate>
 <enclosure url="https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d0371d0afe1-04746098.png" type="image/jpeg" />
-</item>
-<item>
-<title>Cuba confirma producción de drones defensivos en instalación atacada por EE.UU.</title>
-<description>Cuba ha reconocido oficialmente que fabricaba drones &apos;aéreos&apos; y &apos;navales&apos; defensivos en la Empresa Militar Industrial Granma, ubicada en el barrio Casablanca de La Habana, instalación bombardeada por ...</description>
-<category>Internacional</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/a29b97a3-b8fd-4bd4-a485-c2c986af8afd</link>
-<guid>https://killbait.com/posts/post/a29b97a3-b8fd-4bd4-a485-c2c986af8afd</guid>
-<pubDate>Fri, 1 Jan 2027 22:20:26 +0100</pubDate>
-<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/internacional/2027/01/01/1522258372-kPuH--1200x630@diario_abc.JPG" type="image/jpeg" />
 </item>
 </channel>
 </rss>
