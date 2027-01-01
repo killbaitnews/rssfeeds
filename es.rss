@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Más de 650 personalidades firman manifiesto por igualdad jurídica de Gerona y Lérida en castellano y catalán</title>
+<description>Más de 650 personalidades del ámbito académico, jurídico, científico y cultural han suscrito un manifiesto impulsado por Convivencia Cívica Catalana para recuperar la oficialidad de las denominaciones...</description>
+<category>Politica</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/e170f462-dbd1-4ee5-a628-cff32a41739f</link>
+<guid>https://killbait.com/posts/post/e170f462-dbd1-4ee5-a628-cff32a41739f</guid>
+<pubDate>Fri, 1 Jan 2027 12:54:27 +0100</pubDate>
+<enclosure url="https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/31/giro-U53720510052NZj-1200x630@diario_abc.PNG" type="image/jpeg" />
+</item>
+<item>
 <title>Las ciudades podrían generar energía mediante redes descentralizadas de paneles solares y baterías</title>
 <description>La plataforma Tomorrow.City propone un modelo de centrales eléctricas virtuales (VPP) que coordina recursos energéticos distribuidos en viviendas, edificios y empresas mediante plataformas digitales. ...</description>
 <category>Energía</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/c1997188-8763-45ba-9327-a13d2a49dace</guid>
 <pubDate>Fri, 1 Jan 2027 10:15:01 +0100</pubDate>
 <enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Castillo_durante_las_festividades_patrias_de_Michoac%C3%A1n.jpg/1280px-Castillo_durante_las_festividades_patrias_de_Michoac%C3%A1n.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
-</item>
-<item>
-<title>Avances científicos de 2026: IA en matemáticas, terapias génicas y exploración lunar marcan el año</title>
-<description>El año 2026 ha sido marcado por avances significativos en ciencia, destacando la integración de la inteligencia artificial en matemáticas, terapias génicas aprobadas para tratar sordera hereditaria y ...</description>
-<category>Ciencia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/2a8dc1b9-1274-4058-bc55-8b58b0c8a412</link>
-<guid>https://killbait.com/posts/post/2a8dc1b9-1274-4058-bc55-8b58b0c8a412</guid>
-<pubDate>Fri, 1 Jan 2027 10:15:00 +0100</pubDate>
-<enclosure url="https://content.nationalgeographic.com.es/medio/2026/12/30/artemis-ii-espacio_682c914a_261230134810_1200x630.webp" type="image/jpeg" />
 </item>
 </channel>
 </rss>
