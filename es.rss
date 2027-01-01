@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>China anuncia represalias contra ley estadounidense que restringe vehículos eléctricos chinos por 15 años</title>
+<description>El Ministerio de Comercio chino ha anunciado medidas de represalia contra la Connected Vehicle Security Act of 2026, una ley estadounidense que prohíbe la importación, fabricación y venta de vehículos...</description>
+<category>Internacional</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/55ab4161-f0c7-4723-b7f0-5cd5257e8951</link>
+<guid>https://killbait.com/posts/post/55ab4161-f0c7-4723-b7f0-5cd5257e8951</guid>
+<pubDate>Fri, 1 Jan 2027 23:49:53 +0100</pubDate>
+<enclosure url="https://diariosocialista.net/content/images/2027/01/1000091515.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>El diálogo Serbia-Kosovo: ¿Reconocer la independencia de Kosovo como paso necesario en una negociación justa?</title>
 <description>El artículo analiza la propuesta del European Council on Foreign Relations para reactivar el diálogo entre Serbia y Kosovo tras la victoria electoral de la Lista Estudiantil serbia. La autora, Engjell...</description>
 <category>Internacional</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/8f66b84f-b029-4531-a6fb-0df96646d467</guid>
 <pubDate>Fri, 1 Jan 2027 22:10:20 +0100</pubDate>
 <enclosure url="https://e01-phantom-elmundo.uecdn.es/857494acf6d38445484eeec08c94bd55/resize/1200/f/webp/assets/multimedia/imagenes/2026/12/22/17979520660998.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>China presenta borrador de ley de IA con 81 artículos para fomentar innovación y garantizar control</title>
-<description>China ha presentado un borrador de ley de inteligencia artificial compuesto por seis capítulos y 81 artículos, que busca equilibrar el fomento de la innovación con un estricto control de la tecnología...</description>
-<category>Inteligencia artificial</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/2bef05a1-8ca3-49f7-a947-ac17d64a801b</link>
-<guid>https://killbait.com/posts/post/2bef05a1-8ca3-49f7-a947-ac17d64a801b</guid>
-<pubDate>Fri, 1 Jan 2027 22:05:00 +0100</pubDate>
-<enclosure url="https://i.blogs.es/93113a/iaaa/840_560.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
