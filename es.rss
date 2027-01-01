@@ -6,6 +6,26 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Choque entre patrulla de la Policía Auxiliar y vehículo particular deja una mujer fallecida en CDMX</title>
+<description>El 1 de enero de 2027, en la colonia San Juan de Aragón de la alcaldía Gustavo A. Madero, Ciudad de México, ocurrió un choque entre una patrulla de la Policía Auxiliar y un automóvil particular. Según...</description>
+<category>Sucesos</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/1115dcd3-c7ff-484d-ba27-495a8c204ec4</link>
+<guid>https://killbait.com/posts/post/1115dcd3-c7ff-484d-ba27-495a8c204ec4</guid>
+<pubDate>Fri, 1 Jan 2027 21:20:08 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2025/12/ambulancia-edomex-114544.jpg" type="image/jpeg" />
+</item>
+<item>
+<title>Descubrimiento sobre el desarrollo cognitivo infantil: los niños de cuatro años superan a los monos en resolución de patrones</title>
+<description>Un estudio realizado por investigadores del MIT, liderado por Tracey Mills, ha revelado que entre los tres y los cuatro años los niños comienzan a superar a los monos en la resolución de problemas esp...</description>
+<category>Ciencia</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/19bd610a-c2a4-430c-b069-200a3520d394</link>
+<guid>https://killbait.com/posts/post/19bd610a-c2a4-430c-b069-200a3520d394</guid>
+<pubDate>Fri, 1 Jan 2027 21:13:58 +0100</pubDate>
+<enclosure url="https://quo.eldiario.es/wp-content/uploads/2026/12/pexels-tatianasyrikova-3933250.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Chris Duarte se corona MVP del mes de diciembre en la Liga ACB tras destacar con 21,8 puntos y 24,8 valoración</title>
 <description>Chris Duarte, jugador dominicano del Kosner Baskonia, ha sido galardonado como MVP del mes de diciembre en la Liga ACB. Durante el mes, el equipo logró cinco victorias sin derrotas, con Duarte destaca...</description>
 <category>Deportes</category>
@@ -184,26 +204,6 @@
 <guid>https://killbait.com/posts/post/c523bf4d-d39b-412a-95a9-7bbd3604b842</guid>
 <pubDate>Fri, 1 Jan 2027 19:37:59 +0100</pubDate>
 <enclosure url="https://imagenes.elpais.com/resizer/v2/O4E43RU7AREIDJLOLJ4F4DOKKY.jpg?auth=e8d36cd02a420a9a1544e6cb350c0fd8add982c87a30bada459a96f1b4fb181f&amp;width=1200" type="image/jpeg" />
-</item>
-<item>
-<title>Descubrimiento genético vincula ronquidos y apnea obstructiva del sueño con variaciones del ADN</title>
-<description>Un estudio genético publicado en Nature Genetics ha identificado 147 regiones del ADN asociadas con la predisposición a la apnea obstructiva del sueño, un trastorno respiratorio que afecta a aproximad...</description>
-<category>Ciencia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/1392bd1c-1fc3-4248-9a67-a8dd41484ebd</link>
-<guid>https://killbait.com/posts/post/1392bd1c-1fc3-4248-9a67-a8dd41484ebd</guid>
-<pubDate>Fri, 1 Jan 2027 19:35:00 +0100</pubDate>
-<enclosure url="https://images.ecestaticos.com/iCx53GFLzpUciOyZzDnxBjT-M60=/0x0:1790x1028/600x315/filters:fill(white):format(jpg):quality(99):watermark(f.elconfidencial.com/file/65c/43d/0ca/65c43d0ca5dbd5ff8f19b44167343db9.png,0,275,1)/f.elconfidencial.com/original/379/3c3/915/3793c391505246886075642a133ee6c6.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Trump destaca fortaleza económica de EU y exhorta a bipartidismo para impulsar crecimiento</title>
-<description>El presidente de Estados Unidos, Donald Trump, celebró en su mensaje de Año Nuevo la apertura de miles de empresas, fábricas e instalaciones industriales en distintos puntos del país, destacando que E...</description>
-<category>Política</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/92cf6dce-0afd-422b-86ce-33571d1e357b</link>
-<guid>https://killbait.com/posts/post/92cf6dce-0afd-422b-86ce-33571d1e357b</guid>
-<pubDate>Fri, 1 Jan 2027 19:32:05 +0100</pubDate>
-<enclosure url="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Donald_Trump_official_portrait.jpg/1280px-Donald_Trump_official_portrait.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" type="image/jpeg" />
 </item>
 </channel>
 </rss>
