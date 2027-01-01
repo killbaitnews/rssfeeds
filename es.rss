@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Cantante Abraham Vázquez fallece en Nuevo Laredo tras presunta caída de décimo piso</title>
+<description>El cantante de corridos Abraham Vázquez, de 28 años, falleció la madrugada del 31 de diciembre en Nuevo Laredo, Tamaulipas, tras presuntamente caer del décimo piso de un hotel en la colonia Jardín. Lo...</description>
+<category>Música</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/42a0106e-2007-4ef0-bd65-109f279aef48</link>
+<guid>https://killbait.com/posts/post/42a0106e-2007-4ef0-bd65-109f279aef48</guid>
+<pubDate>Fri, 1 Jan 2027 02:35:07 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/homenaje-a-abraham-vazquez-150356.png" type="image/jpeg" />
+</item>
+<item>
 <title>El Tribunal Supremo rechaza demanda contra Bolaños por calificar de &apos;denuncia falsa&apos; bulo sobre cuentas gubernamentales en RD</title>
 <description>El Tribunal Supremo ha rechazado una demanda presentada por el abogado Eduardo Martín-Duarte contra el ministro de la Presidencia, Félix Bolaños, por considerar que el ministro calificó de &apos;denuncia f...</description>
 <category>Política</category>
@@ -195,16 +205,6 @@
 <guid>https://killbait.com/posts/post/4eb180e7-c456-4ced-974c-57abcdba9e30</guid>
 <pubDate>Fri, 1 Jan 2027 00:05:03 +0100</pubDate>
 <enclosure url="https://www.eluniversal.com.mx/resizer/v2/IESDNJ22TVEUBJB3A36YUTLRII.png?auth=a1b5cefb8e3b7c1cf61b2a4698ece03fdd1cefc587e15c81884eaee1cc7cefd3" type="image/jpeg" />
-</item>
-<item>
-<title>Resumen de noticias del 31 de diciembre de 2026: Clima frío en Durango, detención en Sinaloa y tragedia en Turquía</title>
-<description>El 31 de diciembre de 2026, el Sistema Meteorológico Nacional (SMN) prevé temperaturas de hasta -15 °C en Durango y lluvias en 11 estados, mientras que en la Ciudad de México se esperan mínimas de 1 a...</description>
-<category>Actualidad</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/705b80e4-ef1c-48e5-a6f7-b6e7fbb468dd</link>
-<guid>https://killbait.com/posts/post/705b80e4-ef1c-48e5-a6f7-b6e7fbb468dd</guid>
-<pubDate>Fri, 1 Jan 2027 00:00:03 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/teu-ultimo-2026-130908.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
