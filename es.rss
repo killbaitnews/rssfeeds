@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Paulina del Campo presenta su primer EP &apos;Mexiglam&apos; y explica el origen de su sencillo &apos;¿QUIÉN SERÁ?&apos;</title>
+<description>Paulina del Campo, influencer y cantante originaria de Ciudad Juárez, Chihuahua, anuncia el lanzamiento de su primer EP en 2027, que incluirá seis canciones bajo el concepto &apos;Mexiglam&apos;, fusionando pop...</description>
+<category>Música</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/8aec4a23-af75-4209-9366-c1435b4327f1</link>
+<guid>https://killbait.com/posts/post/8aec4a23-af75-4209-9366-c1435b4327f1</guid>
+<pubDate>Fri, 1 Jan 2027 03:11:55 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2026/12/paulina-del-campo-cuenta-como-nacio-quien-sera-y-revela-detalles-de-su-primer-ep-152439.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Trabajadores de la planta de BYD en Hungría denuncian falta de calefacción, agua caliente y roedores antes de la paralización</title>
 <description>Los trabajadores de la planta de BYD en Szeged, Hungría, han denunciado la falta de calefacción, agua caliente y la presencia de roedores en el recinto antes de que se anunciara la paralización de la ...</description>
 <category>Empresas</category>
@@ -195,16 +205,6 @@
 <guid>https://killbait.com/posts/post/45330726-de63-4001-97f2-300e8cb73dd3</guid>
 <pubDate>Fri, 1 Jan 2027 00:28:47 +0100</pubDate>
 <enclosure url="https://img.youtube.com/vi/xVa3FD9c938/hqdefault.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>ASUS confirma fallo de seguridad en 239 modelos de portátiles, pero no actualizará el controlador vulnerable</title>
-<description>ASUS ha confirmado un grave fallo de seguridad afectando a 239 modelos de portátiles, identificado como CVE-2026-137719, con una puntuación de gravedad de 7,3/10. El problema reside en el controlador ...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/f2ccbf32-25e8-4208-894d-cac18f96fa66</link>
-<guid>https://killbait.com/posts/post/f2ccbf32-25e8-4208-894d-cac18f96fa66</guid>
-<pubDate>Fri, 1 Jan 2027 00:25:00 +0100</pubDate>
-<enclosure url="https://imagenes.computerhoy.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/31/6b365e6d7e9317-25747789.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
