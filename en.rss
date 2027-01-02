@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - News highlights delivered clearly and responsibly—no clickbait, no sensationalism</description>
 <item>
+<title>JetBlue Flight Forced to Evacuate After Nose Gear Collapse at Fort Lauderdale Airport</title>
+<description>A JetBlue aircraft experienced a nose gear collapse upon landing at Fort Lauderdale-Hollywood International Airport, causing the plane to tilt forward onto the tarmac. Emergency services responded imm...</description>
+<category>Transportation</category>
+<killbait:country>US</killbait:country>
+<link>https://killbait.com/posts/post/b5b78bf7-d2d7-49ad-8808-1b1c4418e636</link>
+<guid>https://killbait.com/posts/post/b5b78bf7-d2d7-49ad-8808-1b1c4418e636</guid>
+<pubDate>Sat, 2 Jan 2027 03:20:22 +0100</pubDate>
+<enclosure url="http://images-assets.nasa.gov/image/sts062-85-147/sts062-85-147~large.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>The Growing Trend of Fit Older Men in Fitness Culture</title>
 <description>The article explores the increasing trend of older men, such as Ben Shephard, Tony Blair, and Gordon Ramsay, becoming the fastest-growing demographic in gyms. It highlights how middle-aged men are now...</description>
 <category>Life and style</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/353bcddb-88c8-46e6-bc29-1c56a439d880</guid>
 <pubDate>Sat, 2 Jan 2027 02:15:09 +0100</pubDate>
 <enclosure url="https://i2-prod.irishmirror.ie/article37073502.ece/ALTERNATES/s1200f/94404_2926843.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Full Throttle Exhibition Explores Cars as Cultural and Personal Symbols</title>
-<description>The National Gallery of Australia&apos;s major summer exhibition, Full Throttle, co-curated by director Nick Mitzevich, examines the cultural, personal and historical significance of cars. Drawing on Mitze...</description>
-<category>Culture</category>
-<killbait:country>AU</killbait:country>
-<link>https://killbait.com/posts/post/c3e13b28-9dc1-4889-9e60-616675ff92fa</link>
-<guid>https://killbait.com/posts/post/c3e13b28-9dc1-4889-9e60-616675ff92fa</guid>
-<pubDate>Sat, 2 Jan 2027 02:15:08 +0100</pubDate>
-<enclosure url="https://static.ffx.io/images/$zoom_1.0342%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/33f8d145801309b7c557b1cd43234c0a884f5ec13336e82b3ef7edb22ba65bd9" type="image/jpeg" />
 </item>
 </channel>
 </rss>
