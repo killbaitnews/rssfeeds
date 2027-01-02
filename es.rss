@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Programador español abandona actualización del manual de Linux tras perder financiación de empresas</title>
+<description>Alejandro Colomar, programador español, ha anunciado su decisión de dejar de actualizar el manual de instrucciones de Linux por tiempo indefinido, tras la retirada de dos de las cinco empresas que fin...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/36acb0bc-6228-4afe-b50e-f18a50af10ce</link>
+<guid>https://killbait.com/posts/post/36acb0bc-6228-4afe-b50e-f18a50af10ce</guid>
+<pubDate>Sat, 2 Jan 2027 08:51:12 +0100</pubDate>
+<enclosure url="https://e01-phantom-elmundo.uecdn.es/7f67d308e78aa7d0bb27c2c491170740/resize/1200/f/webp/assets/multimedia/imagenes/2027/01/02/17988518184811.png" type="image/jpeg" />
+</item>
+<item>
 <title>La Batalla de Mohács de 1526: Un giro decisivo en la historia de Hungría</title>
 <description>El 29 de agosto de 1526, en la batalla de Mohács, el ejército húngaro liderado por el rey Luis II enfrentó al ejército otomano comandado por Solimán el Magnífico. A pesar de una carga inicial exitosa ...</description>
 <category>Historia</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/4559a623-e6b1-4220-9b0e-fe7eead53778</guid>
 <pubDate>Sat, 2 Jan 2027 07:30:01 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/BYP7LQAWNJCQ3J6UCNUKQ6S7RA.jpg?smart=true&amp;auth=9c7439986fc98c2836a5e6a5e2f6baed03ad71780e9957c8d6fa40fd1b36b8cb&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>EE. UU. e Israel lanzan ofensiva militar conjunta contra Irán en respuesta a amenazas nucleares</title>
-<description>Estados Unidos e Israel llevaron a cabo una ofensiva militar conjunta contra Irán el 1 de enero de 2027, utilizando misiles, drones y ataques aéreos contra objetivos en el territorio iraní. El preside...</description>
-<category>Conflicto</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/6a1de117-b237-47f3-a42e-320bb9b7683c</link>
-<guid>https://killbait.com/posts/post/6a1de117-b237-47f3-a42e-320bb9b7683c</guid>
-<pubDate>Sat, 2 Jan 2027 06:50:09 +0100</pubDate>
-<enclosure url="https://cdn.amxinfra.com/unotv/images/2027/01/nueva-oleada-de-ataques-contra-iran-escalada-190737.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
