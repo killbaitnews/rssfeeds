@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Profeco revela irregularidades en barras de proteína: menos proteína, más azúcar y etiquetado incorrecto</title>
+<description>La Profeco analizó 24 productos de barras de proteína disponibles en el mercado mexicano y encontró irregularidades en su información nutrimental y etiquetado. Dos productos, Great Value y Pro Bar, co...</description>
+<category>Salud</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/7f40c80b-0ade-4e9b-9b16-52c1fdd8f28b</link>
+<guid>https://killbait.com/posts/post/7f40c80b-0ade-4e9b-9b16-52c1fdd8f28b</guid>
+<pubDate>Sat, 2 Jan 2027 01:20:17 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2027/01/barras-de-proteina-154458.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Comparativa de costes energéticos: ¿Gasolina, gasóleo o eléctrico para viajes en autovía y ciudad?</title>
 <description>El artículo analiza la conveniencia económica de diferentes tipos de combustible para automóviles en distintos escenarios de uso. Para recorridos en autovía (120 km/h), compara un Golf 1.5 TSI (5,8 l/...</description>
 <category>Automóviles</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/8fedbae4-75b5-4333-8b63-69a9bd84775a</guid>
 <pubDate>Fri, 1 Jan 2027 22:50:30 +0100</pubDate>
 <enclosure url="https://static.eldiario.es/clip/d21d38f4-58b7-4da5-af2b-ed98af31e853_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>CAMega activa Contingencia Ambiental Fase 1 en zona noroeste por calidad del aire &apos;Mala&apos;</title>
-<description>La Comisión Ambiental de la Megalópolis (CAMega) activó la Contingencia Ambiental Fase 1 en la zona noroeste del Valle de México el 1 de enero de 2027, debido a una calidad del aire &apos;Mala&apos; con niveles...</description>
-<category>Medio ambiente</category>
-<killbait:country>MX</killbait:country>
-<link>https://killbait.com/posts/post/ab187cb1-bb28-4187-b07e-b18f66d2501f</link>
-<guid>https://killbait.com/posts/post/ab187cb1-bb28-4187-b07e-b18f66d2501f</guid>
-<pubDate>Fri, 1 Jan 2027 22:49:54 +0100</pubDate>
-<enclosure url="https://cdn2.mediotiempo.com/uploads/media/2027/01/01/valle-mexico-amanecion-calidad-aire.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
