@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>Las Cuadrántidas: Espectáculo astronómico en enero 2027 con pico nocturno del 3 al 4</title>
+<description>El fenómeno astronómico conocido como Las Cuadrántidas, considerado una de las lluvias de meteoros más intensas del año, se presentará en enero de 2027. Según información de la NASA, este evento tendr...</description>
+<category>Astronomía</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/889fc1c5-7761-4a0f-99a3-b304be0a35c4</link>
+<guid>https://killbait.com/posts/post/889fc1c5-7761-4a0f-99a3-b304be0a35c4</guid>
+<pubDate>Sat, 2 Jan 2027 04:14:03 +0100</pubDate>
+<enclosure url="https://www.eluniversal.com.mx/resizer/v2/FMDAJIDSGNA4JC74MZSMTVQM3I.png?auth=9f69b3340c547cd74e6122d6adf4feaf1359e7f9722ea527dc177e08dfb1cbc6" type="image/jpeg" />
+</item>
+<item>
 <title>CMLL inicia 2027 con dos funciones estelares en Arena Coliseo y México</title>
 <description>El Consejo Mundial de Lucha Libre (CMLL) ha programado dos funciones principales para el primer fin de semana de 2027, celebradas en la Arena Coliseo y la Arena México. Templario será el protagonista ...</description>
 <category>Deportes</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/0e5e0f2b-cf1e-4bcf-bb49-03c80aad475a</guid>
 <pubDate>Sat, 2 Jan 2027 01:50:16 +0100</pubDate>
 <enclosure url="https://cdn2.mediotiempo.com/uploads/media/2027/01/01/manny-pacquiao-interrumpio-actividades-antender.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>18 bancos europeos suspenden servicios digitales ante amenazas de ciberataques impulsados por inteligencia artificial</title>
-<description>La noticia informa sobre la decisión de al menos 18 bancos europeos de suspender temporalmente sus servicios de banca online debido a preocupaciones sobre ciberataques potenciados por inteligencia art...</description>
-<category>Ciberseguridad</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/b2a08b07-19c1-4e30-b41d-bf05cb4a9c46</link>
-<guid>https://killbait.com/posts/post/b2a08b07-19c1-4e30-b41d-bf05cb4a9c46</guid>
-<pubDate>Sat, 2 Jan 2027 01:37:45 +0100</pubDate>
-<enclosure url="https://fotografias-2.larazon.es/clipping/cmsimages02/2026/04/15/D3385EF5-42C1-4F91-8595-AB941447ED49/pago-tarjeta-movil-banca-online_default.jpg?width=1280" type="image/jpeg" />
 </item>
 </channel>
 </rss>
