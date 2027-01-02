@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>EEUU eleva aranceles a 35% sobre vehículos y autopartes canadienses tras fracaso en negociaciones comerciales</title>
+<description>El presidente Donald Trump ha ordenado elevar los aranceles sobre vehículos y autopartes importados de Canadá del 25% al 35%, según anunció la Casa Blanca. Este aumento, que se aplica bajo el artículo...</description>
+<category>Economía</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/c28d4d21-80b3-463f-95a7-5d35d9bcc01a</link>
+<guid>https://killbait.com/posts/post/c28d4d21-80b3-463f-95a7-5d35d9bcc01a</guid>
+<pubDate>Sat, 2 Jan 2027 09:48:30 +0100</pubDate>
+<enclosure url="https://www.univision.com/api/image/og/us/noticias/estados-unidos/golpe-para-canada-eeuu-anuncia-que-incrementara-a-35-los-aranceles-sobre-vehiculos-y-autopartes-importados" type="image/jpeg" />
+</item>
+<item>
 <title>Cuatro menores y un adulto detenidos por agresión sexual a menor en estado vulnerable en Sineu</title>
 <description>La Guardia Civil ha detenido a cuatro menores y un adulto por su presunta participación en una agresión sexual a una menor en Sineu (Mallorca). Los hechos ocurrieron durante una reunión el 26-27 de di...</description>
 <category>Sucesos</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/7f7c7270-452b-40d2-a689-4c1213acf874</guid>
 <pubDate>Sat, 2 Jan 2027 07:51:31 +0100</pubDate>
 <enclosure url="https://www.elfinanciero.com.mx/resizer/v2/WUC7UY3BWZFHFN57JFEX3WPGOM.jpg?smart=true&amp;auth=422ad84dcd8f3c9a052d1a45f821bfd7ec83665e25eedc7d5d0350061d19e1f8&amp;width=1200&amp;height=630" type="image/jpeg" />
-</item>
-<item>
-<title>Ilustradores Sergio García Sánchez y Lola Moral diseñan portada navideña de The New Yorker con crucigrama en rascacielos</title>
-<description>El ilustrador Sergio García Sánchez y la artista y colorista Lola Moral han creado la portada del número de The New Yorker del 28 de diciembre de 2026, titulada &apos;Intelligent Life&apos;. La ilustración repr...</description>
-<category>Cómic</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/676f4d63-b456-479b-8372-f111e1ca9ccc</link>
-<guid>https://killbait.com/posts/post/676f4d63-b456-479b-8372-f111e1ca9ccc</guid>
-<pubDate>Sat, 2 Jan 2027 07:49:57 +0100</pubDate>
-<enclosure url="https://graffica.ams3.digitaloceanspaces.com/2026/12/d0bjX5Q5-sergio-garcia-sanchez-lola-moral-the-new-yorker-intelligent-life.jpg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
