@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>China avanza en el desarrollo de un tren de levitación magnética capaz de alcanzar 1.000 km/h para competir con vuelos comerciales</title>
+<description>China está desarrollando un tren de levitación magnética que aspira a alcanzar los 1.000 km/h, competiendo con los aviones comerciales en desplazamientos nacionales. La Corporación Estatal China de Ci...</description>
+<category>Tecnología</category>
+<killbait:country>ES</killbait:country>
+<link>https://killbait.com/posts/post/fea541e5-5072-4655-9dce-0772003dd767</link>
+<guid>https://killbait.com/posts/post/fea541e5-5072-4655-9dce-0772003dd767</guid>
+<pubDate>Sat, 2 Jan 2027 10:50:39 +0100</pubDate>
+<enclosure url="https://static.eldiario.es/clip/65ca4a40-126c-4a16-80e4-bd3f3d159da6_facebook-aspect-ratio-1200-675_default_0.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Inundaciones y deslaves tras fuertes lluvias en Baja California; un fallecido confirmado</title>
 <description>Las fuertes lluvias registradas el viernes 1 de enero en Baja California provocaron inundaciones, deslaves y la muerte de un hombre de 32 años en Maneadero, según informó el Gobierno municipal. En Ens...</description>
 <category>Clima</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/ee5d2d2a-9207-4a65-8bd3-bb13f81a7d42</guid>
 <pubDate>Sat, 2 Jan 2027 08:25:55 +0100</pubDate>
 <enclosure url="https://www.cliorevista.com/wp-content/uploads/2026/10/La-representacion-de-Johann-Schreier-realizada-hacia-1555-muestra-con-gran-detalle-el-despliegue-de-ambos-ejercitos-y-la-posicion-de-la-artilleria-1024x695.png" type="image/jpeg" />
-</item>
-<item>
-<title>Veinticinco años desde la abolición del servicio militar obligatorio: el movimiento antimilitarista que marcó un antes y un después</title>
-<description>El 31 de diciembre de 2001 se suprimió oficialmente el servicio militar obligatorio en España, tras una lucha que comenzó en 1985. Más de un millón de jóvenes se declararon objetores, y alrededor de 3...</description>
-<category>Historia</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/1d12d3d1-cee7-4866-bee3-4e8cd00c3faa</link>
-<guid>https://killbait.com/posts/post/1d12d3d1-cee7-4866-bee3-4e8cd00c3faa</guid>
-<pubDate>Sat, 2 Jan 2027 08:25:46 +0100</pubDate>
-<enclosure url="https://www.elsaltodiario.com/uploads/fotos/rs600/f606963a/antimilicos-asturies_general.jpg?v=63965932536" type="image/jpeg" />
 </item>
 </channel>
 </rss>
