@@ -6,6 +6,16 @@
 <link>http://killbait.com</link>
 <description>KillBait - Resúmenes de noticias mostrados de manera clara y responsable, sin clickbait ni sensacionalismo</description>
 <item>
+<title>EE. UU. e Israel lanzan ofensiva militar conjunta contra Irán en respuesta a amenazas nucleares</title>
+<description>Estados Unidos e Israel llevaron a cabo una ofensiva militar conjunta contra Irán el 1 de enero de 2027, utilizando misiles, drones y ataques aéreos contra objetivos en el territorio iraní. El preside...</description>
+<category>Conflicto</category>
+<killbait:country>MX</killbait:country>
+<link>https://killbait.com/posts/post/6a1de117-b237-47f3-a42e-320bb9b7683c</link>
+<guid>https://killbait.com/posts/post/6a1de117-b237-47f3-a42e-320bb9b7683c</guid>
+<pubDate>Sat, 2 Jan 2027 06:50:09 +0100</pubDate>
+<enclosure url="https://cdn.amxinfra.com/unotv/images/2027/01/nueva-oleada-de-ataques-contra-iran-escalada-190737.jpg" type="image/jpeg" />
+</item>
+<item>
 <title>Israel suspende actividades no esenciales hasta el domingo 3 de enero por operación militar conjunta con EE.UU. contra Irán</title>
 <description>Israel ha modificado sus lineamientos de Protección Civil, prohibiendo actividades educativas, reuniones y laborales hasta el domingo 3 de enero a las 20:00 horas, debido a la escalada de ataques cont...</description>
 <category>Conflicto</category>
@@ -194,16 +204,6 @@
 <guid>https://killbait.com/posts/post/70cff224-d9c2-4b87-8448-858311414029</guid>
 <pubDate>Sat, 2 Jan 2027 03:30:00 +0100</pubDate>
 <enclosure url="https://www.granadaesnoticia.com/ficheros/ficheros/202701/imagen77821_0_ppal.jpg" type="image/jpeg" />
-</item>
-<item>
-<title>Volkswagen y Stellantis enfrentan crisis financiera, Europa podría requerir rescate de miles de millones</title>
-<description>La industria automotriz europea enfrenta una profunda crisis, según un análisis publicado en Forococheselectricos.com. Volkswagen y Stellantis, dos de los mayores fabricantes europeos, están experimen...</description>
-<category>Empresas</category>
-<killbait:country>ES</killbait:country>
-<link>https://killbait.com/posts/post/190c93af-63d4-4f92-9c99-08f93938104c</link>
-<guid>https://killbait.com/posts/post/190c93af-63d4-4f92-9c99-08f93938104c</guid>
-<pubDate>Sat, 2 Jan 2027 03:13:57 +0100</pubDate>
-<enclosure url="https://images.forococheselectricos.com/editorial/dfeb0fcedb7c0ff6721371ad94d69d4f9a5e8d636091a9445c11d7074286d5b0.jpeg" type="image/jpeg" />
 </item>
 </channel>
 </rss>
